@@ -1,0 +1,93 @@
+{
+ "output": {
+  "target": "HB-20-11909",
+  "entity_proposed": "Philippine Health Commission (HEALTHCOM)",
+  "proposal": "HB No. 11909 seeks to create the Philippine Health Commission (HEALTHCOM), a congressional commission with a three-year term, to conduct a comprehensive review of the Philippine health system, including the implementation of RA No. 11223 (Universal Health Care Act), and to recommend legislative, policy and institutional reforms to the President and Congress.",
+  "alignment": "As a government organization measure, the review should examine whether a temporary congressional commission is needed alongside the existing oversight functions of the House and Senate health committees, how HEALTHCOM's review and harmonization functions relate to the mandates of the DOH, PhilHealth and other health agencies, and whether the measure is consistent with the streamlining and reduction of overlapping functions under the Government Optimization Act (RA No. 12231). The measure falls under the Human Capital Development priority area of the FY 2027 Budget Priorities Framework, which focuses on the Universal Health Care system, among others. It is not among the measures in the LEDAC Common Legislative Agenda.",
+  "legislative_history": [
+   "HB No. 11909 was filed in the House of Representatives of the 20th Congress on November 11, 2026 by Representative Yedda Marie K. Romualdez.",
+   "The bill is pending at the filing stage; later stages are to be confirmed with the House.",
+   "HB No. 8885, filed in the same Congress, also proposes a congressional commission on health (HEALTHCOM) and may be considered alongside this bill.",
+   "No Senate counterpart, earlier-Congress version, substitute bill or committee report was identified."
+  ],
+  "related": [
+   {
+    "id": "HB-20-8885",
+    "relationship": "Alternative proposal",
+    "basis": "HB No. 8885 also creates a ten-member congressional health commission to review the health system, but differs in design, including an Executive Director at SG 29 and broader hiring powers.",
+    "section": "HB-20-8885:s4",
+    "quote": "The First Congressional Commission on Health (HEALTHCOM) is hereby created to conduct a comprehensive national review of the Philippine health system"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-11223",
+    "label": "Referenced in the bill",
+    "overlap": "Section 3 (Objectives) and Section 6 (Powers and Functions) task HEALTHCOM to evaluate the implementation of the Universal Health Care Act and recommend reforms.",
+    "section": "law:RA-11223",
+    "quote": "An Act Instituting Universal Health Care for All Filipinos, Prescribing Reforms in the Health Care System"
+   }
+  ],
+  "salient_features": "HB No. 11909 seeks to create the Philippine Health Commission (HEALTHCOM), a congressional commission of ten legislators with a three-year term, to review the Philippine health system and recommend reforms. Its salient features are as follows:\na. Section 2 (Declaration of Policy) provides that the State shall continually assess and reform the health system and harmonize the policies and programs of the DOH, PhilHealth, LGUs and other health-related agencies.\nb. Section 3 (Objectives) provides that the Act shall guide a sector-wide review of the health system, the harmonization of the arrangements of health and related agencies, the evaluation of RA No. 11223 and other health laws, and reform recommendations on emerging challenges such as digital health and pandemic preparedness.\nc. Section 4 (Creation and Mandate) provides that HEALTHCOM is created as an independent, multi-sectoral congressional commission that shall submit to the President and both Houses of Congress, within three years from its organization, a comprehensive report with findings, recommendations, an implementation roadmap, performance indicators and proposed legislation.\nd. Section 5 (Composition) provides that HEALTHCOM shall have five Members each from the House and the Senate, co-chaired by the Chairpersons of the House Committee on Health and the Senate Committee on Health and Demography, with the Secretariat of these committees as its Technical Secretariat, and that it may engage technical experts and consultants.\ne. Section 6 (Powers and Functions) provides that HEALTHCOM shall review, assess and harmonize the policies and performance of the DOH, PhilHealth, LGUs, FDA, PRC and other agencies, and produce a report with short-, medium- and long-term reform recommendations across fourteen areas, including UHC implementation and health financing.\nf. Section 7 (Standing Committees) provides that HEALTHCOM may form standing committees, Technical Working Groups and Expert Advisory Panels, whose members serve without compensation except reimbursement of authorized expenses.\ng. Section 8 (Sunset Clause) provides that HEALTHCOM shall exist for three years from its organization, while the Technical Secretariat shall continue for an additional two years for reporting, records, monitoring and archival functions.\nh. Section 9 (Appropriations) provides that initial funding shall be charged against the current appropriations of the Senate and the House, and thereafter included in the annual General Appropriations Act during HEALTHCOM's existence.",
+  "related_measures_policy": "HB No. 11909 may be considered alongside HB No. 8885, which proposes a similar congressional commission on health with a different organizational design, and in relation to RA No. 11223, whose implementation HEALTHCOM would evaluate under Section 3 (Objectives) and Section 6 (Powers and Functions). The measure aligns with the Human Capital Development priority area of the FY 2027 Budget Priorities Framework, particularly the Universal Health Care system. The review should assess the need for a separate commission given the existing oversight functions of the congressional health committees, the possible overlap of its harmonization functions with the mandates of the DOH and PhilHealth, and the funding of the Technical Secretariat beyond HEALTHCOM's three-year term.",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Amount necessary for initial implementation, no amount stated; charged against current appropriations of the Senate and the House of Representatives",
+    "section": "Section 9 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Sums necessary for operations during HEALTHCOM's existence to be included in the annual General Appropriations Act",
+    "section": "Section 9 (Appropriations)"
+   },
+   {
+    "item": "Members",
+    "detail": "Ten legislators (five from each House); no separate compensation stated",
+    "section": "Section 5 (Composition)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Secretariat of the House and Senate health committees serves as Technical Secretariat; technical experts and consultants may be engaged",
+    "section": "Section 5 (Composition)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Standing committees, Technical Working Groups and Expert Advisory Panels; members serve without compensation but may be reimbursed for authorized expenses",
+    "section": "Section 7 (Standing Committees)"
+   },
+   {
+    "item": "Duration",
+    "detail": "Three years, with the Technical Secretariat continuing for two additional years",
+    "section": "Section 8 (Sunset Clause)"
+   }
+  ],
+  "reviewer_checks": [
+   "Verify how the two-year extension of the Technical Secretariat in Section 8 (Sunset Clause) will be funded, since Section 9 (Appropriations) covers only the period of HEALTHCOM's existence.",
+   "Check the description of HEALTHCOM as 'independent' and 'multi-sectoral' in Section 4 (Creation and Mandate) against a composition limited to legislators in Section 5 (Composition).",
+   "Confirm the full text of Section 3 (Objectives) and Section 6 (Powers and Functions), which appear incomplete in the available copy.",
+   "Confirm the status of HB No. 8885 and whether the two measures may be consolidated at the committee level.",
+   "Check the inconsistent use of 'HEALTHCOM' and 'the Commission' in Section 7 (Standing Committees)."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "HB No. 8885 also creates a ten-member congressional health commission to review the health system, but differs in design, including an Executive Director at SG 29 and broader hiring powers.",
+   "section": "HB-20-8885:s4",
+   "quote": "The First Congressional Commission on Health (HEALTHCOM) is hereby created to conduct a comprehensive national review of the Philippine health system",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 3 (Objectives) and Section 6 (Powers and Functions) task HEALTHCOM to evaluate the implementation of the Universal Health Care Act and recommend reforms.",
+   "section": "law:RA-11223",
+   "quote": "An Act Instituting Universal Health Care for All Filipinos, Prescribing Reforms in the Health Care System",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "A",
+  "time": "2026-11-29T00:08:37+00:00"
+ }
+}
