@@ -1,0 +1,123 @@
+{
+ "output": {
+  "target": "HB-20-11910",
+  "entity_proposed": "Agri-Food Price Stabilization Council (AFPSC)",
+  "proposal": "HB No. 11910 seeks to create the Agri-Food Price Stabilization Council (AFPSC), chaired by the Secretary of Agriculture, and to establish an Emergency Market Intervention Fund, a National Agri-Food Price Monitoring System and an early warning mechanism, in order to protect farmers, fisherfolk and consumers from excessive volatility in agri-food prices.",
+  "alignment": "As a government organization measure, the review should examine how the proposed Council, an inter-agency body chaired by the Department of Agriculture with members from the DTI, DOF, DSWD, DOTr, DILG, DEPDev, PCC and NFA, fits with existing bodies and mechanisms for price monitoring, buffer stocking and price stabilization, and whether its functions under Section 6 (Powers and Functions) duplicate existing mandates, consistent with the intent to reduce overlapping functions under the Government Optimization Act (RA No. 12231). The review should also assess the creation of a special fund under Section 7 (Creation of the Emergency Market Intervention Fund) and its sourcing from tariff revenues under Section 10 (Sources of the Fund). The measure aligns with the Food Security priority area of the FY 2027 Budget Priorities Framework, and its early warning and disaster-response features under Section 13 (Early Warning and Market Alert Mechanism) and Section 8 (Uses of the Fund) relate to the Environment, climate, and disaster resilience priority area; the bill is not among the measures listed in the LEDAC Common Legislative Agenda.",
+  "legislative_history": [
+   "HB No. 11910 was filed in the House of Representatives in the 20th Congress on November 11, 2026 by Representative Yedda Marie K. Romualdez.",
+   "The bill is pending at the filing stage; later stages are not reflected in the available records.",
+   "No earlier version, counterpart measure in the Senate, substitute bill or committee report was identified."
+  ],
+  "related": [],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-7581",
+    "label": "Referenced in the bill",
+    "overlap": "Section 19 (Penalties) preserves prosecution under the Price Act, which also addresses the stabilization of prices of basic necessities and prime commodities.",
+    "section": "HB-20-11910:s19",
+    "quote": "The penalties prescribed herein shall be without prejudice to prosecution under the Price Act (Republic Act No. 7581, as amended)"
+   },
+   {
+    "law": "RA-10667",
+    "label": "Referenced in the bill",
+    "overlap": "Section 19 (Penalties) preserves prosecution under the Philippine Competition Act, and Section 6 (Powers and Functions) requires coordination with the Philippine Competition Commission on anti-competitive conduct.",
+    "section": "HB-20-11910:s19",
+    "quote": "the Philippine Competition Act (Republic Act No. 10667)"
+   },
+   {
+    "law": "RA-9184",
+    "label": "Referenced in the bill",
+    "overlap": "Section 16 (Anti-Corruption Safeguards) subjects all procurement and fund transactions under the bill to the Government Procurement Reform Act.",
+    "section": "HB-20-11910:s16",
+    "quote": "shall strictly comply with the provisions of Republic Act No. 9184, as amended, otherwise known as the Government Procurement Reform Act"
+   },
+   {
+    "law": "PD-1681",
+    "label": "Overlapping functions",
+    "overlap": "Title only: the decree concerns a price regulation mechanism and a Price Stabilization Council, which may overlap with the Council under Section 4 (Creation of the Agri-Food Price Stabilization Council); text not reviewed.",
+    "section": "law:PD-1681",
+    "quote": "PROVIDING A MECHANISM FOR PRICE REGULATION, CREATING A PRICE STABILIZATION COUNCIL, PRESCRIBING ITS POWERS AND RESPONSIBILITIES"
+   }
+  ],
+  "salient_features": "HB No. 11910 seeks to create the Agri-Food Price Stabilization Council (AFPSC) and to establish an Emergency Market Intervention Fund and related price monitoring and market intervention mechanisms. Its salient features are as follows:\na. Section 4 (Creation of the Agri-Food Price Stabilization Council) provides that the AFPSC shall be created; the section does not state the agency to which the Council is attached.\nb. Section 5 (Composition) provides that the Council shall be chaired by the Secretary of Agriculture, with the Secretaries of Trade and Industry, Finance, Social Welfare and Development, Transportation, and the Interior and Local Government, the Director-General of DEPDev, the PCC Chairperson and the NFA Administrator as members, together with private sector representatives appointed by the President, and may invite other agencies, LGUs, SUCs and private stakeholders as resource institutions.\nc. Section 6 (Powers and Functions) provides that the Council shall formulate and recommend price stabilization policies, maintain a price monitoring and forecasting system, determine abnormal price volatility and recommend interventions, coordinate with the NFA, Food Terminal Incorporated, LGUs and the PCC, recommend procurement and buffer stocking, monitor the Fund and prepare reports.\nd. Section 7 (Creation of the Emergency Market Intervention Fund) provides for a special fund to be used exclusively for urgent, temporary and targeted interventions against severe supply disruptions and abnormal price volatility.\ne. Section 8 (Uses of the Fund) provides that the Fund shall cover buffer stocks, direct purchases from farmers and fisherfolk, emergency logistics, targeted food assistance, market operations, digital monitoring systems, climate and disaster interventions and capacity building, and shall not be used for salaries, bonuses, allowances or unrelated administrative overhead.\nf. Section 9 (Fund Administration) provides that the Fund shall be administered by the Council through a dedicated Secretariat under the Department of Agriculture, subject to COA audit.\ng. Section 10 (Sources of the Fund) provides that the Fund shall be sourced from the annual GAA, excess tariff revenues from agricultural imports, grants, donations, official development assistance and other lawful sources determined by the Council.\nh. Section 11 (National Agri-Food Price Monitoring System) provides that the Council shall establish a centralized, publicly accessible digital platform of farmgate, wholesale and retail prices across all regions.\ni. Section 12 (Mandatory Data Submission) provides that government agencies, LGUs, markets, importers, traders, retailers and other identified entities shall submit market information to the Council, with non-submission constituting a violation.\nj. Section 13 (Early Warning and Market Alert Mechanism) provides that the Council shall operate an early warning mechanism and issue advisories and intervention recommendations.\nk. Section 14 (Emergency Market Intervention Authority) provides that, upon an evidence-based determination of severe price volatility or supply disruption, the Council may authorize or recommend interventions such as buffer stock releases, emergency purchases, logistics support, food distribution and temporary importation recommendations.\nl. Section 15 (Transparency and Public Disclosure) and Section 16 (Anti-Corruption Safeguards) provide for an online transparency portal and require compliance with procurement, auditing and anti-graft laws.\nm. Section 17 (Congressional Oversight) provides that the Council shall submit an annual report to Congress.\nn. Section 18 (Prohibited Acts) and Section 19 (Penalties) provide for prohibited acts and penalties of imprisonment of two to six years and/or a fine, with perpetual disqualification for erring public officers.\no. Section 20 (Implementing Rules and Regulations) provides that the Department of Agriculture, in coordination with the Council, shall issue the IRR within 120 days.\np. Section 21 (Appropriations) provides that initial implementation shall be charged against the current appropriations of the Department of Agriculture, and thereafter included in the annual GAA.",
+  "related_measures_policy": "HB No. 11910 may be considered alongside the Price Act (RA No. 7581) and the Philippine Competition Act (RA No. 10667), which Section 19 (Penalties) expressly preserves, and the Government Procurement Reform Act (RA No. 9184), which governs transactions under Section 16 (Anti-Corruption Safeguards); the title of PD No. 1681 also indicates an earlier Price Stabilization Council whose current status should be confirmed. The measure aligns with the Food Security priority of the FY 2027 Budget Priorities Framework. The review should assess whether the Council's price monitoring, intervention and coordination functions under Section 6 (Powers and Functions) and Section 14 (Emergency Market Intervention Authority) duplicate existing mechanisms, consistent with the streamlining objectives of the Government Optimization Act (RA No. 12231), and should examine the fiscal implications of the Emergency Market Intervention Fund, including its sourcing from excess tariff revenues under Section 10 (Sources of the Fund) and the staffing of the Secretariat under Section 9 (Fund Administration).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Amount necessary (no amount stated), charged against current appropriations of the Department of Agriculture",
+    "section": "Section 21 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Such sums as may be necessary, included in the annual General Appropriations Act",
+    "section": "Section 21 (Appropriations)"
+   },
+   {
+    "item": "Special fund",
+    "detail": "Emergency Market Intervention Fund (no amount stated), for buffer stocks, direct purchases, logistics, food assistance and related interventions",
+    "section": "Section 7 (Creation of the Emergency Market Intervention Fund)"
+   },
+   {
+    "item": "Fund sources",
+    "detail": "Annual GAA appropriation, excess tariff revenues from agricultural imports, grants, donations, ODA and other lawful sources",
+    "section": "Section 10 (Sources of the Fund)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Dedicated Secretariat under the Department of Agriculture to administer the Fund; staffing and positions not specified",
+    "section": "Section 9 (Fund Administration)"
+   },
+   {
+    "item": "Members",
+    "detail": "Nine ex officio heads of agencies plus private sector representatives appointed by the President; no compensation provisions stated",
+    "section": "Section 5 (Composition)"
+   },
+   {
+    "item": "Information systems",
+    "detail": "Digital price monitoring platform, early warning mechanism and online transparency portal",
+    "section": "Section 11 (National Agri-Food Price Monitoring System)"
+   }
+  ],
+  "reviewer_checks": [
+   "Section 10 (Sources of the Fund) appears without a separate heading after Section 9; confirm the section numbering and structure of the bill.",
+   "The text of Section 1 (Short Title), item (i) of Section 5 (Composition) and the fine amount in Section 19 (Penalties) is illegible; confirm against the official copy.",
+   "Section 4 (Creation of the Agri-Food Price Stabilization Council) reads 'Thereby created' and does not state an attachment agency; confirm the intended wording and attachment.",
+   "Confirm whether earmarking excess tariff revenues under Section 10 (Sources of the Fund) is consistent with existing laws on the use of tariff revenues.",
+   "Confirm the current status of PD No. 1681 and the Price Stabilization Council it concerns.",
+   "Confirm the full list of laws named in Section 19 (Penalties), as the reference to the Anti-Graft and Corrupt Practices Act is truncated."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Section 19 (Penalties) preserves prosecution under the Price Act, which also addresses the stabilization of prices of basic necessities and prime commodities.",
+   "section": "HB-20-11910:s19",
+   "quote": "The penalties prescribed herein shall be without prejudice to prosecution under the Price Act (Republic Act No. 7581, as amended)",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 19 (Penalties) preserves prosecution under the Philippine Competition Act, and Section 6 (Powers and Functions) requires coordination with the Philippine Competition Commission on anti-competitive conduct.",
+   "section": "HB-20-11910:s19",
+   "quote": "the Philippine Competition Act (Republic Act No. 10667)",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 16 (Anti-Corruption Safeguards) subjects all procurement and fund transactions under the bill to the Government Procurement Reform Act.",
+   "section": "HB-20-11910:s16",
+   "quote": "shall strictly comply with the provisions of Republic Act No. 9184, as amended, otherwise known as the Government Procurement Reform Act",
+   "check": "verified"
+  },
+  {
+   "claim": "Title only: the decree concerns a price regulation mechanism and a Price Stabilization Council, which may overlap with the Council under Section 4 (Creation of the Agri-Food Price Stabilization Council); text not reviewed.",
+   "section": "law:PD-1681",
+   "quote": "PROVIDING A MECHANISM FOR PRICE REGULATION, CREATING A PRICE STABILIZATION COUNCIL, PRESCRIBING ITS POWERS AND RESPONSIBILITIES",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-11-29T00:08:42+00:00"
+ }
+}
