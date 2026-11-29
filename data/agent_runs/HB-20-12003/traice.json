@@ -1,0 +1,205 @@
+{
+ "output": {
+  "target": "HB-20-12003",
+  "entity_proposed": "National Coordinating Council for Education (NCCE)",
+  "proposal": "HB No. 12003 seeks to create the National Coordinating Council for Education (NCCE), a high-level inter-agency body under the Office of the President, to serve as the principal policy coordination, integration and monitoring body for education and workforce development reforms across the Executive Branch. It aims to strengthen coordination among DepEd, CHED, TESDA and other agencies and to align their policies, programs and budgetary priorities with the National Education and Workforce Development Plan.",
+  "alignment": "As a government organization measure, the review should examine how the NCCE's coordinating, planning and budget-review functions under Section 5 (Powers and Functions) fit with the existing mandates of DepEd, CHED, TESDA and other member agencies, and whether a new permanent Secretariat under Section 9 (The Council Secretariat) is consistent with the intent to streamline the Executive branch and reduce overlapping functions under the Government Optimization Act (RA No. 12231); Section 10 (Rationalization and Coordination of Existing Inter-Agency Bodies), which makes the Council the primary coordinating platform while preserving agency mandates, is relevant to this assessment. The measure aligns with the Human Capital Development priority area of the FY 2027 Budget Priorities Framework, specifically its focus on equitable access to quality education. No corresponding item on the LEDAC Common Legislative Agenda was identified.",
+  "legislative_history": [
+   "HB No. 12003 was filed in the House of Representatives in the 20th Congress on November 23, 2026 by Representative Gerville \"Jinky Bitrics\" R. Luistro; it is pending, with later stages not yet recorded.",
+   "Several other House bills in the 20th Congress propose to create a National Coordinating Council for Education, namely HB Nos. 9132, 9573, 10697, 10761, 11217 and 11275; their status should be confirmed.",
+   "In the 18th Congress, HB Nos. 2746 and 4925 (National Education Coordinating Council) and HB No. 8022 (National Education Council) bear similar titles; their texts were not reviewed.",
+   "No Senate counterpart, substitute bill or committee report was identified."
+  ],
+  "related": [
+   {
+    "id": "HB-20-9132",
+    "relationship": "Alternative proposal",
+    "basis": "Creates the same NCCE under the Office of the President with similar composition and functions, but differs in the wording of its powers and in its appropriations provision.",
+    "section": "HB-20-9132:s3",
+    "quote": "There is hereby created under the Office of the President an inter-agency body to be known as the National Coordinating Council for Education (NCCE)"
+   },
+   {
+    "id": "HB-20-10697",
+    "relationship": "Alternative proposal",
+    "basis": "Creates the same NCCE with a narrower membership of seven agencies and a function to review and endorse education budget proposals before submission to DBM.",
+    "section": "HB-20-10697:s5",
+    "quote": "Review and endorse major education sector budget proposals prior to submission to DBM"
+   },
+   {
+    "id": "HB-20-11217",
+    "relationship": "Alternative proposal",
+    "basis": "Creates the same NCCE with provisions largely identical to HB No. 10697, including a seven-agency membership and budget endorsement function.",
+    "section": "HB-20-11217:s4",
+    "quote": "The President of the Philippines shall serve as Chairperson of the Council."
+   },
+   {
+    "id": "HB-20-10761",
+    "relationship": "Alternative proposal",
+    "basis": "Creates the same NCCE under the Office of the President but includes the Department of Migrant Workers and excludes the NCCA and PSC.",
+    "section": "HB-20-10761:s4",
+    "quote": "Secretary of the Department of Migrant Workers (DMW)"
+   },
+   {
+    "id": "HB-20-9573",
+    "relationship": "Alternative proposal",
+    "basis": "Establishes the NCCE with a membership that includes private sector, private school association and student organization representatives.",
+    "section": "HB-20-9573:s4",
+    "quote": "One (1) representative from an association of private educational institutions."
+   },
+   {
+    "id": "HB-20-11275",
+    "relationship": "Alternative proposal",
+    "basis": "Establishes the NCCE with a membership that includes private sector, private school association and student organization representatives.",
+    "section": "HB-20-11275:s4",
+    "quote": "One (1) representative from a recognized national student organization."
+   },
+   {
+    "id": "HB-18-4925",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-4925",
+    "quote": "AN ACT ESTABLISHING THE NATIONAL EDUCATION COORDINATING COUNCIL, DEFINING ITS POWERS AND FUNCTIONS AND APPROPRIATING FUNDS THEREFOR"
+   },
+   {
+    "id": "HB-18-2746",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-2746",
+    "quote": "AN ACT ESTABLISHING THE NATIONAL EDUCATION COORDINATING COUNCIL, DEFINING ITS POWERS AND FUNCTIONS AND APPROPRIATING FUNDS THEREFOR"
+   },
+   {
+    "id": "HB-18-8022",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-8022",
+    "quote": "AN ACT CREATING THE NATIONAL EDUCATION COUNCIL, DEFINING ITS POWERS AND FUNCTIONS, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-7165",
+    "label": "Overlapping functions",
+    "overlap": "The Literacy Coordinating Council is an existing education coordinating body that may fall under Section 10 (Rationalization and Coordination of Existing Inter-Agency Bodies); title only reviewed.",
+    "section": "law:RA-7165",
+    "quote": "AN ACT CREATING THE LITERACY COORDINATING COUNCIL, DEFINING IT POWERS AND FUNCTIONS"
+   },
+   {
+    "law": "RA-10122",
+    "label": "Overlapping functions",
+    "overlap": "The law strengthening the Literacy Coordinating Council may bear on the coordination arrangements in Section 10 (Rationalization and Coordination of Existing Inter-Agency Bodies); title only reviewed.",
+    "section": "law:RA-10122",
+    "quote": "AN ACT STRENGTHENING THE LITERACY COORDINATING COUNCIL BY AMENDING REPUBLIC ACT NO. 7165"
+   }
+  ],
+  "salient_features": "HB No. 12003 seeks to create the National Coordinating Council for Education (NCCE), a high-level inter-agency body under the Office of the President for the coordination of education and workforce development reforms. Its salient features are as follows:\na. Section 3 (Creation of the National Coordinating Council for Education) provides that the NCCE is created under the Office of the President as the principal policy coordination, integration and monitoring body for education and workforce development reforms, ensuring alignment of agency plans and budgetary priorities with the National Education and Workforce Development Plan.\nb. Section 4 (Composition of the Council) provides that the Council is chaired by the President, with a Cabinet Secretary designated by the President as Vice Chairperson, and includes the heads of DepEd, CHED, TESDA, DOST, DOLE, DBM, DEPDev, NCCA and PSC as members, each with a permanent alternate of at least Assistant Secretary rank.\nc. Section 5 (Powers and Functions) provides that the Council shall harmonize national education policies and programs, oversee the National Education and Workforce Development Plan, coordinate education reforms including the EDCOM II recommendations, develop a human resource plan for the education sector, and review and coordinate the major budgetary requirements of member agencies, among others.\nd. Section 6 (Convergence and Accountability) provides that member agencies shall cooperate with and furnish data to the Council, implement aligned programs within their mandates, and be subject to monitoring and evaluation mechanisms set by the Council.\ne. Section 7 (Technical Working Groups) provides that the Council may create technical working groups composed of member agency representatives of at least Assistant Secretary rank.\nf. Section 8 (Meetings of the Council) provides that the Council shall meet at least quarterly and that members serve without additional compensation, except for reasonable travel and other necessary expenses.\ng. Section 9 (The Council Secretariat) provides for a permanent Secretariat headed by an Executive Director with the rank of Undersecretary appointed by the President, staffed by permanent personnel and augmented by technical experts and detailed personnel; no salary grades or staffing complement are specified.\nh. Section 10 (Rationalization and Coordination of Existing Inter-Agency Bodies) provides that the Council shall be the primary coordinating platform for education and workforce development, that existing inter-agency bodies with overlapping functions may coordinate through it, and that the statutory powers of DepEd, CHED, TESDA and other agencies are not diminished or transferred.\ni. Section 11 (Implementing Rules and Regulations) provides that the Council shall promulgate the implementing rules within sixty (60) days from effectivity.\nj. Section 12 (Appropriations) provides that initial implementation shall be charged against the current appropriations of the Office of the President, and that continuing requirements shall be included in the annual General Appropriations Act.",
+  "related_measures_policy": "HB No. 12003 may be considered alongside HB Nos. 9132, 9573, 10697, 10761, 11217 and 11275 of the 20th Congress, which likewise propose to create a National Coordinating Council for Education under the Office of the President but differ in membership, in the scope of the Council's budget-related functions and in the funding source for continuing operations. The measure supports the Human Capital Development priority area of the FY 2027 Budget Priorities Framework on equitable access to quality education. The review should assess whether the Council's function under Section 5 (Powers and Functions) to review and coordinate member agencies' budgetary requirements is consistent with the existing budget preparation process, whether the permanent Secretariat under Section 9 (The Council Secretariat) is necessary in light of streamlining under the Government Optimization Act (RA No. 12231), and how Section 10 (Rationalization and Coordination of Existing Inter-Agency Bodies) relates to existing education coordinating bodies such as the Literacy Coordinating Council under RA No. 7165, as amended by RA No. 10122.",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Amount necessary for initial implementation, not specified, charged against the current appropriations of the Office of the President",
+    "section": "Section 12 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Amounts necessary for continued implementation to be included in the annual General Appropriations Act; the implementing agency's budget is not specified",
+    "section": "Section 12 (Appropriations)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Permanent Secretariat with permanent personnel, augmented by technical experts and detailed agency personnel; staffing complement not specified",
+    "section": "Section 9 (The Council Secretariat)"
+   },
+   {
+    "item": "Position",
+    "detail": "Executive Director with the rank of Undersecretary, appointed by the President; salary grade not specified",
+    "section": "Section 9 (The Council Secretariat)"
+   },
+   {
+    "item": "Members",
+    "detail": "Ex officio members serve without additional compensation, but may be reimbursed for reasonable travel and other necessary expenses",
+    "section": "Section 8 (Meetings of the Council)"
+   }
+  ],
+  "reviewer_checks": [
+   "Confirm the full text of Section 5 (Powers and Functions), as the enumeration of functions after item (h) should be verified against the official copy.",
+   "Verify that the Council's budget review and coordination function in Section 5 (Powers and Functions) does not duplicate or conflict with the existing budget preparation process.",
+   "Check whether the Secretariat's staffing, salary grades and the office that will carry its continuing budget should be specified in Section 9 (The Council Secretariat) and Section 12 (Appropriations).",
+   "Confirm the status of the other National Coordinating Council for Education bills pending in the House and whether a substitute bill is being prepared.",
+   "Confirm whether a Senate counterpart has been filed."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Creates the same NCCE under the Office of the President with similar composition and functions, but differs in the wording of its powers and in its appropriations provision.",
+   "section": "HB-20-9132:s3",
+   "quote": "There is hereby created under the Office of the President an inter-agency body to be known as the National Coordinating Council for Education (NCCE)",
+   "check": "verified"
+  },
+  {
+   "claim": "Creates the same NCCE with a narrower membership of seven agencies and a function to review and endorse education budget proposals before submission to DBM.",
+   "section": "HB-20-10697:s5",
+   "quote": "Review and endorse major education sector budget proposals prior to submission to DBM",
+   "check": "verified"
+  },
+  {
+   "claim": "Creates the same NCCE with provisions largely identical to HB No. 10697, including a seven-agency membership and budget endorsement function.",
+   "section": "HB-20-11217:s4",
+   "quote": "The President of the Philippines shall serve as Chairperson of the Council.",
+   "check": "verified"
+  },
+  {
+   "claim": "Creates the same NCCE under the Office of the President but includes the Department of Migrant Workers and excludes the NCCA and PSC.",
+   "section": "HB-20-10761:s4",
+   "quote": "Secretary of the Department of Migrant Workers (DMW)",
+   "check": "verified"
+  },
+  {
+   "claim": "Establishes the NCCE with a membership that includes private sector, private school association and student organization representatives.",
+   "section": "HB-20-9573:s4",
+   "quote": "One (1) representative from an association of private educational institutions.",
+   "check": "verified"
+  },
+  {
+   "claim": "Establishes the NCCE with a membership that includes private sector, private school association and student organization representatives.",
+   "section": "HB-20-11275:s4",
+   "quote": "One (1) representative from a recognized national student organization.",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-4925",
+   "quote": "AN ACT ESTABLISHING THE NATIONAL EDUCATION COORDINATING COUNCIL, DEFINING ITS POWERS AND FUNCTIONS AND APPROPRIATING FUNDS THEREFOR",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-2746",
+   "quote": "AN ACT ESTABLISHING THE NATIONAL EDUCATION COORDINATING COUNCIL, DEFINING ITS POWERS AND FUNCTIONS AND APPROPRIATING FUNDS THEREFOR",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-8022",
+   "quote": "AN ACT CREATING THE NATIONAL EDUCATION COUNCIL, DEFINING ITS POWERS AND FUNCTIONS, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "The Literacy Coordinating Council is an existing education coordinating body that may fall under Section 10 (Rationalization and Coordination of Existing Inter-Agency Bodies); title only reviewed.",
+   "section": "law:RA-7165",
+   "quote": "AN ACT CREATING THE LITERACY COORDINATING COUNCIL, DEFINING IT POWERS AND FUNCTIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "The law strengthening the Literacy Coordinating Council may bear on the coordination arrangements in Section 10 (Rationalization and Coordination of Existing Inter-Agency Bodies); title only reviewed.",
+   "section": "law:RA-10122",
+   "quote": "AN ACT STRENGTHENING THE LITERACY COORDINATING COUNCIL BY AMENDING REPUBLIC ACT NO. 7165",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-11-29T00:04:33+00:00"
+ }
+}
