@@ -1,0 +1,210 @@
+{
+ "output": {
+  "target": "HB-20-11958",
+  "entity_proposed": "Dental Unit in every Rural Health Unit",
+  "proposal": "HB No. 11958, the proposed \"Local Dental Health Unit Act\", seeks to establish a dental unit, composed of a public health dentist and a trained Barangay Health Worker serving as dental aide, in every Rural Health Unit under the supervision of the Department of Health (DOH), to promote preventive dental health care in rural areas as part of the Primary Health Care Approach.",
+  "alignment": "As a government organization measure, the review should examine how the proposed dental units fit with existing primary health care structures, including the Rural Health Units and the DOH functions on dental health, whether the creation of a new unit in every Rural Health Unit duplicates existing services, and how the measure relates to the government's intent to streamline agencies and reduce overlapping functions under the Government Optimization Act (RA No. 12231). The review should also assess the division of responsibility between the DOH and local government units, given that Section 5 (Implementing Rules and Regulations) requires coordination with local government units. The measure aligns with the Human capital development priority area of the FY 2027 Budget Priorities Framework, particularly its focus on the Universal Health Care system. No LEDAC Common Legislative Agenda item corresponding to the measure was identified.",
+  "legislative_history": [
+   "HB No. 11958 was filed in the 20th Congress on November 12, 2026 by Representative Jeffrey Soriano; it is pending at the filing stage, and later stages are not reflected in available records.",
+   "HB No. 11966, filed in the same Congress, carries the same title and identical provisions in Section 1 (Short Title), Section 4 (Establishment of Dental Units in Rural Health Units) and Section 6 (Appropriations).",
+   "HB No. 10993 and HB No. 8502 of the 20th Congress carry the same title and substantially the same creation provision; HB No. 11468 of the 20th Congress proposes a dental unit in every Rural Health Unit operated by local government units, with DOH setting standards.",
+   "SB No. 1194, filed in the Senate on August 14, 2025 and pending in the Committee, carries a matching title and appears to be the counterpart measure in the other chamber.",
+   "Bills with the same or nearly the same title were filed in the 19th Congress (HB Nos. 1487, 2520, 3986, 5095 and 9343; SB No. 636) and the 18th Congress (HB Nos. 387, 1267, 1367, 3618, 5232, 5787 and 10391; SB No. 962); where status is recorded, these remained pending in the Committee."
+  ],
+  "related": [
+   {
+    "id": "HB-20-11966",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Same title and identical text in Section 4 (Establishment of Dental Units in Rural Health Units) and Section 6 (Appropriations).",
+    "section": "HB-20-11966:s4",
+    "quote": "As part of the Primary Health Care Approach, a dental unit is hereby established in every Rural Health Unit under the supervision of the Department of Health (DOH)."
+   },
+   {
+    "id": "HB-20-10993",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Same title, short title and a near-identical creation provision in Section 4 (Creation of a Dental Unit in every Rural Health Unit).",
+    "section": "HB-20-10993:s4",
+    "quote": "there is hereby created a dental unit in every rural health unit under the supervision of the Department of Health."
+   },
+   {
+    "id": "HB-20-8502",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Same title and a near-identical creation provision in Section 3 (Creation of Dental Unit).",
+    "section": "HB-20-8502:s3",
+    "quote": "As part of the Primary Health Care Approach, there is hereby created a dental unit in every rural health unit under the supervision of the Department of Health."
+   },
+   {
+    "id": "HB-20-11468",
+    "relationship": "Alternative proposal",
+    "basis": "Places the dental units in Rural Health Units operated by local government units, sets minimum staffing and limits the DOH to standards and technical assistance.",
+    "section": "HB-20-11468:s4",
+    "quote": "there is hereby created a Dental Unit in every Rural Health Unit operated or maintained by a local government unit."
+   },
+   {
+    "id": "SB-20-1194",
+    "relationship": "Counterpart in the other chamber",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-20-1194",
+    "quote": "AN ACT CREATING A DENTAL UNIT IN EVERY RURAL HEALTH UNIT UNDER THE DEPARTMENT OF HEALTH AS PART OF THE PRIMARY APPROACH"
+   },
+   {
+    "id": "HB-19-9343",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-9343",
+    "quote": "AN ACT CREATING A DENTAL UNIT IN EVERY RURAL HEALTH UNIT UNDER THE DEPARTMENT OF HEALTH AS PART OF THE PRIMARY APPROACH"
+   },
+   {
+    "id": "HB-19-1487",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-1487",
+    "quote": "AN ACT CREATING A DENTAL UNIT IN EVERY RURAL HEALTH UNIT UNDER THE DEPARTMENT OF HEALTH AS PART OF THE PRIMARY APPROACH"
+   },
+   {
+    "id": "SB-19-636",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-19-636",
+    "quote": "AN ACT CREATING A DENTAL UNIT IN EVERY RURAL HEALTH UNIT UNDER THE DEPARTMENT OF HEALTH AS PART OF THE PRIMARY APPROACH"
+   },
+   {
+    "id": "HB-18-10391",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-10391",
+    "quote": "AN ACT CREATING A DENTAL UNIT IN EVERY RURAL HEALTH UNIT UNDER THE DEPARTMENT OF HEALTH AS PART OF THE PRIMARY APPROACH"
+   },
+   {
+    "id": "SB-18-962",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-18-962",
+    "quote": "AN ACT CREATING A DENTAL UNIT IN EVERY RURAL HEALTH UNIT UNDER THE DEPARTMENT OF HEALTH AS PART OF THE PRIMARY APPROACH"
+   },
+   {
+    "id": "SB-19-2092",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed; the title proposes a dental service in every city or municipal health unit instead.",
+    "section": "meta:SB-19-2092",
+    "quote": "AN ACT CREATING A DENTAL SERVICE IN EVERY CITY OR MUNICIPAL HEALTH UNIT AS PART OF THE PRIMARY HEALTH CARE APPROACH"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-3814",
+    "label": "Overlapping functions",
+    "overlap": "Title only; the dental units under Section 4 (Establishment of Dental Units in Rural Health Units) may overlap with the dental health services bureau this law creates, subject to review of its text.",
+    "section": "law:RA-3814",
+    "quote": "An Act Creating the Bureau of Dental Health Services"
+   }
+  ],
+  "salient_features": "HB No. 11958 seeks to establish a dental unit in every Rural Health Unit under the supervision of the DOH. Its salient features are as follows:\na. Section 1 (Short Title) provides that the measure shall be known as the \"Local Dental Health Unit Act\".\nb. Section 2 (Declaration of Policy) provides that the State shall pursue the Primary Health Care Approach, undertake human resource development for it, and promote preventive dental health care in rural areas.\nc. Section 3 (Definition of Terms) provides that a Rural Health Unit is a municipal primary health facility staffed by a physician, a nurse and a midwife, and that a Dental Unit consists of a public health dentist and a trained Barangay Health Worker serving as dental aide.\nd. Section 4 (Establishment of Dental Units in Rural Health Units) provides that a dental unit shall be established in every Rural Health Unit under DOH supervision; no positions or salary grades are specified.\ne. Section 5 (Implementing Rules and Regulations) provides that the DOH, in coordination with local government units, shall issue the implementing rules within six months of effectivity.\nf. Section 6 (Appropriations) provides that initial implementation shall be charged to the current appropriation of the DOH, and that funding thereafter shall be included in the annual General Appropriations Act.",
+  "related_measures_policy": "HB No. 11958 may be considered alongside HB No. 11966, HB No. 10993 and HB No. 8502, which propose the same dental unit in every Rural Health Unit, HB No. 11468, which proposes dental units in local government-operated Rural Health Units with DOH standards, and SB No. 1194 in the Senate; similar measures were filed without enactment in the 18th and 19th Congresses. The measure aligns with the Human capital development priority area of the FY 2027 Budget Priorities Framework, in particular the Universal Health Care system. The review should assess whether Section 4 (Establishment of Dental Units in Rural Health Units) duplicates the functions of the Bureau of Dental Health Services created under RA No. 3814, how the staffing of the public health dentist and dental aide under Section 3 (Definition of Terms) will be funded and by which level of government, and whether the measure is consistent with streamlining under the Government Optimization Act (RA No. 12231).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Amount necessary for initial implementation, charged to the current fiscal year's DOH appropriation; no amount stated",
+    "section": "Section 6 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Such amount as may be necessary, to be included in the annual General Appropriations Act",
+    "section": "Section 6 (Appropriations)"
+   },
+   {
+    "item": "Members",
+    "detail": "One public health dentist and one trained Barangay Health Worker as dental aide per dental unit, in every Rural Health Unit; no positions or salary grades specified",
+    "section": "Section 3 (Definition of Terms)"
+   }
+  ],
+  "reviewer_checks": [
+   "Confirm the number of Rural Health Units covered to estimate the cost of staffing a dentist and dental aide in each, as no cost estimate or salary grade is stated.",
+   "Verify whether the dentist positions would be national (DOH) or local government positions, given that Section 4 places the units under DOH supervision while Section 5 requires coordination with local government units.",
+   "Check the title, which refers to the \"Primary Approach\" while the body refers to the Primary Health Care Approach.",
+   "Correct the typographical error in Section 9 (Effectivity), which reads \"fifteen days (15)\".",
+   "Confirm with the House the relationship of this bill to HB No. 11966, HB No. 10993 and HB No. 8502, and with the Senate the status of SB No. 1194.",
+   "Review the text and current status of RA No. 3814 to determine overlap with existing DOH dental health functions."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Same title and identical text in Section 4 (Establishment of Dental Units in Rural Health Units) and Section 6 (Appropriations).",
+   "section": "HB-20-11966:s4",
+   "quote": "As part of the Primary Health Care Approach, a dental unit is hereby established in every Rural Health Unit under the supervision of the Department of Health (DOH).",
+   "check": "verified"
+  },
+  {
+   "claim": "Same title, short title and a near-identical creation provision in Section 4 (Creation of a Dental Unit in every Rural Health Unit).",
+   "section": "HB-20-10993:s4",
+   "quote": "there is hereby created a dental unit in every rural health unit under the supervision of the Department of Health.",
+   "check": "verified"
+  },
+  {
+   "claim": "Same title and a near-identical creation provision in Section 3 (Creation of Dental Unit).",
+   "section": "HB-20-8502:s3",
+   "quote": "As part of the Primary Health Care Approach, there is hereby created a dental unit in every rural health unit under the supervision of the Department of Health.",
+   "check": "verified"
+  },
+  {
+   "claim": "Places the dental units in Rural Health Units operated by local government units, sets minimum staffing and limits the DOH to standards and technical assistance.",
+   "section": "HB-20-11468:s4",
+   "quote": "there is hereby created a Dental Unit in every Rural Health Unit operated or maintained by a local government unit.",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-20-1194",
+   "quote": "AN ACT CREATING A DENTAL UNIT IN EVERY RURAL HEALTH UNIT UNDER THE DEPARTMENT OF HEALTH AS PART OF THE PRIMARY APPROACH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-9343",
+   "quote": "AN ACT CREATING A DENTAL UNIT IN EVERY RURAL HEALTH UNIT UNDER THE DEPARTMENT OF HEALTH AS PART OF THE PRIMARY APPROACH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-1487",
+   "quote": "AN ACT CREATING A DENTAL UNIT IN EVERY RURAL HEALTH UNIT UNDER THE DEPARTMENT OF HEALTH AS PART OF THE PRIMARY APPROACH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-19-636",
+   "quote": "AN ACT CREATING A DENTAL UNIT IN EVERY RURAL HEALTH UNIT UNDER THE DEPARTMENT OF HEALTH AS PART OF THE PRIMARY APPROACH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-10391",
+   "quote": "AN ACT CREATING A DENTAL UNIT IN EVERY RURAL HEALTH UNIT UNDER THE DEPARTMENT OF HEALTH AS PART OF THE PRIMARY APPROACH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-18-962",
+   "quote": "AN ACT CREATING A DENTAL UNIT IN EVERY RURAL HEALTH UNIT UNDER THE DEPARTMENT OF HEALTH AS PART OF THE PRIMARY APPROACH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed; the title proposes a dental service in every city or municipal health unit instead.",
+   "section": "meta:SB-19-2092",
+   "quote": "AN ACT CREATING A DENTAL SERVICE IN EVERY CITY OR MUNICIPAL HEALTH UNIT AS PART OF THE PRIMARY HEALTH CARE APPROACH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title only; the dental units under Section 4 (Establishment of Dental Units in Rural Health Units) may overlap with the dental health services bureau this law creates, subject to review of its text.",
+   "section": "law:RA-3814",
+   "quote": "An Act Creating the Bureau of Dental Health Services",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "C",
+  "time": "2026-11-29T00:04:29+00:00"
+ }
+}
