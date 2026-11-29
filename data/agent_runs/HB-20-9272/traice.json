@@ -1,0 +1,317 @@
+{
+ "output": {
+  "target": "HB-20-9272",
+  "entity_proposed": "Department of Fisheries and Aquatic Resources (DFAR)",
+  "proposal": "HB No. 9272 seeks to create the Department of Fisheries and Aquatic Resources as the executive department with primary jurisdiction over the country's fishery and aquatic resources, by abolishing the Bureau of Fisheries and Aquatic Resources (BFAR) and transferring its functions, together with the NFARMC, NFRDI and other fisheries agencies, to the new Department. It aims to promote the sustainable development and management of fisheries and aquatic resources, safeguard small-scale fisherfolk and support food security.",
+  "alignment": "As a government organization measure, the review should examine how the proposed Department fits with the Department of Agriculture and its fisheries offices, including the position of Undersecretary for Fisheries and Aquatic Resources and the BFAR under RA No. 8550, and whether elevating a line bureau into a full department is consistent with the streamlining and reduction of overlapping functions under the Government Optimization Act (RA No. 12231). The review should also assess the cost of the new department-level positions and regional offices against the cost-neutral transition stated in Section 15 (Transition Period), and the Department's coordination with LGUs, which retain jurisdiction over municipal waters under Section 4 (Mandate). The measure is primarily aligned with the Food Security priority area of the FY 2027 Budget Priorities Framework, particularly its focus on climate-resilient and smart agriculture and Farm and Fisheries Clustering and Consolidation (F2C2). The measure is not among the LEDAC Common Legislative Agenda items identified.",
+  "legislative_history": [
+   "HB No. 9272 was filed on May 18, 2026 in the 20th Congress; its status is filed, with later stages not yet recorded.",
+   "HB No. 4675 (20th Congress) contains near-identical provisions, including the same Section 12 (Abolition, Transfer, and Merger of Agencies and Personnel) and Section 16 (Appropriations).",
+   "Closely matching measures were filed in the 19th Congress as HB No. 1578 and HB No. 2834.",
+   "SB No. 221 (20th Congress) is the counterpart measure in the Senate, with matching provisions on composition, the Secretary, transfers and appropriations.",
+   "Bills with similar titles were filed in the 18th Congress, including HB No. 4350, HB No. 6185 and SB No. 467, all pending in the committee; their texts were not reviewed.",
+   "Alternative proposals creating a Department of Fisheries and Aquatic Resources with a fixed appropriation of Five Billion Pesos were filed as HB No. 5452 and HB No. 3067 (20th Congress) and HB No. 483 and HB No. 5080 (19th Congress)."
+  ],
+  "related": [
+   {
+    "id": "HB-20-4675",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "HB No. 4675 carries near-identical provisions on powers, composition, the Secretary, transfers of agencies and appropriations.",
+    "section": "HB-20-4675:s16",
+    "quote": "The amount needed for the initial implementation of this Act shall be taken from the current fiscal year’s appropriation of the BFAR and all agencies herein absorbed by or attached to the Department."
+   },
+   {
+    "id": "HB-19-1578",
+    "relationship": "Filed in a past Congress",
+    "basis": "The 19th Congress bill has closely matching provisions, including three Undersecretaries, two of whom are career officers.",
+    "section": "HB-19-1578:s8",
+    "quote": "The Secretary shall be assisted by three (3) undersecretaries, who shall be appointed by the President upon the recommendation of the Secretary"
+   },
+   {
+    "id": "HB-19-2834",
+    "relationship": "Filed in a past Congress",
+    "basis": "The 19th Congress bill shares the same title and closely matching provisions, including the same regional office structure.",
+    "section": "HB-19-2834:s10",
+    "quote": "The Department may establish, operate, and maintain a regional office in the different administrative regions of the country as may be necessary."
+   },
+   {
+    "id": "SB-20-221",
+    "relationship": "Counterpart in the other chamber",
+    "basis": "SB No. 221 has the same title and matching provisions on the Secretary, the abolition of the BFAR and appropriations.",
+    "section": "SB-20-221:s7",
+    "quote": "The Secretary of the Department, hereinafter referred to as the Secretary, shall be appointed by the President subject to the confirmation of the Commission on Appointments"
+   },
+   {
+    "id": "HB-20-5452",
+    "relationship": "Alternative proposal",
+    "basis": "HB No. 5452 creates the same Department but with a fixed appropriation, a revolving fund and a separate construction fund.",
+    "section": "HB-20-5452:s16",
+    "quote": "For the effective implementation of this Act, the amount of Five Billion Pesos (Php5,000,000,000.00) is hereby appropriated from the unappropriated funds of the National Treasury"
+   },
+   {
+    "id": "HB-20-3067",
+    "relationship": "Alternative proposal",
+    "basis": "HB No. 3067 creates the same Department with a fixed appropriation and transfers the PFDA as an attached agency under the Office of the Secretary.",
+    "section": "HB-20-3067:s13",
+    "quote": "The Bureau of Fisheries and Aquatic Resources reconstituted by Republic Act No. 8550, is hereby abolished"
+   },
+   {
+    "id": "HB-19-5080",
+    "relationship": "Alternative proposal",
+    "basis": "The 19th Congress bill follows the fixed-appropriation design of HB No. 5452 rather than that of the target bill.",
+    "section": "HB-19-5080:s16",
+    "quote": "For the effective implementation of this Act, the amount of Five Billion Pesos (Ph5,000,000,000.00) is hereby appropriated from the unappropriated funds of the National Treasury"
+   },
+   {
+    "id": "HB-19-483",
+    "relationship": "Alternative proposal",
+    "basis": "The 19th Congress bill creates the same Department with a fixed appropriation and a revolving fund.",
+    "section": "HB-19-483:s16",
+    "quote": "For the effective implementation of this Act, the amount of Five Billion Pesos (P5,000,000,000.00) is hereby appropriated from the unappropriated funds of the National Treasury"
+   },
+   {
+    "id": "SB-19-369",
+    "relationship": "Alternative proposal",
+    "basis": "The 19th Congress Senate bill proposes a broader Department of Ocean, Fisheries and Aquatic Resources.",
+    "section": "SB-19-369:s1",
+    "quote": "This Act shall be known as the \"Department of Ocean, Fisheries and Aquatic Resources Act of 2022\"."
+   },
+   {
+    "id": "meta:HB-18-4350",
+    "relationship": "Title match only; text not reviewed.",
+    "basis": "The 18th Congress bill bears the same title and is recorded as pending in the committee.",
+    "section": "meta:HB-18-4350",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF FISHERIES AND AQUATIC RESOURCES, PROVIDING FOR ITS POWERS AND FUNCTIONS, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES"
+   },
+   {
+    "id": "meta:SB-18-467",
+    "relationship": "Title match only; text not reviewed.",
+    "basis": "The 18th Congress Senate bill bears a matching title and is recorded as pending in the committee.",
+    "section": "meta:SB-18-467",
+    "quote": "DEPARTMENT OF FISHERIES AND AQUATIC RESOURCES ACT: AN ACT CREATING THE DEPARTMENT OF FISHERIES AND AQUATIC RESOURCES"
+   },
+   {
+    "id": "meta:HB-18-6185",
+    "relationship": "Title match only; text not reviewed.",
+    "basis": "The 18th Congress bill bears a nearly identical title and is recorded as pending in the committee.",
+    "section": "meta:HB-18-6185",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF FISHERIES AND AQUATIC RESOURCES, PROVIDING FOR ITS POWERS AND FUNCTIONS, APPROPRIATING FUNDS THEREFORE AND FOR OTHER PURPOSES"
+   },
+   {
+    "id": "meta:HB-20-3380",
+    "relationship": "Title match only; text not reviewed.",
+    "basis": "The 20th Congress bill, filed on 2025-08-07, carries a similar title and is pending in the committee.",
+    "section": "meta:HB-20-3380",
+    "quote": "AN ACT CREATING A DEPARTMENT OF FISHERIES AND AQUATIC RESOURCES, PROVIDING FOR ITS POWERS AND FUNCTIONS, AND FOR OTHER PURPOSES"
+   },
+   {
+    "id": "meta:HB-20-4118",
+    "relationship": "Title match only; text not reviewed.",
+    "basis": "The 20th Congress bill, filed on 2025-08-27, carries a similar title and is pending in the committee.",
+    "section": "meta:HB-20-4118",
+    "quote": "AN ACT CREATING A DEPARTMENT OF FISHERIES AND AQUATIC RESOURCES, PROVIDING FOR ITS POWERS AND FUNCTIONS, AND FOR OTHER PURPOSES"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-8550",
+    "label": "Amends or repeals",
+    "overlap": "Section 12 (Abolition, Transfer, and Merger of Agencies and Personnel) abolishes the BFAR, whose functions are set in Section 65 of RA No. 8550.",
+    "section": "RA-8550:s65",
+    "quote": "As a line bureau, the BFAR shall have the following functions: (a) prepare and implement a Comprehensive National Fisheries Industry Development Plan; (b) issue licenses for the operation of commercial fishing vessels"
+   },
+   {
+    "law": "RA-8550",
+    "label": "Overlapping functions",
+    "overlap": "Section 7 (The Secretary) and Section 8 (Undersecretaries) overlap with the Department of Agriculture Undersecretary for Fisheries and Aquatic Resources created under Section 63 of RA No. 8550.",
+    "section": "RA-8550:s63",
+    "quote": "There is hereby created in the Department of Agriculture the position of Undersecretary for Fisheries and Aquatic Resources, solely for the purpose of attending to the needs of the fishing industry"
+   },
+   {
+    "law": "RA-8550",
+    "label": "Amends or repeals",
+    "overlap": "Section 12 (Abolition, Transfer, and Merger of Agencies and Personnel) transfers the NFARMC and makes a Department Undersecretary its Chairperson, modifying Section 70 of RA No. 8550.",
+    "section": "RA-8550:s70",
+    "quote": "The NFARMC shall be composed of fifteen (15) members consisting of: (a) the Undersecretary of Agriculture, as Chairman"
+   },
+   {
+    "law": "RA-8550",
+    "label": "Amends or repeals",
+    "overlap": "Section 12 (Abolition, Transfer, and Merger of Agencies and Personnel) transfers the NFRDI and changes its Governing Board leadership under Section 82 of RA No. 8550.",
+    "section": "RA-8550:s82",
+    "quote": "The Institute, which shall be attached to the Department shall serve as the primary research arm of the BFAR."
+   },
+   {
+    "law": "RA-10654",
+    "label": "Referenced in the bill",
+    "overlap": "The licensing powers in Section 5 (Powers and Functions) overlap with the fees and licenses for commercial fishing vessels set by the Department under the amended Section 6 of RA No. 8550.",
+    "section": "RA-10654:s4",
+    "quote": "license fees for Commercial Fishing Vessel Licenses (CFVL) shall be set at levels that reflect resource rent accruing from the utilization of resources and shall be determined by the Department"
+   }
+  ],
+  "salient_features": "HB No. 9272 seeks to create the Department of Fisheries and Aquatic Resources to take over the management, conservation and development of the country's fishery and aquatic resources from the BFAR and related agencies. Its salient features are as follows:\na. Section 3 (The Department of Fisheries and Aquatic Resources) provides that the Department is created in accordance with the Act.\nb. Section 4 (Mandate) provides that the Department shall have primary jurisdiction over all fishery and aquatic resources, except municipal waters, which remain under LGUs, and shall rationalize ocean sector initiatives affecting fish and marine resources.\nc. Section 5 (Powers and Functions) provides that the Department shall, among others, coordinate fisheries and oceans statutes, prepare a comprehensive fisheries management plan and an industry development program, and issue licenses for commercial fishing vessels.\nd. Section 6 (Composition) provides that the Department shall be headed by a Secretary and composed of the Office of the Secretary and the Offices of the Undersecretaries and Assistant Secretaries.\ne. Section 7 (The Secretary of the Department of Fisheries and Aquatic Resources) provides that the Secretary shall be appointed by the President, subject to confirmation by the Commission on Appointments, and shall exercise supervision and control over the Department.\nf. Section 8 (Undersecretaries) and Section 9 (Assistant Secretaries) provide for three Undersecretaries and three Assistant Secretaries, two of each being career officers; no salary grades are stated.\ng. Section 10 (Regional Offices) provides that the Department may establish regional offices, each headed by a Regional Director who may be assisted by an Assistant Regional Director, with support staff as necessary.\nh. Section 11 (Qualifications) provides that the Secretary, Undersecretaries and Assistant Secretaries must have at least seven years of competence and expertise in fisheries-related disciplines.\ni. Section 12 (Abolition, Transfer, and Merger of Agencies and Personnel) provides that the BFAR is abolished and its functions, appropriations and personnel transferred to the Department, and that the NFARMC, the NFRDI and the PFDA are transferred to the Department.\nj. Section 13 (Separation and Retirement from Service) provides that employees separated within six months as a result of the reorganization shall receive separation benefits under Executive Order No. 366, s. 2004, or retirement benefits if qualified.\nk. Section 14 (Organizational Structure and Staffing Pattern) provides that the Department shall determine its structure and create new units subject to DBM approval.\nl. Section 15 (Transition Period) provides that the transfer and reorganization shall be completed within six months, and that new positions shall not exceed the cost of positions abolished or reorganized.\nm. Section 16 (Appropriations) provides that initial funding shall come from the current appropriations of the BFAR and the absorbed or attached agencies, and thereafter from the General Appropriations Act.\nn. Section 17 (Implementing Rules and Regulations) provides that the BFAR, the CSC and the DBM, in coordination with other agencies, shall issue the implementing rules within sixty days.",
+  "related_measures_policy": "HB No. 9272 may be considered alongside HB No. 4675, which is nearly identical, its Senate counterpart SB No. 221, and the alternative proposals HB No. 5452 and HB No. 3067, which create the same Department with a fixed appropriation of Five Billion Pesos. The measure aligns with the Food Security priority area of the FY 2027 Budget Priorities Framework. The review should assess the relationship of the proposed Department with the Department of Agriculture, particularly the BFAR functions under Section 65, the Undersecretary for Fisheries and Aquatic Resources under Section 63, and the NFARMC and NFRDI under Sections 70 and 82 of RA No. 8550, as well as whether creating a new department, with additional Undersecretary, Assistant Secretary and regional positions, is consistent with the streamlining objectives of the Government Optimization Act (RA No. 12231).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "From the current fiscal year's appropriations of the BFAR and all absorbed or attached agencies; no amount stated",
+    "section": "Section 16 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Operation and maintenance to be included in the annual General Appropriations Act",
+    "section": "Section 16 (Appropriations)"
+   },
+   {
+    "item": "Position",
+    "detail": "One Secretary, three Undersecretaries and three Assistant Secretaries; no salary grades stated",
+    "section": "Section 6 (Composition); Section 8 (Undersecretaries); Section 9 (Assistant Secretaries)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Regional offices, each headed by a Regional Director with an optional Assistant Regional Director and support staff",
+    "section": "Section 10 (Regional Offices)"
+   },
+   {
+    "item": "Staffing",
+    "detail": "Organizational structure and new units subject to DBM approval; new positions not to exceed the cost of positions abolished or reorganized",
+    "section": "Section 14 (Organizational Structure and Staffing Pattern); Section 15 (Transition Period)"
+   },
+   {
+    "item": "Separation benefits",
+    "detail": "Separation benefits under Executive Order No. 366, s. 2004, or retirement benefits for affected employees",
+    "section": "Section 13 (Separation and Retirement from Service)"
+   }
+  ],
+  "reviewer_checks": [
+   "Section 17 (Implementing Rules and Regulations) tasks the BFAR with issuing the implementing rules, although Section 12 abolishes the BFAR; confirm the intended lead agency.",
+   "Section 10 (Regional Offices) refers to frontline services to \"municipal farmers\"; confirm whether municipal fisherfolk was intended.",
+   "Section 5 (Powers and Functions) refers to a \"Fisheries and Management Plan\"; check for a typographical error.",
+   "Confirm the complete text of Section 12 on the transfer of the PFDA and any other agencies absorbed or attached.",
+   "Confirm whether the cost-neutral staffing rule in Section 15 can cover the new Secretary, Undersecretary, Assistant Secretary and regional positions.",
+   "Confirm with the House and Senate the status of HB No. 4675 and SB No. 221 and any consolidation of the related measures."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "HB No. 4675 carries near-identical provisions on powers, composition, the Secretary, transfers of agencies and appropriations.",
+   "section": "HB-20-4675:s16",
+   "quote": "The amount needed for the initial implementation of this Act shall be taken from the current fiscal year’s appropriation of the BFAR and all agencies herein absorbed by or attached to the Department.",
+   "check": "verified"
+  },
+  {
+   "claim": "The 19th Congress bill has closely matching provisions, including three Undersecretaries, two of whom are career officers.",
+   "section": "HB-19-1578:s8",
+   "quote": "The Secretary shall be assisted by three (3) undersecretaries, who shall be appointed by the President upon the recommendation of the Secretary",
+   "check": "verified"
+  },
+  {
+   "claim": "The 19th Congress bill shares the same title and closely matching provisions, including the same regional office structure.",
+   "section": "HB-19-2834:s10",
+   "quote": "The Department may establish, operate, and maintain a regional office in the different administrative regions of the country as may be necessary.",
+   "check": "verified"
+  },
+  {
+   "claim": "SB No. 221 has the same title and matching provisions on the Secretary, the abolition of the BFAR and appropriations.",
+   "section": "SB-20-221:s7",
+   "quote": "The Secretary of the Department, hereinafter referred to as the Secretary, shall be appointed by the President subject to the confirmation of the Commission on Appointments",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 5452 creates the same Department but with a fixed appropriation, a revolving fund and a separate construction fund.",
+   "section": "HB-20-5452:s16",
+   "quote": "For the effective implementation of this Act, the amount of Five Billion Pesos (Php5,000,000,000.00) is hereby appropriated from the unappropriated funds of the National Treasury",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 3067 creates the same Department with a fixed appropriation and transfers the PFDA as an attached agency under the Office of the Secretary.",
+   "section": "HB-20-3067:s13",
+   "quote": "The Bureau of Fisheries and Aquatic Resources reconstituted by Republic Act No. 8550, is hereby abolished",
+   "check": "verified"
+  },
+  {
+   "claim": "The 19th Congress bill follows the fixed-appropriation design of HB No. 5452 rather than that of the target bill.",
+   "section": "HB-19-5080:s16",
+   "quote": "For the effective implementation of this Act, the amount of Five Billion Pesos (Ph5,000,000,000.00) is hereby appropriated from the unappropriated funds of the National Treasury",
+   "check": "verified"
+  },
+  {
+   "claim": "The 19th Congress bill creates the same Department with a fixed appropriation and a revolving fund.",
+   "section": "HB-19-483:s16",
+   "quote": "For the effective implementation of this Act, the amount of Five Billion Pesos (P5,000,000,000.00) is hereby appropriated from the unappropriated funds of the National Treasury",
+   "check": "verified"
+  },
+  {
+   "claim": "The 19th Congress Senate bill proposes a broader Department of Ocean, Fisheries and Aquatic Resources.",
+   "section": "SB-19-369:s1",
+   "quote": "This Act shall be known as the \"Department of Ocean, Fisheries and Aquatic Resources Act of 2022\".",
+   "check": "verified"
+  },
+  {
+   "claim": "The 18th Congress bill bears the same title and is recorded as pending in the committee.",
+   "section": "meta:HB-18-4350",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF FISHERIES AND AQUATIC RESOURCES, PROVIDING FOR ITS POWERS AND FUNCTIONS, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "The 18th Congress Senate bill bears a matching title and is recorded as pending in the committee.",
+   "section": "meta:SB-18-467",
+   "quote": "DEPARTMENT OF FISHERIES AND AQUATIC RESOURCES ACT: AN ACT CREATING THE DEPARTMENT OF FISHERIES AND AQUATIC RESOURCES",
+   "check": "verified"
+  },
+  {
+   "claim": "The 18th Congress bill bears a nearly identical title and is recorded as pending in the committee.",
+   "section": "meta:HB-18-6185",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF FISHERIES AND AQUATIC RESOURCES, PROVIDING FOR ITS POWERS AND FUNCTIONS, APPROPRIATING FUNDS THEREFORE AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "The 20th Congress bill, filed on 2025-08-07, carries a similar title and is pending in the committee.",
+   "section": "meta:HB-20-3380",
+   "quote": "AN ACT CREATING A DEPARTMENT OF FISHERIES AND AQUATIC RESOURCES, PROVIDING FOR ITS POWERS AND FUNCTIONS, AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "The 20th Congress bill, filed on 2025-08-27, carries a similar title and is pending in the committee.",
+   "section": "meta:HB-20-4118",
+   "quote": "AN ACT CREATING A DEPARTMENT OF FISHERIES AND AQUATIC RESOURCES, PROVIDING FOR ITS POWERS AND FUNCTIONS, AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 12 (Abolition, Transfer, and Merger of Agencies and Personnel) abolishes the BFAR, whose functions are set in Section 65 of RA No. 8550.",
+   "section": "RA-8550:s65",
+   "quote": "As a line bureau, the BFAR shall have the following functions: (a) prepare and implement a Comprehensive National Fisheries Industry Development Plan; (b) issue licenses for the operation of commercial fishing vessels",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 7 (The Secretary) and Section 8 (Undersecretaries) overlap with the Department of Agriculture Undersecretary for Fisheries and Aquatic Resources created under Section 63 of RA No. 8550.",
+   "section": "RA-8550:s63",
+   "quote": "There is hereby created in the Department of Agriculture the position of Undersecretary for Fisheries and Aquatic Resources, solely for the purpose of attending to the needs of the fishing industry",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 12 (Abolition, Transfer, and Merger of Agencies and Personnel) transfers the NFARMC and makes a Department Undersecretary its Chairperson, modifying Section 70 of RA No. 8550.",
+   "section": "RA-8550:s70",
+   "quote": "The NFARMC shall be composed of fifteen (15) members consisting of: (a) the Undersecretary of Agriculture, as Chairman",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 12 (Abolition, Transfer, and Merger of Agencies and Personnel) transfers the NFRDI and changes its Governing Board leadership under Section 82 of RA No. 8550.",
+   "section": "RA-8550:s82",
+   "quote": "The Institute, which shall be attached to the Department shall serve as the primary research arm of the BFAR.",
+   "check": "verified"
+  },
+  {
+   "claim": "The licensing powers in Section 5 (Powers and Functions) overlap with the fees and licenses for commercial fishing vessels set by the Department under the amended Section 6 of RA No. 8550.",
+   "section": "RA-10654:s4",
+   "quote": "license fees for Commercial Fishing Vessel Licenses (CFVL) shall be set at levels that reflect resource rent accruing from the utilization of resources and shall be determined by the Department",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-11-29T00:09:14+00:00"
+ }
+}
