@@ -1,0 +1,68 @@
+{
+ "output": {
+  "target": "HB-20-12007",
+  "entity_proposed": "Pax Silica Green Jobs and Workforce Development Program",
+  "proposal": "HB No. 12007 seeks to establish the Pax Silica Green Jobs and Workforce Development Program, with the Department of Labor and Employment (DOLE) as lead implementing agency and an Interagency Steering Committee, to develop skills, facilitate decent employment and support worker transitions in advanced-technology and environmentally sustainable industries linked to Pax Silica and comparable supply-chain initiatives.",
+  "alignment": "As a measure on government organization and mandates, the review should examine whether the Program and the Interagency Steering Committee under Section 7 (Interagency Steering Committee) duplicate existing labor market, skills development and green jobs mechanisms, including the green job determinations and incentives under RA No. 10771, and whether the coordination arrangements are consistent with the intent of the Government Optimization Act (RA No. 12231) to reduce overlapping functions in the Executive branch. The measure may be associated with the Human capital development priority area of the FY 2027 Budget Priorities Framework, given its focus on skills development, training and employment facilitation, although that priority area centers on education, the Universal Health Care system and social protection targeting. No corresponding item in the LEDAC Common Legislative Agenda was identified.",
+  "legislative_history": [
+   "HB No. 12007 was filed in the 20th Congress on November 23, 2026; its status is filed, and later stages are not yet reflected.",
+   "No earlier version, counterpart measure, substitute bill or committee report was identified."
+  ],
+  "related": [],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-10771",
+    "label": "Referenced in the bill",
+    "overlap": "Section 4 (Definition of Terms) adopts the RA No. 10771 definition of green jobs, and Section 9 (Green Jobs Verification and Environmental Integrity) leaves green job determinations and incentives to the authorities under that law.",
+    "section": "HB-20-12007:s9",
+    "quote": "Green job determinations and enterprise certifications for purposes of Republic Act No. 10771 and its incentives shall be made by the authorities designated under applicable law and rules."
+   }
+  ],
+  "salient_features": "HB No. 12007 seeks to establish the Pax Silica Green Jobs and Workforce Development Program, led by the DOLE and supported by an Interagency Steering Committee. Its salient features are as follows:\na. Section 3 (Coverage) provides that the Act applies to Philippine-based projects, enterprises, workers and training activities identified under the Program, and to projects associated with Pax Silica and comparable advanced-technology supply-chain initiatives as determined in the implementing rules.\nb. Section 5 (Establishment of the Program) provides that the Program shall identify emerging occupations and skills gaps, develop green skills pathways, facilitate employment and apprenticeships, promote occupational safety and decent work, support workers affected by technological change, and monitor environmental and employment outcomes.\nc. Section 6 (Lead Implementing Agency) provides that the DOLE shall lead the Program, chair the steering committee, formulate the national workforce plan and issue labor-related guidelines, without diminishing the powers of other agencies.\nd. Section 7 (Interagency Steering Committee) provides for a committee chaired by the Secretary of Labor and Employment and composed of ten departments and agencies, including the DTI, DENR, DOE, DOF, DICT, DepDev, CCC, TESDA and CHED.\ne. Section 8 (Skills Development and Certification) provides that TESDA, with the DOLE, CHED and stakeholders, shall develop competency standards and qualifications, and that the Program may support scholarships, upskilling and training subject to available appropriations.\nf. Section 9 (Green Jobs Verification and Environmental Integrity) provides that participation in the Program does not by itself confer green job certification, and that environmental regulators retain independent authority.\ng. Section 10 (Investment Facilitation and Incentives) provides that fiscal incentives may be granted only upon compliance with existing laws and that the Act grants no automatic tax exemption.\nh. Section 11 (Local Employment and Just Transition) provides for local workforce development and transition support for workers affected by technological change or industrial restructuring.\ni. Section 12 (Program Registry, Transparency and Annual Report) provides that the DOLE shall maintain a program registry and submit an annual report to Congress within 90 days after each calendar year.\nj. Section 13 (Appropriations) provides that initial implementation shall be charged against available appropriations of the concerned agencies, with subsequent funding included in the annual General Appropriations Act, and allows partnerships, grants and industry contributions in accordance with law.\nk. Section 14 (Implementing Rules and Regulations) provides that the DOLE, with other agencies and stakeholders, shall issue the implementing rules, including admission criteria and indicators.",
+  "related_measures_policy": "HB No. 12007 may be considered alongside RA No. 10771, on which Section 4 (Definition of Terms) and Section 9 (Green Jobs Verification and Environmental Integrity) rely for the definition, determination and incentives of green jobs. The measure may be associated with the Human capital development priority area of the FY 2027 Budget Priorities Framework. The review should assess whether the Program and the Interagency Steering Committee under Section 7 (Interagency Steering Committee) add to, or overlap with, existing labor market, skills development and green jobs mechanisms of the DOLE, TESDA and other agencies, consistent with the Government Optimization Act (RA No. 12231), and whether the funding arrangement under Section 13 (Appropriations) is adequately defined.",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Charged against available appropriations of the concerned agencies; no amount stated",
+    "section": "Section 13 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Such sums as may be necessary, included in the annual General Appropriations Act",
+    "section": "Section 13 (Appropriations)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Interagency Steering Committee of ten member agencies, chaired by the DOLE Secretary; no secretariat or positions specified",
+    "section": "Section 7 (Interagency Steering Committee)"
+   },
+   {
+    "item": "Training support",
+    "detail": "Scholarships, upskilling, recognition of prior learning and trainers' training, subject to available appropriations",
+    "section": "Section 8 (Skills Development and Certification)"
+   }
+  ],
+  "reviewer_checks": [
+   "Section 14 (Implementing Rules and Regulations): the period is written as one hundred eighty in words but (100) in figures; confirm the intended period.",
+   "Section 16 (Repealing Clause) appears within Section 15 (Separability Clause) and is headed 'Sections 16'; confirm the section structure and numbering.",
+   "Section 10 (Investment Facilitation and Incentives) repeats a sentence fragment; confirm the intended text.",
+   "Section 4 (Definition of Terms): 'renumeration' appears to be a typographical error for 'remuneration'.",
+   "Confirm the description of Pax Silica and the Philippines' participation in it, as stated in Section 4 (Definition of Terms).",
+   "Confirm the bill's status with the House of Representatives."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Section 4 (Definition of Terms) adopts the RA No. 10771 definition of green jobs, and Section 9 (Green Jobs Verification and Environmental Integrity) leaves green job determinations and incentives to the authorities under that law.",
+   "section": "HB-20-12007:s9",
+   "quote": "Green job determinations and enterprise certifications for purposes of Republic Act No. 10771 and its incentives shall be made by the authorities designated under applicable law and rules.",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-11-29T00:04:15+00:00"
+ }
+}
