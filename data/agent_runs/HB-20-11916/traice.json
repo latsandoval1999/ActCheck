@@ -1,0 +1,83 @@
+{
+ "output": {
+  "target": "HB-20-11916",
+  "entity_proposed": "Decentralization and Local Autonomy Review Commission (the Commission)",
+  "proposal": "HB No. 11916 seeks to create a temporary, three-year congressional Decentralization and Local Autonomy Review Commission to review RA No. 7160 (Local Government Code of 1991) and the outcomes of decentralization, and to recommend specific, measurable and time-bound legislative and administrative reforms to give full effect to local autonomy.",
+  "alignment": "As a government organization measure, the review should examine how the proposed Commission, its Technical Secretariat and the Decentralization Policy Advisory Council relate to existing bodies with mandates on local governance and decentralization, whether the three-year time-bound design avoids creating permanent overlapping structures, and how the measure relates to the streamlining and reduction of overlapping functions under the Government Optimization Act (RA No. 12231). The Commission is lodged in Congress, with the Philippine Institute for Development Studies (PIDS) as research arm and Executive agencies, including the DBM, participating through the Advisory Council. The measure aligns with the FY 2027 Budget Priorities Framework priority area on the Implementation of Full Devolution to LGUs, particularly its focus on a calibrated transition to full devolution, capacity building and fiscal support for disadvantaged LGUs. No corresponding measure on the LEDAC Common Legislative Agenda was identified.",
+  "legislative_history": [
+   "HB No. 11916 was filed in the 20th Congress on November 11, 2026 by Representative Yedda Marie K. Romualdez.",
+   "Its current status is Filed (pending); later stages are not reflected in the available records.",
+   "No earlier version, counterpart measure in the Senate, substitute bill or committee report on the same subject was identified."
+  ],
+  "related": [],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-7160",
+    "label": "Referenced in the bill",
+    "overlap": "Section 2 (Declaration of Policy), Section 4 (Creation of the Commission) and Section 8 (Scope of Review) make RA No. 7160 the object of the review, while Section 14 (Repealing Clause) states the Act does not amend it.",
+    "section": "HB-20-11916:s14",
+    "quote": "Nothing in this Act shall be construed as an amendment of Local Government Code of 1991."
+   }
+  ],
+  "salient_features": "HB No. 11916 seeks to create a ten-member congressional Decentralization and Local Autonomy Review Commission with a three-year mandate to review the Local Government Code of 1991 and the outcomes of decentralization, and to recommend reforms that give full effect to local autonomy. Its salient features are as follows:\na. Section 2 (Declaration of Policy) provides that the State shall review RA No. 7160 and the outcomes of decentralization to ensure the proper allocation of powers, responsibilities and resources among LGUs, citing the constitutional mandate on local autonomy.\nb. Section 3 (Objectives) provides that the Commission shall evaluate decentralization outcomes, strengthen LGU capacity, financial management, accountability and local participation, and set specific, measurable and time-bound recommendations, including amendments to the Local Government Code and related laws.\nc. Section 4 (Creation of the Commission) creates the Decentralization and Local Autonomy Review Commission to review the Local Government Code and recommend specific and time-bound reforms.\nd. Section 5 (Composition) provides that the Commission shall have ten (10) members, five (5) each from the Senate and the House of Representatives, co-chaired by the Chairpersons of the respective Committees on Local Government, with the other members designated by the Senate President and the Speaker; members serve without compensation but are entitled to reimbursement of actual and necessary expenses.\ne. Section 6 (Duration) provides that the Commission shall organize within thirty (30) days from effectivity and complete its mandate within three (3) years from its organization.\nf. Section 7 (Powers and Functions) provides that the Commission shall, among others, review the Code and identify provisions to be amended, clarified or repealed, formulate short- and long-term recommendations, approve its work plan and budget including personnel compensation, hire temporary, contractual or consultancy personnel, conduct hearings, issue subpoenas, require data from government offices and LGUs, and conduct multi-stakeholder consultations.\ng. Section 8 (Scope of Review) provides that the review shall cover the delivery of basic services and the equitable treatment of LGUs, in light of the Code's operative principles of decentralization.\nh. Section 9 (Technical Secretariat) provides that the Commission shall be assisted by a Technical Secretariat headed by an Executive Director appointed by the Commission, with no rank or salary grade specified.\ni. Section 10 (Research Arm) designates the Philippine Institute for Development Studies (PIDS) as the research arm of the Commission for its duration.\nj. Section 11 (Decentralization Policy Advisory Council) creates a twelve-member Advisory Council composed of the Secretaries of the Interior and Local Government, Budget and Management, Finance, and Economy, Planning, and Development (or representatives not lower than Undersecretary), the national presidents of the four leagues of LGUs, and four experts from the academe, civil society and the private sector, who shall attend all Commission meetings.\nk. Section 12 (Appropriations) provides that initial operations shall be charged against the available appropriations of the Senate and the House of Representatives, and thereafter included in the annual General Appropriations Act.",
+  "related_measures_policy": "HB No. 11916 may be considered in relation to RA No. 7160 (Local Government Code of 1991), which it makes the object of a comprehensive review under Section 2 (Declaration of Policy), Section 4 (Creation of the Commission) and Section 8 (Scope of Review), while Section 14 (Repealing Clause) provides that the Act does not itself amend the Code. No earlier or counterpart measure on the same subject was identified. The measure supports the FY 2027 Budget Priorities Framework priority on the Implementation of Full Devolution to LGUs. The review should assess whether the Commission's functions under Section 7 (Powers and Functions) duplicate those of existing Executive bodies with local governance and devolution mandates, the fiscal implications of the Technical Secretariat, contractual personnel and the PIDS research support, the participation of the DBM in the Advisory Council under Section 11 (Decentralization Policy Advisory Council), and whether the three-year term under Section 6 (Duration) is consistent with streamlining under RA No. 12231.",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Amount necessary (no amount stated), charged against available appropriations of the Senate and the House of Representatives",
+    "section": "Section 12 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Amount necessary for the remainder of the three-year term, including deficiencies, to be included in the annual General Appropriations Act",
+    "section": "Section 12 (Appropriations)"
+   },
+   {
+    "item": "Members",
+    "detail": "Ten (10) legislator-members serving without compensation; reimbursement of actual and necessary travel, communication and other expenses",
+    "section": "Section 5 (Composition)"
+   },
+   {
+    "item": "Position",
+    "detail": "Executive Director heading the Technical Secretariat; no rank or salary grade specified",
+    "section": "Section 9 (Technical Secretariat)"
+   },
+   {
+    "item": "Personnel",
+    "detail": "Temporary, contractual or consultancy personnel, with compensation approved by the Commission",
+    "section": "Section 7 (Powers and Functions)"
+   },
+   {
+    "item": "Support body",
+    "detail": "PIDS as research arm for the duration of the Commission",
+    "section": "Section 10 (Research Arm)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Twelve-member Decentralization Policy Advisory Council attending all Commission meetings",
+    "section": "Section 11 (Decentralization Policy Advisory Council)"
+   }
+  ],
+  "reviewer_checks": [
+   "The short title in Section 1 (Short Title) appears incomplete or garbled and should be verified against the official copy of the bill.",
+   "The enumeration in Section 7 (Powers and Functions) appears truncated after item (h); confirm the full list of powers and functions.",
+   "Section 9 (Technical Secretariat) does not specify the rank, salary grade or staffing of the Executive Director and Secretariat, which affects costing.",
+   "Section 12 (Appropriations) states no amount for initial operations; the cost of the Commission, Secretariat and PIDS support should be estimated.",
+   "Confirm with the Senate whether a counterpart measure has been filed."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Section 2 (Declaration of Policy), Section 4 (Creation of the Commission) and Section 8 (Scope of Review) make RA No. 7160 the object of the review, while Section 14 (Repealing Clause) states the Act does not amend it.",
+   "section": "HB-20-11916:s14",
+   "quote": "Nothing in this Act shall be construed as an amendment of Local Government Code of 1991.",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-11-29T00:08:40+00:00"
+ }
+}
