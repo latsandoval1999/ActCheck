@@ -1,0 +1,167 @@
+{
+ "output": {
+  "target": "HB-20-11995",
+  "entity_proposed": "Department of Skills Innovation and Workforce Development (DSID)",
+  "proposal": "HB No. 11995 seeks to convert the Technical Education and Skills Development Authority (TESDA) into a Cabinet-level Department of Skills Innovation and Workforce Development (DSID), with three new attached agencies, in order to shift skills development from a supply-driven training model to a market-driven, user-centered and lifelong system. It also provides for the rationalization of TESDA Technology Institutions and government training functions.",
+  "alignment": "As a government organization measure, the review should examine whether converting TESDA into a department and creating three new attached agencies under Section 14 (Attached Agencies) is consistent with the streamlining and reduction of overlapping functions authorized under the Government Optimization Act (RA No. 12231), and how the Department's mandate under Section 7 (Harmonization with Other Agencies and Existing Laws) would interact with those of DepEd, CHED, DOLE, DTI, DMW, PRC, PSA and LGUs, particularly the possible transfer of labor market information and apprenticeship functions. The review should also assess the fiscal impact of the new bureaus, regional and provincial offices, and the Skills Innovation Fund against the current TESDA budget base. The measure may be considered aligned with the Human Capital Development priority area of the FY 2027 Budget Priorities Framework, given its focus on equitable access to quality education; no LEDAC Common Legislative Agenda item has been identified for it.",
+  "legislative_history": [
+   "HB No. 11995 was filed in the House of Representatives in the 20th Congress on November 23, 2026 by Representative Jude A. Acidre.",
+   "The bill is at the filing stage; later stages are not yet reflected in available records.",
+   "No earlier version, counterpart Senate bill, substitute bill or committee report has been identified."
+  ],
+  "related": [],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-7796",
+    "label": "Amends or repeals",
+    "overlap": "Section 5 (Conversion of TESDA) converts the TESDA created under RA No. 7796 into the Department, and Section 32 (Repealing Clause) repeals RA No. 7796 to the extent inconsistent.",
+    "section": "HB-20-11995:s5",
+    "quote": "The Technical Education and Skills Development Authority created under Republic Act No. 7796 is hereby converted into the Department of Skills Innovation and Workforce Development."
+   },
+   {
+    "law": "RA-12313",
+    "label": "Referenced in the bill",
+    "overlap": "Section 33 (Construction of References) deems references to TESDA in the Lifelong Learning Development Framework Act to refer to the Department.",
+    "section": "HB-20-11995:s33",
+    "quote": "Republic Act No. 12313, otherwise known as the Lifelong Learning Development Framework Act"
+   },
+   {
+    "law": "RA-10968",
+    "label": "Referenced in the bill",
+    "overlap": "Section 33 (Construction of References) transfers TESDA's references and seat on the PQF National Coordinating Council under the PQF Act to the Department.",
+    "section": "HB-20-11995:s33",
+    "quote": "Republic Act No. 10968, otherwise known as the PQF Act"
+   },
+   {
+    "law": "RA-12063",
+    "label": "Overlapping functions",
+    "overlap": "Section 24 (Rights of Learners, Workers, and EBET Trainees) and the EBET functions inherited under Section 5 (Conversion of TESDA) overlap with the EBET Framework Act.",
+    "section": "HB-20-11995:s24",
+    "quote": "without prejudice to the rights of trainees as provided by Republic Act No. 12063, or the Enterprise-Based Education and Training (EBET) Framework Act"
+   },
+   {
+    "law": "RA-10687",
+    "label": "Referenced in the bill",
+    "overlap": "Section 7 (Harmonization with Other Agencies and Existing Laws) requires the Department to coordinate with UniFAST, whose student financial assistance functions may overlap with the scholarship authority under Section 14 (Attached Agencies).",
+    "section": "HB-20-11995:s7",
+    "quote": "The Department shall coordinate with UniFAST"
+   },
+   {
+    "law": "EO-5-2022",
+    "label": "Overlapping functions",
+    "overlap": "The current attachment of TESDA to DOLE would be superseded by the conversion of TESDA into a line department under Section 4 (Creation of the Department) and Section 5 (Conversion of TESDA).",
+    "section": "law:EO-5-2022",
+    "quote": "TRANSFERRING THE ATTACHMENT OF THE TECHNICAL EDUCATION AND SKILLS DEVELOPMENT AUTHORITY FROM THE DEPARTMENT OF TRADE AND INDUSTRY TO THE DEPARTMENT OF LABOR AND EMPLOYMENT"
+   },
+   {
+    "law": "RA-11192",
+    "label": "Overlapping functions",
+    "overlap": "The integration of TESDA training centers in the Cordillera into a state institute may bear on the TESDA Technology Institution rationalization under Section 18 (Devolution, Detachment, Transfer, Amalgamation, Conversion, or Phaseout of TESDA Technology Institutions).",
+    "section": "law:RA-11192",
+    "quote": "Integrating the Technical Education and Skills Development Authority (TESDA) Training Centers and TESDA-Supervised State-Run Technical-Vocational Institutions (TVIs) in the Cordillera Administrative Region"
+   }
+  ],
+  "salient_features": "HB No. 11995 seeks to convert TESDA into the Department of Skills Innovation and Workforce Development (DSID), a Cabinet-level line agency for skills development and workforce development. Its salient features are as follows:\na. Section 2 (Declaration of Policy) provides that the State shall shift from a supply-driven training model to a market-driven and user-centered skills system whose success is measured mainly by employment, income, productivity and career outcomes.\nb. Section 4 (Creation of the Department) provides that the Department shall be the primary policy, planning, standards-setting, regulatory, financing, quality assurance and workforce intelligence agency for skills development, headed by a Secretary.\nc. Section 5 (Conversion of TESDA) provides that TESDA is converted into the Department, which inherits its powers, functions, personnel, appropriations, assets, liabilities, scholarship programs, standards and regional structures, subject to reorganization.\nd. Section 6 (Mandate and Powers of the Department) provides that the Department shall formulate the National Skills and Workforce Development Plan and establish a National Skills Intelligence System operating through a National Skills Observatory, among other functions.\ne. Section 7 (Harmonization with Other Agencies and Existing Laws) provides that the Department shall not diminish the mandates of DepEd, CHED, DOLE, DTI, DMW, PRC, PSA and LGUs, and that skills-related labor market information and apprenticeship functions may be transferred to, jointly exercised with or coordinated by the Department under a transition plan.\nf. Section 9 (Secretary, Department Officials, and Staffing) provides that the Department shall be headed by a Secretary appointed by the President, assisted by Undersecretaries, Assistant Secretaries, Directors and Regional Directors per the approved staffing pattern, and may be organized into eight functional clusters; no salary grades are stated.\ng. Section 11 (Core Bureaus of the Department) provides for core bureaus, including a National Skills Intelligence and Forecasting Bureau, a Bureau of Planning, Research, Knowledge Management, and Foresight, and a Bureau of International Affairs and Linkages.\nh. Section 14 (Attached Agencies) provides for the creation of a National Skills Certification Authority, a National Skills Scholarships and Training Finance Authority, and a National Skills Training Academy, attached to the Department for policy and program coordination.\ni. Section 18 (Devolution, Detachment, Transfer, Amalgamation, Conversion, or Phaseout of TESDA Technology Institutions) provides that within a three-year transition period the Department shall submit to the President and Congress a rationalization and transition plan for all TESDA Technology Institutions, with conditions for their retention under the Department.\nj. Section 24 (Rights of Learners, Workers, and EBET Trainees) provides for the rights of learners, workers and trainees, including transparent fees, grievance mechanisms, data privacy and ownership of the Skills Passport.\nk. Section 30 (Appropriations) provides that initial implementation shall be charged against the current appropriations of TESDA and other funds identified by DBM, with continuing funding, including for the Skills Innovation Fund, to be included in the annual General Appropriations Act.\nl. Section 32 (Repealing Clause) provides for the repeal or amendment of RA No. 7796 and other inconsistent issuances, and Section 33 (Construction of References) deems references to TESDA in other laws to refer to the Department.",
+  "related_measures_policy": "No related bill in the current or past Congresses has been identified. The measure may be considered alongside RA No. 7796, which it converts and repeals through Section 5 (Conversion of TESDA) and Section 32 (Repealing Clause); RA No. 12313 and RA No. 10968, whose references to TESDA it reassigns under Section 33 (Construction of References); RA No. 12063, with which Section 24 (Rights of Learners, Workers, and EBET Trainees) is linked; and RA No. 10687, given the coordination with UniFAST required under Section 7 (Harmonization with Other Agencies and Existing Laws). It may also be read with EO No. 5 (2022) on the attachment of TESDA to DOLE and RA No. 11192 on the integration of TESDA training centers in the Cordillera. The measure aligns with the Human Capital Development priority of the FY 2027 Budget Priorities Framework. The review should assess whether the conversion and the creation of three attached agencies under Section 14 (Attached Agencies) are consistent with the Government Optimization Act (RA No. 12231), the risk of overlap with DOLE, CHED and UniFAST functions, and the incremental cost of the new structure beyond the existing TESDA budget.",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Charged against current TESDA appropriations and other funds identified by DBM; no amount stated",
+    "section": "Section 30 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Included in the annual General Appropriations Act, including stable and recurring funding for the Skills Innovation Fund",
+    "section": "Section 30 (Appropriations)"
+   },
+   {
+    "item": "Other sources",
+    "detail": "ODA, grants, donations, PPPs, industry co-financing, LGU counterpart funds and other lawful sources",
+    "section": "Section 30 (Appropriations)"
+   },
+   {
+    "item": "Position",
+    "detail": "Secretary with the rank and salary of a Department Secretary; Undersecretaries, Assistant Secretaries, Directors and Regional Directors per staffing pattern; no number or salary grades stated",
+    "section": "Section 9 (Secretary, Department Officials, and Staffing)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Core bureaus, including the National Skills Intelligence and Forecasting Bureau operating the National Skills Observatory",
+    "section": "Section 11 (Core Bureaus of the Department)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Three new attached agencies: National Skills Certification Authority, National Skills Scholarships and Training Finance Authority, National Skills Training Academy",
+    "section": "Section 14 (Attached Agencies)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Conversion of TESDA regional offices and creation of provincial offices; details to be confirmed",
+    "section": "Section 12 (Regional Offices)"
+   },
+   {
+    "item": "Initial funding",
+    "detail": "TESDA appropriations, personnel, assets and liabilities transferred to the Department",
+    "section": "Section 5 (Conversion of TESDA)"
+   }
+  ],
+  "reviewer_checks": [
+   "Verify internal cross-references in Section 14 (Attached Agencies), which refers to the Skills Innovation Fund as established under Section 20 and the National Trainer Certification System under Section 14, while the headings place them in Sections 22 and 15.",
+   "Confirm the full title of Section 18, whose heading appears truncated in the section list.",
+   "Review the full text of Sections 10, 12, 13, 15 to 17, 19 to 23 and 25 to 31, including the Skills Innovation Fund and transition provisions, for additional fiscal and staffing implications.",
+   "Assess the cost of the three new attached agencies, core bureaus and provincial offices relative to the existing TESDA budget.",
+   "Confirm with DOLE and other concerned agencies the scope of labor market information and apprenticeship functions proposed for transfer under Section 7.",
+   "Confirm the status of the bill and whether a counterpart measure has been filed in the Senate."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Section 5 (Conversion of TESDA) converts the TESDA created under RA No. 7796 into the Department, and Section 32 (Repealing Clause) repeals RA No. 7796 to the extent inconsistent.",
+   "section": "HB-20-11995:s5",
+   "quote": "The Technical Education and Skills Development Authority created under Republic Act No. 7796 is hereby converted into the Department of Skills Innovation and Workforce Development.",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 33 (Construction of References) deems references to TESDA in the Lifelong Learning Development Framework Act to refer to the Department.",
+   "section": "HB-20-11995:s33",
+   "quote": "Republic Act No. 12313, otherwise known as the Lifelong Learning Development Framework Act",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 33 (Construction of References) transfers TESDA's references and seat on the PQF National Coordinating Council under the PQF Act to the Department.",
+   "section": "HB-20-11995:s33",
+   "quote": "Republic Act No. 10968, otherwise known as the PQF Act",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 24 (Rights of Learners, Workers, and EBET Trainees) and the EBET functions inherited under Section 5 (Conversion of TESDA) overlap with the EBET Framework Act.",
+   "section": "HB-20-11995:s24",
+   "quote": "without prejudice to the rights of trainees as provided by Republic Act No. 12063, or the Enterprise-Based Education and Training (EBET) Framework Act",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 7 (Harmonization with Other Agencies and Existing Laws) requires the Department to coordinate with UniFAST, whose student financial assistance functions may overlap with the scholarship authority under Section 14 (Attached Agencies).",
+   "section": "HB-20-11995:s7",
+   "quote": "The Department shall coordinate with UniFAST",
+   "check": "verified"
+  },
+  {
+   "claim": "The current attachment of TESDA to DOLE would be superseded by the conversion of TESDA into a line department under Section 4 (Creation of the Department) and Section 5 (Conversion of TESDA).",
+   "section": "law:EO-5-2022",
+   "quote": "TRANSFERRING THE ATTACHMENT OF THE TECHNICAL EDUCATION AND SKILLS DEVELOPMENT AUTHORITY FROM THE DEPARTMENT OF TRADE AND INDUSTRY TO THE DEPARTMENT OF LABOR AND EMPLOYMENT",
+   "check": "verified"
+  },
+  {
+   "claim": "The integration of TESDA training centers in the Cordillera into a state institute may bear on the TESDA Technology Institution rationalization under Section 18 (Devolution, Detachment, Transfer, Amalgamation, Conversion, or Phaseout of TESDA Technology Institutions).",
+   "section": "law:RA-11192",
+   "quote": "Integrating the Technical Education and Skills Development Authority (TESDA) Training Centers and TESDA-Supervised State-Run Technical-Vocational Institutions (TVIs) in the Cordillera Administrative Region",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-11-29T00:04:33+00:00"
+ }
+}
