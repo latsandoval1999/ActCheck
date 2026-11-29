@@ -1,0 +1,92 @@
+{
+ "output": {
+  "target": "HB-20-11914",
+  "entity_proposed": "Philippine Medical Tourism Council (Council)",
+  "proposal": "HB No. 11914 seeks to promote and regulate medical tourism in priority areas of health care by creating the Philippine Medical Tourism Council, attached to the Department of Health, and establishing a voluntary accreditation system for participating health facilities with corresponding incentives. It aims to position the Philippines as a safe and competitive medical tourism destination without prejudice to the availability of health care services for Filipinos.",
+  "alignment": "As a government organization measure, the review should examine how the proposed Council's functions, particularly the promotion of health services to international markets under Section 4 (Philippine Medical Tourism Council) and the accreditation of facilities under Section 5 (Accreditation of Participating Health Facilities), fit with the existing mandates of the Department of Health, the Department of Tourism and its attached agencies, and the Board of Investments, and whether an inter-agency council is consistent with the government's intent to streamline agencies and reduce overlapping functions under the Government Optimization Act (RA No. 12231). The measure may be aligned with the Human Capital Development priority area of the FY 2027 Budget Priorities Framework, insofar as it concerns health services, although its primary orientation is the promotion of the country as a medical tourism destination rather than equitable access to health care under the Universal Health Care system. The measure is not among the priority measures of the LEDAC Common Legislative Agenda.",
+  "legislative_history": [
+   "HB No. 11914 was filed on November 11, 2026 by Representative Yedda Marie K. Romualdez in the 20th Congress.",
+   "Its current status is filed (pending); later legislative stages are not available.",
+   "No earlier version, counterpart measure, substitute bill or committee report was identified."
+  ],
+  "related": [],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-9593",
+    "label": "Referenced in the bill",
+    "overlap": "Section 2 (Declaration of Policy) invokes RA No. 9593 (Tourism Act), whose tourism promotion mandate may overlap with the Council's international promotion functions under Section 4 (Philippine Medical Tourism Council).",
+    "section": "HB-20-11914:s2",
+    "quote": "consistent with Republic Act No. 9593, otherwise known"
+   },
+   {
+    "law": "RA-11534",
+    "label": "Referenced in the bill",
+    "overlap": "Section 7 (Incentives to Accredited Health Facilities) grants access to the incentives under Title XIII of the National Internal Revenue Code, which RA No. 11534 created.",
+    "section": "law:RA-11534",
+    "quote": "CREATING THEREIN NEW TITLE XIII"
+   }
+  ],
+  "salient_features": "HB No. 11914 seeks to create the Philippine Medical Tourism Council and to establish an accreditation and incentive system for health facilities serving foreign patients in Priority Areas. Its salient features are as follows:\na. Section 2 (Declaration of Policy) provides that the State shall develop and promote the Philippines as a safe, ethical and competitive medical tourism destination, ensuring that medical tourism complements and does not prejudice the availability and accessibility of health care services for Filipinos.\nb. Section 3 (Definition of Terms) defines Accredited Health Facility, Council, Covered Services, Foreign Patient (including Filipino citizens residing abroad and accompanying dependents) and Priority Areas.\nc. Section 4 (Philippine Medical Tourism Council) provides for the creation of the Council, attached to the DOH, chaired by the Secretary of Health with the Secretary of Tourism as Co-Chairperson, and composed of the Secretaries of Finance, Foreign Affairs, and Trade and Industry, the Commissioner of Immigration and three private sector representatives; it shall identify Priority Areas within 180 days and implement a unified national program on promotion, investment, training and accreditation.\nd. Section 5 (Accreditation of Participating Health Facilities) provides that the Council shall administer a voluntary accreditation system, granted separately for each Priority Area, with a simplified system for facilities without in-patient care or with limited services.\ne. Section 6 (Accreditation Standards) provides that the Council shall set and periodically update minimum standards covering personnel, quality of care, informed consent disclosures, billing transparency, continuity of care and data privacy, proportionate to the scope and size of the facility.\nf. Section 7 (Incentives to Accredited Health Facilities) provides that accredited facilities shall be entitled to inclusion in government promotional campaigns, priority access to training, marketing cost-sharing, an additional deduction from taxable income equal to 100 percent of accreditation expenses, and endorsement for registration with the Board of Investments for incentives under Title XIII of the National Internal Revenue Code, including duty and VAT exemption on imported capital equipment.\ng. Section 8 (Entry and Stay of Foreign Patients) provides that the Bureau of Immigration and the Department of Foreign Affairs shall expedite immigration processing for endorsed foreign patients, their dependents and caregivers.\nh. Section 9 (Appropriations) provides that initial implementation shall be charged against the current appropriations of the DOH, and thereafter funding, including a dedicated fund for international promotion and for the Secretariat, shall be included in the annual General Appropriations Act.\ni. Section 10 (Implementing Rules and Regulations) provides that the Council shall promulgate the implementing rules within 90 days from effectivity.",
+  "related_measures_policy": "HB No. 11914 may be considered alongside RA No. 9593 (Tourism Act), which it invokes in Section 2 (Declaration of Policy), and the incentive framework under Title XIII of the National Internal Revenue Code introduced by RA No. 11534, to which Section 7 (Incentives to Accredited Health Facilities) links registered facilities. The measure may be aligned with the Human Capital Development priority of the FY 2027 Budget Priorities Framework. The review should assess whether the Council's promotion, investment and accreditation functions under Section 4 (Philippine Medical Tourism Council) and Section 5 (Accreditation of Participating Health Facilities) duplicate those of the DOH, the Department of Tourism and the Board of Investments, consistent with the Government Optimization Act (RA No. 12231); the revenue impact of the tax incentives under Section 7; and the size and basis of the dedicated fund and Secretariat under Section 9 (Appropriations).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Charged against the current appropriations of the DOH; no amount stated",
+    "section": "Section 9 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Such sums as may be necessary, including a dedicated fund for international promotion and for the Secretariat, in the annual GAA",
+    "section": "Section 9 (Appropriations)"
+   },
+   {
+    "item": "Support body",
+    "detail": "A Secretariat is funded but its creation, staffing and positions are not specified in the available text",
+    "section": "Section 9 (Appropriations)"
+   },
+   {
+    "item": "Members",
+    "detail": "Ex officio heads of five agencies and the Commissioner of Immigration, plus three private sector representatives; no compensation or allowances stated",
+    "section": "Section 4 (Philippine Medical Tourism Council)"
+   },
+   {
+    "item": "Program costs",
+    "detail": "Marketing development assistance through cost-sharing for international trade fairs and missions, under ceilings set by the Council",
+    "section": "Section 7 (Incentives to Accredited Health Facilities)"
+   },
+   {
+    "item": "Tax expenditure",
+    "detail": "Additional 100 percent deduction for accreditation expenses and Title XIII incentives, including duty and VAT exemption on imported capital equipment",
+    "section": "Section 7 (Incentives to Accredited Health Facilities)"
+   }
+  ],
+  "reviewer_checks": [
+   "Section 2 (Declaration of Policy) contains garbled text; verify the full wording against the official copy of the bill.",
+   "Section 4 (Philippine Medical Tourism Council) appears to end after item d of the national program; confirm whether further items or provisions on the Secretariat follow.",
+   "Section 7 (Incentives to Accredited Health Facilities) appears cut off at the end; confirm the full provision on separate accounting and any limits on the incentives.",
+   "Confirm whether the bill creates a Secretariat, its staffing and the agency providing it, since Section 9 (Appropriations) funds one.",
+   "Verify the applicable provisions of the National Internal Revenue Code, as amended, governing Title XIII incentives cited in the bill.",
+   "Confirm the bill's status and any counterpart measure with the House of Representatives and the Senate."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Section 2 (Declaration of Policy) invokes RA No. 9593 (Tourism Act), whose tourism promotion mandate may overlap with the Council's international promotion functions under Section 4 (Philippine Medical Tourism Council).",
+   "section": "HB-20-11914:s2",
+   "quote": "consistent with Republic Act No. 9593, otherwise known",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 7 (Incentives to Accredited Health Facilities) grants access to the incentives under Title XIII of the National Internal Revenue Code, which RA No. 11534 created.",
+   "section": "law:RA-11534",
+   "quote": "CREATING THEREIN NEW TITLE XIII",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-11-29T00:08:41+00:00"
+ }
+}
