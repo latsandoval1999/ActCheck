@@ -1,0 +1,212 @@
+{
+ "output": {
+  "target": "HB-20-12014",
+  "entity_proposed": "Philippine Artificial Intelligence Governance Office (the Office)",
+  "proposal": "HB No. 12014, the proposed \"AI Para sa Tao Act\", seeks to establish a comprehensive framework for the responsible development, adoption, use and governance of artificial intelligence, institutionalizing the National Artificial Intelligence Council and creating the Philippine Artificial Intelligence Governance Office. It also declares a Filipino AI Bill of Rights, sets risk-based duties for providers and deployers of AI systems, provides safeguards for creators and workers, and prescribes penalties.",
+  "alignment": "As a measure on government organization and mandates, the review should examine how the proposed Office, to be funded as a separate line item under the DICT, and the institutionalized Council relate to existing bodies with overlapping roles, notably the National Innovation Council under RA No. 11293, the National Privacy Commission under RA No. 10173, the IPOPHL under RA No. 8293, the Philippine Creative Industries Development Council under RA No. 11904, the Inter-Agency Council under RA No. 11927 and the sectoral regulators named in Section 64 (Sectoral Regulators; Non-Derogation and Coordination), and whether the arrangement is consistent with the streamlining and reduction of overlapping functions under the Government Optimization Act (RA No. 12231). The review should also note that Section 77 (Review and Adaptation) contemplates a later determination on reconstituting the Office as an independent regulatory commission. The measure may be linked to the Human Capital Development priority of the FY 2027 Budget Priorities Framework mainly through Section 20 (AI Literacy for All) and the education mission in Section 23 (Sectoral AI Missions); its alignment with that priority area's focus on education, the Universal Health Care system and social protection is partial. No corresponding item in the LEDAC Common Legislative Agenda is identified.",
+  "legislative_history": [
+   "HB No. 12014 was filed in the 20th Congress on November 23, 2026 by Representative Javier Miguel L. Benitez.",
+   "Its status is Filed; later legislative stages are not recorded.",
+   "Section 57 (National Artificial Intelligence Council) institutionalizes the National Artificial Intelligence Council established under Executive Order No. 131, series of 2026.",
+   "No earlier version, counterpart measure, substitute bill or committee report was identified."
+  ],
+  "related": [],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-8293",
+    "label": "Amends or repeals",
+    "overlap": "Section 45 (Text and Data Mining) sets rules notwithstanding Part IV of the Intellectual Property Code, and Sections 46 to 48 add copyright duties administered by the IPOPHL.",
+    "section": "HB-20-12014:s45",
+    "quote": "Notwithstanding the provisions of Part IV of Republic Act No. 8293, as amended, the reproduction and extraction of lawfully accessed works"
+   },
+   {
+    "law": "RA-10173",
+    "label": "Overlapping functions",
+    "overlap": "Section 40 (Data Governance and Cross-Border Data) and Section 64 (Sectoral Regulators; Non-Derogation and Coordination) assign the privacy aspects of AI to the NPC alongside the Office.",
+    "section": "HB-20-12014:s40",
+    "quote": "shall comply with Republic Act No. 10173, its implementing rules and regulations, and the issuances of the NPC"
+   },
+   {
+    "law": "RA-11293",
+    "label": "Overlapping functions",
+    "overlap": "Section 14 (National Artificial Intelligence Strategy and Targets) makes the NAIS-PH the AI component of the innovation strategy under RA No. 11293, and Section 57 requires coordination with the NIC.",
+    "section": "HB-20-12014:s14",
+    "quote": "the AI component of the National Innovation Agenda and Strategy Document under Section 9 of Republic Act No. 11293"
+   },
+   {
+    "law": "RA-11904",
+    "label": "Overlapping functions",
+    "overlap": "Section 50 (AI in the Creative Economy) assigns a Creative AI Adoption and Transition Program to the PCIDC and new monitoring duties to its Creative Workers' Welfare Committee.",
+    "section": "HB-20-12014:s50",
+    "quote": "Creative vouchers under Republic Act No. 11904 for access to licensed AI tools"
+   },
+   {
+    "law": "RA-8371",
+    "label": "Overlapping functions",
+    "overlap": "Section 49 (Traditional Cultural Expressions) and Section 19 (Philippine Data and Language Commons) require free and prior informed consent and joint NCIP-IPOPHL rules.",
+    "section": "HB-20-12014:s49",
+    "quote": "without the free and prior informed consent of the indigenous cultural community or indigenous people concerned, obtained in accordance with Republic Act No. 8371"
+   },
+   {
+    "law": "EO-131-2026",
+    "label": "Referenced in the bill",
+    "overlap": "Section 57 (National Artificial Intelligence Council) institutionalizes the Council created by the Executive Order.",
+    "section": "HB-20-12014:s57",
+    "quote": "The National Artificial Intelligence Council established under Executive Order No. 131, series of 2026, is hereby institutionalized"
+   },
+   {
+    "law": "RA-12009",
+    "label": "Referenced in the bill",
+    "overlap": "Section 16 (Public Procurement of AI) requires AI procurement under the New Government Procurement Act and standard AI terms from the GPPB.",
+    "section": "HB-20-12014:s16",
+    "quote": "Government entities shall procure AI systems and AI-enabled services in accordance with Republic Act No. 12009"
+   },
+   {
+    "law": "BP-881",
+    "label": "Referenced in the bill",
+    "overlap": "Section 39 (AI in Elections) makes certain AI-related violations election offenses under the Omnibus Election Code, enforced by the COMELEC.",
+    "section": "HB-20-12014:s39",
+    "quote": "shall constitute an election offense punishable under Section 264 of Batas Pambansa Blg. 881"
+   },
+   {
+    "law": "RA-11930",
+    "label": "Referenced in the bill",
+    "overlap": "Section 12 (Rights of Children and Safety of AI Companions) leaves AI-facilitated online sexual abuse of children to the OSAEC and CSAEM law.",
+    "section": "HB-20-12014:s12",
+    "quote": "shall be governed by Republic Act No. 11930"
+   },
+   {
+    "law": "RA-11927",
+    "label": "Overlapping functions",
+    "overlap": "Section 20 (AI Literacy for All) requires the AI competency and digital workforce program to be coordinated with the Inter-Agency Council under RA No. 11927.",
+    "section": "HB-20-12014:s20",
+    "quote": "in coordination with the Inter- Agency Council for Development and Competitiveness of Philippine Digital Workforce under Republic Act No. 11927"
+   }
+  ],
+  "salient_features": "HB No. 12014, the proposed \"AI Para sa Tao Act\", seeks to establish a national framework for the governance of artificial intelligence, institutionalize the National Artificial Intelligence Council and create the Philippine Artificial Intelligence Governance Office. Its salient features are as follows:\na. Section 7 (The Filipino AI Bill of Rights) provides that every person in the Philippines shall enjoy a set of rights in relation to AI systems, including the rights to safe and effective AI, equal treatment, privacy, notice, explanation and human review, which are elaborated in Sections 8 to 12 and enforced through complaints and civil actions under Section 13 (Enforcement of Rights).\nb. Section 14 (National Artificial Intelligence Strategy and Targets) provides that the Council shall update the NAIS-PH as the single national AI strategy with measurable three-year targets.\nc. Section 15 (Government as First Adopter) and Section 16 (Public Procurement of AI) provide that government entities shall pursue AI use in public services, designate accountable officials, maintain AI inventories, and procure AI under standard terms to be issued by the GPPB.\nd. Sections 17 to 23 provide for support programs, including a National MSME AI Adoption Program with vouchers or matching grants, a Philippine Data and Language Commons led by the DICT, AI literacy programs, a National AI Research and Development Agenda, regulatory sandboxes and sectoral AI missions.\ne. Section 26 (Prohibited AI Practices) and Sections 28 to 33 provide for a risk-proportionate approach that prohibits certain practices and imposes duties, registration in a National AI Register and incident reporting for high-impact AI systems.\nf. Sections 35 to 40 provide for transparency of synthetic content, duties for AI agents and online platforms, rules on AI in elections under the COMELEC, and data governance under the NPC.\ng. Sections 42 to 51 provide for the protection of creators, including a right to one's own voice and likeness, rules on text and data mining, training-content transparency, equitable remuneration for commercial AI training, human authorship rules, protection of traditional cultural expressions, and IPOPHL enforcement.\nh. Sections 52 to 54 provide for human judgment in employment decisions and an AI workforce impact notice to the DOLE before AI-related terminations.\ni. Section 57 (National Artificial Intelligence Council) and Section 58 (Composition and Meetings of the Council) provide that the Council, chaired by the Executive Secretary with the Secretary of Economy, Planning, and Development as Vice Chairperson and including the Secretary of Budget and Management among its members, shall be the principal policy and coordinating body reporting to the President, without licensing or enforcement powers except as provided by law.\nj. Section 61 (Philippine Artificial Intelligence Governance Office) and Section 62 (Powers and Functions of the Office) provide for the Office, which shall issue rules, maintain the National AI Register, operate a single complaint portal, designate high-impact AI systems and enforce the Act on matters outside the jurisdiction of sectoral regulators.\nk. Section 64 (Sectoral Regulators; Non-Derogation and Coordination) and Section 67 (Administrative Enforcement) provide that sectoral regulators shall enforce the Act within their jurisdiction through graduated sanctions, with the Office acting on all other matters.\nl. Section 77 (Review and Adaptation) provides for a review every three years, including whether the Office should be reconstituted as an independent regulatory commission.\nm. Section 78 (Transitory Provisions) provides that the Office shall be organized within 180 days, with the DICT performing its functions in the meantime, and sets phased dates of application.\nn. Section 79 (Appropriations) provides that initial funding shall be charged against the current appropriations of the DEPDev, the DICT and other agencies concerned, and thereafter included in the annual General Appropriations Act, with a separate line item for the Office under the DICT budget.",
+  "related_measures_policy": "No related bill in the current or earlier Congresses was identified for consideration alongside HB No. 12014. The measure may be considered alongside Executive Order No. 131, series of 2026, which it institutionalizes, and existing laws whose mandates it touches: RA No. 11293 (Section 14 and Section 57 on the NIC), RA No. 10173 (Section 40 on the NPC), RA No. 8293 (Sections 45 to 48 on the IPOPHL), RA No. 11904 (Section 50 on the PCIDC) and RA No. 11927 (Section 20). Its link to the Human Capital Development priority of the FY 2027 Budget Priorities Framework rests mainly on AI literacy and education. The review should assess whether a new Office under the DICT, an institutionalized Council and expanded duties for the NPC, IPOPHL, PCIDC and sectoral regulators are consistent with the Government Optimization Act (RA No. 12231), and the cost of the programs and personnel it creates.",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Charged against current appropriations of the DEPDev (Council Secretariat), the DICT (Office) and other agencies concerned, and other sources the DBM may identify; no amount stated",
+    "section": "Section 79 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Included in the annual General Appropriations Act; separate line item for the Office under the DICT budget",
+    "section": "Section 79 (Appropriations)"
+   },
+   {
+    "item": "Position",
+    "detail": "Staffing and cost plan for the Office, the Council Secretariat and additional IPOPHL personnel to be submitted with the first budget proposal",
+    "section": "Section 79 (Appropriations)"
+   },
+   {
+    "item": "Support body",
+    "detail": "New Philippine Artificial Intelligence Governance Office, organized within 180 days",
+    "section": "Section 78 (Transitory Provisions)"
+   },
+   {
+    "item": "Support body",
+    "detail": "DEPDev serves as Secretariat of the Council",
+    "section": "Section 79 (Appropriations)"
+   },
+   {
+    "item": "Members",
+    "detail": "Council of ex officio department heads plus one private sector representative and up to three members from labor, academe and civil society, each with three-year terms",
+    "section": "Section 58 (Composition and Meetings of the Council)"
+   },
+   {
+    "item": "Program",
+    "detail": "National MSME AI Adoption Program with adoption vouchers or matching grants",
+    "section": "Section 17 (AI Adoption by Micro, Small, and Medium Enterprises)"
+   },
+   {
+    "item": "Program",
+    "detail": "Philippine Data and Language Commons, within two years",
+    "section": "Section 19 (Philippine Data and Language Commons)"
+   },
+   {
+    "item": "Program",
+    "detail": "Creative AI Adoption and Transition Program, including creative vouchers",
+    "section": "Section 50 (AI in the Creative Economy)"
+   }
+  ],
+  "reviewer_checks": [
+   "Confirm the section numbering and headings: the heading of Section 25 appears garbled, Section 33 appears without its own heading, and Section 69 appears within Section 70.",
+   "Confirm the provisions that amend RA No. 8293, RA No. 11904 and RA No. 11996 as stated in the title.",
+   "Confirm the organization, head, positions and salary grades of the Office under Section 61, which are not stated in the funding provision.",
+   "Confirm the cost of the AI Skills and Talent Investment Grant (ASTIG) Program under Section 56 and the National AI Compute Commons under Section 18.",
+   "Assess the fiscal implications of reconstituting the Office as an independent regulatory commission under Section 77.",
+   "Confirm the citation of RA No. 12254 (E-Governance Act) in Section 15."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Section 45 (Text and Data Mining) sets rules notwithstanding Part IV of the Intellectual Property Code, and Sections 46 to 48 add copyright duties administered by the IPOPHL.",
+   "section": "HB-20-12014:s45",
+   "quote": "Notwithstanding the provisions of Part IV of Republic Act No. 8293, as amended, the reproduction and extraction of lawfully accessed works",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 40 (Data Governance and Cross-Border Data) and Section 64 (Sectoral Regulators; Non-Derogation and Coordination) assign the privacy aspects of AI to the NPC alongside the Office.",
+   "section": "HB-20-12014:s40",
+   "quote": "shall comply with Republic Act No. 10173, its implementing rules and regulations, and the issuances of the NPC",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 14 (National Artificial Intelligence Strategy and Targets) makes the NAIS-PH the AI component of the innovation strategy under RA No. 11293, and Section 57 requires coordination with the NIC.",
+   "section": "HB-20-12014:s14",
+   "quote": "the AI component of the National Innovation Agenda and Strategy Document under Section 9 of Republic Act No. 11293",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 50 (AI in the Creative Economy) assigns a Creative AI Adoption and Transition Program to the PCIDC and new monitoring duties to its Creative Workers' Welfare Committee.",
+   "section": "HB-20-12014:s50",
+   "quote": "Creative vouchers under Republic Act No. 11904 for access to licensed AI tools",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 49 (Traditional Cultural Expressions) and Section 19 (Philippine Data and Language Commons) require free and prior informed consent and joint NCIP-IPOPHL rules.",
+   "section": "HB-20-12014:s49",
+   "quote": "without the free and prior informed consent of the indigenous cultural community or indigenous people concerned, obtained in accordance with Republic Act No. 8371",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 57 (National Artificial Intelligence Council) institutionalizes the Council created by the Executive Order.",
+   "section": "HB-20-12014:s57",
+   "quote": "The National Artificial Intelligence Council established under Executive Order No. 131, series of 2026, is hereby institutionalized",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 16 (Public Procurement of AI) requires AI procurement under the New Government Procurement Act and standard AI terms from the GPPB.",
+   "section": "HB-20-12014:s16",
+   "quote": "Government entities shall procure AI systems and AI-enabled services in accordance with Republic Act No. 12009",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 39 (AI in Elections) makes certain AI-related violations election offenses under the Omnibus Election Code, enforced by the COMELEC.",
+   "section": "HB-20-12014:s39",
+   "quote": "shall constitute an election offense punishable under Section 264 of Batas Pambansa Blg. 881",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 12 (Rights of Children and Safety of AI Companions) leaves AI-facilitated online sexual abuse of children to the OSAEC and CSAEM law.",
+   "section": "HB-20-12014:s12",
+   "quote": "shall be governed by Republic Act No. 11930",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 20 (AI Literacy for All) requires the AI competency and digital workforce program to be coordinated with the Inter-Agency Council under RA No. 11927.",
+   "section": "HB-20-12014:s20",
+   "quote": "in coordination with the Inter- Agency Council for Development and Competitiveness of Philippine Digital Workforce under Republic Act No. 11927",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-11-29T00:04:54+00:00"
+ }
+}
