@@ -572,11 +572,39 @@
    "catch_up_added": 146,
    "catch_up_remaining": 2984,
    "pilot_scope": 0
+  },
+  {
+   "time": "2026-11-29T02:01:05+00:00",
+   "checked": {
+    "HB": [
+     11535,
+     12444
+    ]
+   },
+   "errors": {
+    "SB": "source unavailable (HTTPError: HTTP Error 403: Forbidden): check failed, NOT the same as 'no new bills'"
+   },
+   "found": 0,
+   "notes": [
+    "House: 108 numbers checked; highest published so far HB 12043; numbers above it are not yet on the House documents server"
+   ],
+   "catch_up_added": 141,
+   "catch_up_remaining": 2834,
+   "pilot_scope": 0
   }
  ],
  "backfill": {
-  "next": 7725,
+  "next": 7574,
   "absent": [
+   7613,
+   7628,
+   7629,
+   7639,
+   7640,
+   7646,
+   7647,
+   7704,
+   7719,
    7732,
    7805,
    7808,
