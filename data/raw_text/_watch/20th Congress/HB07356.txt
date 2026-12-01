@@ -1,0 +1,515 @@
+                                 Republic of the Philippines
+                               HOUSE OF REPRESENTATIVES
+                                       Quezon City                                        January 26, 2026
+                                                                                             5:23 pm
+                                    TWENTIETH CONGRESS
+                                     First Regular Session
+
+                                     HOUSE BILL NO. 7356
+
+
+
+
+                  Introduced by HON. BRIAN RAYMUND S. YAMSUAN
+
+
+
+                                              AN ACT
+     PROMOTING THE ADOPTION OF DIGITAL PAYMENTS FOR FINANCIAL
+    TRANSACTIONS OF THE GOVERNMENT AND MERCHANTS, PROVIDING
+     REGULATORY AND INSTITUTIONAL FRAMEWORKS, AND FOR OTHER
+                            PURPOSES
+
+
+                                     EXPLANATORY NOTE
+
+      The Philippines was among the first countries in the world to introduce mobile
+money services, launching its earliest platforms as far back as 2001.1 This early
+adoption laid the groundwork for a digital payments ecosystem that has steadily
+expanded over the past two decades. In 2013, digital payments accounted for only 1
+percent of total transaction volume in the country. By 2018, this figure rose to 10
+percent.2 By 2024, it had reached 57.4 percent.3
+
+       The latest 2024 Report on the Status of Digital Payments in the Philippines
+confirms this rapid transformation. At present, digital transactions comprise 57.4
+percent of total monthly retail payment volume and 59.0 percent of total transaction
+value.4 These figures reflect not only technological advancement, but also the growing
+confidence of Filipinos in digital financial services as safe, reliable, and efficient tools
+for everyday transactions. Yet despite this progress, government transactions remain
+largely cash-based.
+
+
+
+1
+  Bangko Sentral ng Pilipinas, The State of Digital Payments in the Philippines (2019)
+2
+  Ibid.
+3
+  Bangko Sentral ng Pilipinas, From Surge to Stability: Digital Payments Driving a Steady Transition
+(2024)
+4
+  Ibid.
+         For many Filipinos, dealing with government offices still means lining up for
+hours or devoting an entire day to complete a single transaction. These inefficiencies
+are often caused by frequent technical downtimes or processes that are unnecessarily
+difficult to navigate for the ordinary citizen. The result is a public service experience
+that lags far behind the realities of modern Filipino life.
+
+        This issue persists even though the legal framework has long existed. Republic
+Act No. 8792, or the Electronic Commerce Act of 2000, has recognized it as a State
+policy to promote electronic transactions in both government and the private sector in
+order to improve efficiency, transparency, and ease of doing business. More than
+twenty years later, however, the full integration of digital payments in government
+services remains uneven and incomplete.This proposed measure is a step towards
+giving concrete effect to this policy.
+
+       By mandating and standardizing the use of digital payment systems across
+government agencies, the measure aims to streamline public transactions, reduce
+delays, and eliminate avoidable friction in service delivery. Digital payments create
+clear audit trails, lessen opportunities for leakages, and minimize discretionary
+handling of funds. Most importantly, they save time and money for the Filipino people.
+
+      In view of the foregoing, the immediate passage of this measure is earnestly
+sought.
+
+
+
+
+                                                    BRIAN RAYMUND S. YAMSUAN
+                                                           Representative
+                                                        nd
+                                                       2 District of Parañaque
+                            Republic of the Philippines
+                          HOUSE OF REPRESENTATIVES
+                                  Quezon City
+
+                              TWENTIETH CONGRESS
+                               First Regular Session
+
+                               HOUSE BILL NO. 7356
+
+
+
+
+              Introduced by HON. BRIAN RAYMUND S. YAMSUAN
+
+
+
+                                       AN ACT
+  PROMOTING THE ADOPTION OF DIGITAL PAYMENTS FOR FINANCIAL
+ TRANSACTIONS OF THE GOVERNMENT AND MERCHANTS, PROVIDING
+  REGULATORY AND INSTITUTIONAL FRAMEWORKS, AND FOR OTHER
+                         PURPOSES
+Be it enacted by the Senate and House of Representatives of the Philippines in
+Congress assembled:
+
+
+Section 1. Short Title. – This Act shall be known as the “Digital Payments Act of
+2025.”
+
+
+Section 2. Declaration of Policy. – It is the declared policy of the State to
+modernize public service and commerce by promoting the universal adoption of safe,
+secure, reliable, and efficient digital payment systems. The State shall advance
+financial inclusion, ease of doing business, and good governance by ensuring that
+all government and merchant transactions are transparent, traceable, and
+accessible to every Filipino. In doing so, the State shall encourage innovation in a
+technology-neutral manner, guarantee resilience of financial services during
+disruptions, and create an enabling environment where digital payments empower
+citizens, strengthen accountability, and drive sustainable national development.
+Pursuant to this policy, the State shall:
+ a) Advance financial inclusion by ensuring that every Filipino, particularly the
+    unbanked and underserved, has access to account-based services and digital
+    payment platforms that enable secure participation in the formal economy;
+ b) Promote ease of doing business by minimizing bureaucratic red tape, lowering
+    transaction costs, and enabling faster and more convenient payment channels
+      for citizens, enterprises, and government;
+   c) Strengthen good governance and accountability                  by     requiring
+      digital transactions in government collections and disbursements to be
+      transparent, traceable, and auditable, thereby reducing opportunities for
+      corruption and leakages;
+   d) Encourage innovation in a technology-neutral manner by allowing market
+      competition, ensuring interoperability of systems, and avoiding dependence on
+      any single platform or service provider;
+   e) Guarantee resilience and continuity of financial services by ensuring that digital
+      transactions remain          functional    and accessible during public
+      emergencies, calamities, or other disruptions; and
+   f) Create an enabling regulatory and institutional environment that empowers
+      both government and merchants, particularly micro-, small, and medium
+      enterprises, to adopt and scale digital payment solutions in line with
+      international best practices.
+Through these measures, the State affirms its commitment to build a digital payment
+ecosystem and to create an enabling regulatory and institutional environment to
+accelerate its adoption across all levels of government and among merchants
+nationwide.
+
+
+Section 3. Objective. – This Act aims to facilitate transactions, arrangements, or
+exchanges of goods and services by promoting the universal use of safe, affordable,
+reliable, and efficient digital payments in financial transactions of the government and
+the general public.
+
+
+Section 4. Definition of Terms. – As used in this Act:
+
+
+   a) Access Device refers to any card, plate, code, account number, electronic serial
+      number, personal identification number, mobile device, or other information and
+      communications technology service, equipment or instrumental identifier, or
+      other means of account access that can be used to obtain money, goods,
+      services, or any other thing of value, or to initiate a transfer of funds in electronic
+      form;
+   b) Account-based Disbursement refers to the disbursement of funds such as
+      salaries, wages, allowances, and social benefits, among others, directly into the
+      transaction account of the intended recipient held in any Bangko Sentral ng
+      Pilipinas (BSP)-supervised entity as chosen by the recipient;
+   c) Basic Deposit Account (BDA) refers to the deposit product offered by banks as
+      defined under the BSP Manual of Regulations for Banks and its implementing
+      guidelines, as may be amended;
+   d) Digital Collection refers to payments made to the government, including but not
+      limited to taxes, fees, and tolls, through digital devices such as mobile phones,
+   point-of-sale systems, or computers, using bank transfers, electronic money,
+   and payment cards including credit, debit, prepaid, or stored-value cards,
+   among others;
+e) Digital disbursement refers to a mode of payment whereby disbursement of
+   money or equivalent electronic representations of legal tender, for purposes of
+   paying government expenditures, is made by crediting the target recipient’s
+   transaction account through advice to debit or electronic fund transfer facilitated
+   by any government agency or instrumentality through their respective servicing
+   bank;
+f) Digital Payment refers to monetary payment transactions between two parties
+   through a digital payment instrument by which both the payor and the payee
+   use an electronic channel;
+g) Electronic Fund Transfer refers to a transfer of funds between two transaction
+   accounts in the same or different BSP-supervised financial institutions, which
+   are initiated and received using electronic devices and channels to transmit
+   payment instructions;
+h) Electronic money (e-money) refers to electronically stored monetary value
+   issued in accordance with the BSP Manual of Regulations for Banks and the
+   Manual of Regulations for Non-Bank Financial Institutions;
+i) Financial inclusion refers to the state wherein there is effective access to a wide
+   range of financial products and services for all Filipinos;
+j) Government Servicing Payment Service Provider (PSP) refers to bank and non-
+   bank PSPs authorized to accept government funds and perform payment
+   services on behalf of government entities, including authorized government
+   depository banks (AGDBs), as defined under Department of Finance (DOF)
+   regulations;
+k) Information security standards refer to standards that protect the confidentiality,
+   integrity, availability, authenticity, and nonrepudiation of information and ensure
+   the data privacy of users of any digital payment platforms and other parties
+   involved therein;
+l) Merchant refers to a person or entity engaged in buying and selling goods,
+   services, skills, or expertise, including those engaged in leasing;
+m) Micro-payment Transactions refers to low-value payments, including payments
+   to small vendors and public transport operators, with thresholds to be
+   determined by the BSP, pursuant to the objectives of this Act;
+n) Payment Service Provider (PSP) refers to a bank or non-bank e-money issuer
+   that provides payment services to end-users, including consumers, merchants,
+   and billers, such as government institutions;
+o) Payment System refers to the set of payment instruments, processes,
+   procedures, and participants that ensure the circulation of money or movement
+   of funds, as defined under Republic Act No. 11127 or the National Payment
+   System Act;
+p) Transaction Account refers to an account, such as but not limited to a BDA or
+   e-money account held with a BSP-supervised financial institution that store,
+       send, and receive funds.
+
+
+Section 5. Adoption of Digital Payment for Government Disbursements. – All
+government entities, including but not limited to national government agencies
+(NGAs), foreign-based government agencies, government corporations, local
+government units (LGUs), state universities and colleges (SUCs), and local
+universities and colleges (LUCs), are hereby mandated to utilize safe, reliable, and
+efficient digital disbursement as the primary mode of payment of goods, services, and
+other financial obligations, including but not limited to salaries, wages, allowances,
+and cash assistance.
+
+
+Government entities shall be allowed to disburse funds directly into the recipient’s or
+beneficiary’s transaction account held in government or private financial institutions
+without the need for special arrangements with each of these financial institutions. For
+this purpose, said government entities may use the automatic debit arrangement,
+interoperable electronic fund transfer, or other appropriate facility of its government
+servicing PSP: Provided, That for individuals who, despite assistance, remain unable
+to access transaction accounts, alternative payout channels may be provided, subject
+to safeguards prescribed by the BSP and Commission on Audit (COA).
+
+
+Accountable officers of the government entities shall observe due diligence in ensuring
+the accuracy of the recipient's or beneficiary’s identity. Use of government funds
+through direct crediting shall remain transparent to state auditors.
+
+
+Government entities shall be responsible for preparing the payment instruction with
+the necessary details, including the recipient’s or beneficiary’s name, transaction
+account details, and amount, among others, only after proper authorization in
+accordance with established accounting and auditing rules and regulations.
+
+
+In case of successful digital disbursement, there shall be a recovery mechanism that
+will ensure the continuity of delivery of payment services: Provided, That in cases of
+calamities or other emergencies, where payments through digital means may be
+affected, non-digital pay-out channels may be explored.
+
+
+Section 6. Adoption of Digital Payments for Government Collections. – All
+government entities shall offer digital collection as an alternative mode of payment, in
+addition to cash, for the collection of taxes, fees, tolls, imposts, and other revenues,
+including non-income collections and receipts.
+
+
+Government entities shall utilize secure payment processing solutions to ensure
+acceptance of various digital payment methods. For this purpose, government entities
+may engage the services of established PSPs: Provided, That government entities
+shall avail only of interoperable digital payment solutions. Notwithstanding any law to
+the contrary, a partner PSP of a government entity shall not be limited to government
+servicing banks.
+
+
+Section 7. Adoption of Interoperable Digital Payment Solutions. – The BSP shall
+implement initiatives to accelerate the adoption by all PSPs of interoperable digital
+payment technologies and appropriate standards thereof, such as but not limited to
+the National Quick Response (QR) Code Standard meant to hasten the interoperability
+of QR-driven payment services and eliminate the need for the merchants and clients
+to maintain several accounts.
+
+
+In addition, government entities shall undertake measures to promote the adoption of
+the Open Finance Framework in accordance with the guidelines set forth under the
+applicable BSP rules and regulations which will enable sharing of customer-
+permissioned financial data and foster adherence to data security and privacy
+standards.
+
+
+The digital payment solutions adopted by government entities shall allow real-time
+receipt of funds by the recipient government entity, immediate issuance of electronic
+invoices and/or official receipts to payors, regular audit reports, and other technical
+features that will aid in the fulfillment of the objectives of this Act. To ensure that these
+digital payment solutions adhere to applicable international standards on information
+security, data privacy, and electronic data interchange between financial institutions,
+among others, government entities shall avail of digital payment solutions under the
+BSP’s National Retail Payment System Framework.
+
+
+Existing agreements between government entities and PSPs shall be honored until
+the respective terms thereof expire: Provided, That parties concerned shall endeavor,
+within one year from the effectivity of this Act, to implement amendments to such
+agreements with the intention of removing provisions detrimental to public interest. In
+all instances, collection and payment schemes that prevent transparency and
+accountability over public funds, as well as arrangements disadvantageous to the
+governments, shall be discontinued.
+
+
+Section 8. Technical Working Group (TWG). – There shall be a technical working
+group (TWG) composed of the COA, Department of Budget and Management (DBM),
+Department of Finance (DOF), Bureau of Treasury (BTr), Bureau of Internal Revenue
+(BIR), the Government Procurement Policy Board (GPPB) and other relevant agencies
+that will provide guidance and promote cost-efficiency and transparency in the
+procurement of digital payment solutions by government entities. Consistent with the
+respective mandates of the member-agencies, and in coordination with the COA, the
+TWG shall have the following powers and functions:
+   a) Oversee and monitor the procurement of digital payment solutions by
+      government entities and ensure that the same is in accordance with existing
+      laws, rules and regulations;
+   b) Formulate and recommend standard minimum terms and conditions for
+      engagement of PSPs, in consultation with the BSP and COA. Pursuant to its
+      mandate, the GPPB may issue procurement guidelines specific to PSPs;
+   c) Resolve implementation issues, without prejudice to the individual member-
+      agencies resolving such concerns pursuant to their respective mandates;
+   d) Call on any department, agency or office under the Executive Branch for
+      technical assistance in implementing this Act; and
+   e) Perform such other functions pursuant to the fulfillment of the objectives of this
+      Act.
+
+
+Section 9. Establishment of a Government Payment Gateway. – The BSP, in
+consultation with the DOF, DBM, COA, Department of Information and
+Communications Technology (DICT), BIR, Bureau of Customs (BOC), BTr, digital
+banking experts, academe and other appropriate public sector and banking industry
+stakeholders, may establish a government payment gateway through which all
+government entities may process digital payments made to them through PSPs,
+websites, mobile phone applications, or other access devices.
+
+
+The government payment gateway shall allow for real-time settlement of account and
+receipt of funds by the recipient government entity, immediate issuance of electronic
+invoices and/or official receipts to payors, regular audit reports, interoperability
+between digital payment technologies, and other technical features that will aid in the
+fulfillment of the objectives of this Act. Said gateway shall adhere to relevant
+international standards on information security, data privacy, and electronic data
+interchange between financial institutions.
+
+
+Section 10. Role of LGUs. – To accelerate the adoption of digital payment, LGUs
+shall, by ordinance, encourage and grant monetary and non-monetary incentives to
+merchants within their jurisdictions to adopt digital payment systems.
+LGUs shall ensure that merchants in their jurisdictions have access to appropriate
+digital payment solutions and have the capacity to effectively use the same, with due
+consideration to small and micro-merchants, including but not limited to market
+vendors, tricycle operators and food stalls. The LGUs shall extend assistance to small
+and micro-merchants to facilitate their adoption of digital transaction capability.
+Section 11. Capacity Building. – The BSP, Department of Trade and Industry (DTI),
+DILG and DICT shall provide capacity-building programs to support government
+entities and merchants in using digital payments.
+
+
+Section 12. Promotion of Digital Payment Transactions. – To optimize the benefits
+of digital payments, scale up financial inclusion, and promote sustainability, all
+government entities shall prioritize the use of safe, reliable and efficient digital payment
+in their financial transactions.
+
+
+All government entities covered by this Act shall also adopt a comprehensive incentive
+framework to encourage the use of digital payments. LGUs shall likewise grant
+incentives to merchants providing efficient digital payment systems.
+
+
+To enable the general public to adopt digital payments, micro-payment
+transactions shall be subject to graduated pricing or rendered free of any service
+charge as determined by the BSP in consultation with the merchants and the payment
+services industry, as may be represented by the BSP-accredited payment system
+management body.
+
+
+The DICT shall implement measures to further enhance the availability, accessibility,
+reliability, and cost-efficiency of internet services to support the digital financial
+transactions.
+
+
+Section 13. Consumer Protection and Redress Mechanism. – All PSPs and
+government entities shall establish accessible complaint-handling, refund, and redress
+mechanisms for digital payment users. Such mechanisms shall include timelines for
+acknowledgment and resolution of complaints, and procedures for refunds in cases of
+erroneous, unauthorized, or failed transactions. The BSP, in coordination with the
+National Privacy Commission (NPC) and the DTI, shall issue the implementing rules
+for this Section.
+
+
+Section 14. Multi-Year Roadmap for Digital Payment Adoption. – The BSP, in
+collaboration with relevant government entities, shall prepare and regularly update a
+multi-year roadmap on digital payments to ensure the timely implementation and
+optimal realization of the objectives of this Act.
+
+
+Subject to annual review, this multi-year roadmap shall be aligned with the e-
+government masterplan formulated by the DICT in consultation with other key
+government agencies, and shall, among others, set targets and outcomes, such as
+but not limited to the widespread adoption of digital payments by merchants, for a
+minimum period of five (5) years, and include strategic public and private interventions
+and possible government programs and projects.
+
+
+Section 15. Transitory Provision. – Government entities shall be responsible for
+ensuring proper transition of their respective agency’s disbursement and collection
+procedures and policies to digital payments.
+
+
+Digital disbursement shall be implemented within one (1) year from the issuance of
+the IRR of this Act: Provided, that agencies deemed capable by the BSP and COA
+may be required to comply within six (6) months.
+
+
+Digital collections shall be implemented within three (3) years from the issuance of the
+IRR, subject to tiered transition timelines to be established by the TWG as part of the
+IRR based on the readiness and capability of government entities.
+
+
+Section 16. Information Security and Data Privacy. – All digital payment systems
+shall be secured and protected at all times. The DICT, in consultation with the BSP
+and NPC, shall develop a National Digital Payment Security Framework which shall
+include, at a minimum, requirements for regular vulnerability assessments, incident
+reporting, and compliance with international cybersecurity standards.
+
+
+Section 17. Obligations of Payment Systems Providers. – All PSPs shall:
+   a) Integrate security and data privacy by design and by default in the development
+      stage of the payment systems;
+   b) Process personal and sensitive personal information in the system in
+      accordance with any of the criteria for lawful processing provided for under
+      relevant laws, rules and regulations;
+   c) Implement reasonable and appropriate organizational, physical, and technical
+      security measures for the protection of personal data and uphold the rights of
+      data subjects;
+   d) Provide reasonable and timely assistance to NGAs, government corporations,
+      LCDs, SUCs, LUCs, and/or merchants, in accordance with relevant rules and
+      regulations, to enable them to respond to a request from clients to exercise any
+      of their rights and any other correspondence, inquiry or complaint received from
+      a client or other third party in connection with the processing of the personal
+      data in the payment system;
+   e) The PSP performing the function of collection of money and/or payment of
+      transaction on behalf of the government agency shall, to the extent necessary,
+      cooperate with the COA for the examination, audit, and settlement of all
+      accounts pertaining to the revenue and receipts, and expenditures or uses of
+      funds of all NGAs, government corporations, SUCs, LUCs, and LGUs. The PSP
+      shall allow COA to perform its audit procedures and to determine whether
+      collections are complete, and the use of funds are authorized; and
+   f) Comply with the requirements indicated in the standard terms of reference or
+      standard minimum terms and conditions that may be issued by the TWG.
+
+
+Section 18. Penalties and Sanctions. – Without prejudice to the penalties and
+sanctions provided in Republic Act No. 11127 or “The National Payment Systems Act”
+and other laws, whenever any person or entity willfully violates this Act, its
+implementing rules or regulation, or directives or orders duly promulgated by the BSP
+pursuant hereto, the person or persons responsible for such violation shall be
+punished by a fine of not less than Two hundred thousand pesos (Php200,000.00) but
+not more than Two million pesos (Php2,000,000.00), or by imprisonment of not less
+than two (2) years but not more than ten (10) years, or both, at the discretion of the
+court.
+
+
+Section 19. Interpretation. – Nothing in this Act shall be construed to exempt any
+government funds in the possession of private entities from the constitutional authority
+and duty of the COA to examine, audit, and settle all accounts pertaining to the
+revenue and receipts of, and expenditures or uses of, funds and property owned or
+held in trust by, or pertaining to, the government. All digital payments involving
+government transactions under this Act shall be subject to post-audit of the COA.
+Accordingly, the COA shall promulgate the pertinent rules and regulations for all
+transactions covered by this Act.
+
+
+Section 20. Appropriations. – Government entities may include in their respective
+budget amounts for establishing and maintaining digital payment infrastructure,
+systems, and processes, including transaction fees: Provided, That the release of
+funds may be conditioned on the actual adoption of digital payments by the concerned
+government entities.
+
+
+Government entities may also top-up cash assistance with a standard amount to cover
+any transaction fees that may be incurred by recipients or beneficiaries when claiming
+or withdrawing said cash assistance from their respective transaction accounts.
+
+
+The amount necessary for the implementation of the provisions of this Act shall be
+taken from the current year’s budgets of the NGAs, government corporations, SUCs
+LUCs, and LGUs. Thereafter, such sums as may be necessary for the continued
+implementation of the Act shall be incorporated in the annual General Appropriations
+Act, corporate operating budget, or appropriation ordinance, as the case may be.
+Section 21. Congressional Oversight. – Five (5) years after the effectivity of this Act,
+and every five (5) years thereafter, Congress shall conduct a review of the
+implementation and impact of this Act to ensure its responsiveness to technological
+developments, financial inclusion goals, and consumer protection standards.
+
+
+Section 22. Implementing Rules and Regulations. – The BSP, in coordination with
+the DBM, COA, DOF, BTr, BIR, DICT, DOST, DILG, DTI, and other relevant agencies,
+shall promulgate the rules and regulations implementing the provisions of this Act
+within ninety (90) days from its effectivity.
+
+
+Section 23. Separability Clause. – If any part or provision of this Act is held
+unconstitutional or invalid, the remainder thereof not otherwise affected shall remain
+in full force and effect.
+
+
+Section 24. Repealing Clause. – All laws, decrees, executive orders, rules, and
+regulations, or parts thereof inconsistent with the provisions of this Act are hereby
+repealed or modified accordingly.
+
+
+Section 25. Effectivity. – This Act shall take effect fifteen (15) days after its
+publication in the Official Gazette or in any newspaper of general circulation.
+
+
+Approved,
+
