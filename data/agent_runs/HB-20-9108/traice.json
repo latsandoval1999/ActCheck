@@ -1,0 +1,247 @@
+{
+ "output": {
+  "target": "HB-20-9108",
+  "entity_proposed": "Animal Welfare Bureau (AWB)",
+  "proposal": "HB No. 9108 seeks to revise the Animal Welfare Act and strengthen animal welfare standards by establishing an Animal Welfare Bureau (AWB) under the Department of Agriculture, supported by an Animal Welfare Advisory Council, to set and enforce standards on the care, transport and use of animals.",
+  "alignment": "As a government organization measure, the review should examine how the proposed AWB fits with existing bodies under the Department of Agriculture, in particular the Bureau of Animal Industry, which sits on the proposed Advisory Council under Section 12 (Composition of the Advisory Council), and whether creating a new line bureau is consistent with the intent to streamline the Executive branch and reduce overlapping functions under the Government Optimization Act (RA No. 12231). The measure may be linked to the Food Security priority area of the FY 2027 Budget Priorities Framework insofar as it sets welfare standards for farm animals, transport and the import and export of live animals, although its main thrust is animal welfare regulation rather than agricultural productivity. No corresponding measure appears in the LEDAC Common Legislative Agenda.",
+  "legislative_history": [
+   "HB No. 9108 was filed on May 6, 2026 by Representative Milagros Aquino – Magsaysay; it is pending at the filing stage, and later stages are not reflected in the available records.",
+   "HB No. 1746 (20th Congress) is a near-identical House measure with the same structure, including the Director and three Assistant Directors, the Advisory Council and the ₱50,000,000 first-year appropriation.",
+   "Earlier versions creating an Animal Welfare Bureau were filed in the 19th Congress, including HB Nos. 1396, 8082, 7932, 8555 and 10232; HB Nos. 1396 and 8082 carried the same ₱50,000,000 first-year appropriation.",
+   "Other 20th Congress House measures creating an Animal Welfare Bureau with a different design (a Director appointed by the President, a Deputy Director and an Animal Welfare Board) include HB Nos. 1602 and 9771; HB No. 2080 also proposes an Animal Welfare Bureau.",
+   "In the Senate, SB Nos. 847 and 1276 (20th Congress) on a Revised Animal Welfare Act are pending in committee; title match only; text not reviewed."
+  ],
+  "related": [
+   {
+    "id": "HB-20-1746",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Same chamber and Congress with near-identical text, including Section 8 (Composition of the Bureau) and Section 68 (Appropriation).",
+    "section": "HB-20-1746:s8",
+    "quote": "The Bureau shall be headed by a Director and assisted by three (3) Assistant Directors who shall supervise the administrative, adjudicative, and technical services of the Bureau."
+   },
+   {
+    "id": "HB-19-1396",
+    "relationship": "Filed in a past Congress",
+    "basis": "A 19th Congress bill creating the Bureau with matching provisions on shelter, transport and the ₱50,000,000 first-year appropriation, though with a Board instead of a Council.",
+    "section": "HB-19-1396:s49",
+    "quote": "The initial funding to establish the Bureau shall be taking from the General Appropriations of the Department of Agriculture to the extent of the amount of 50,000,000 for the first year."
+   },
+   {
+    "id": "HB-19-8082",
+    "relationship": "Filed in a past Congress",
+    "basis": "A 19th Congress bill with closely matching provisions to HB No. 1396, including the same first-year appropriation.",
+    "section": "HB-19-8082:s50",
+    "quote": "The initial funding to establish the Bureau shall be taking from the General Appropriations of the Department of Agriculture to the extent of the amount of 50,000,000 for the first year."
+   },
+   {
+    "id": "HB-19-10232",
+    "relationship": "Filed in a past Congress",
+    "basis": "A 19th Congress bill creating the Bureau under the Department of Agriculture with matching shelter, transport and appropriation provisions, without a fixed amount.",
+    "section": "HB-19-10232:s8",
+    "quote": "The Bureau shall be headed by a Director who shall be appointed by the President as well as a Deputy Director."
+   },
+   {
+    "id": "HB-19-7932",
+    "relationship": "Filed in a past Congress",
+    "basis": "A 19th Congress bill creating the Bureau with closely matching organizational, shelter and transport provisions.",
+    "section": "HB-19-7932:s8",
+    "quote": "The Bureau shall be headed by a Director who shall be appointed by the President as well as a Deputy Director."
+   },
+   {
+    "id": "HB-19-8555",
+    "relationship": "Filed in a past Congress",
+    "basis": "A 19th Congress bill creating the Bureau with closely matching organizational, shelter and transport provisions.",
+    "section": "HB-19-8555:s8",
+    "quote": "The Bureau shall be headed by a Director who shall be appointed by the President as well as a Deputy Director."
+   },
+   {
+    "id": "HB-20-9771",
+    "relationship": "Alternative proposal",
+    "basis": "A 20th Congress bill creating the Bureau but with a Deputy Director, an Animal Welfare Board and no fixed initial appropriation.",
+    "section": "HB-20-9771:s12",
+    "quote": "The Animal Welfare Board shall be composed as follows:"
+   },
+   {
+    "id": "HB-20-1602",
+    "relationship": "Alternative proposal",
+    "basis": "A 20th Congress bill creating the Bureau with a Director appointed by the President, a Deputy Director and an Animal Welfare Board.",
+    "section": "HB-20-1602:s8",
+    "quote": "The Bureau shall be headed by a Director who shall be appointed by the President as well as a Deputy Director."
+   },
+   {
+    "id": "HB-20-2080",
+    "relationship": "Alternative proposal",
+    "basis": "A 20th Congress bill creating an Animal Welfare Bureau and revising RA No. 8485; only its Section 1 (Title) and Section 2 (Declaration of Policy) were reviewed.",
+    "section": "HB-20-2080:s1",
+    "quote": "This Act shall be known as the “Revised Animal Welfare Act of 2025”."
+   },
+   {
+    "id": "SB-20-847",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-20-847",
+    "quote": "ENACTING A REVISED ANIMAL WELFARE ACT, THEREBY REPEALING REPUBLIC ACT NO. 8485, AS AMENDED BY REPUBLIC ACT NO. 10631"
+   },
+   {
+    "id": "SB-20-1276",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-20-1276",
+    "quote": "ENACTING A REVISED ANIMAL WELFARE ACT, THEREBY REPEALING REPUBLIC ACT NO. 8485, AS AMENDED BY REPUBLIC ACT NO. 10631"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-8485",
+    "label": "Amends or repeals",
+    "overlap": "The bill revises the Animal Welfare Act, and Section 66 (Implementing Rules and Regulations) carries over existing rules and pending cases under RA No. 8485 pending the new IRR.",
+    "section": "HB-20-9108:s66",
+    "quote": "All pending administrative or criminal cases under R.A. No. 8485 shall continue under this Act."
+   },
+   {
+    "law": "RA-10631",
+    "label": "Amends or repeals",
+    "overlap": "Section 66 (Implementing Rules and Regulations) treats RA No. 8485 as amended by RA No. 10631 as the framework being revised and carries over its issuances.",
+    "section": "HB-20-9108:s66",
+    "quote": "issued pursuant to Republic Act No. 8485, as amended by R.A. No. 10631, shall remain in full force and effect insofar as they are not inconsistent with this Act."
+   },
+   {
+    "law": "RA-12308",
+    "label": "Overlapping functions",
+    "overlap": "RA No. 12308 strengthens the Bureau of Animal Industry, whose role should be delineated from the AWB functions under Section 10 (Functions of the Bureau).",
+    "section": "law:RA-12308",
+    "quote": "STRENGTHENING THE BUREAU OF ANIMAL INDUSTRY"
+   }
+  ],
+  "salient_features": "HB No. 9108 seeks to revise the Animal Welfare Act by establishing the Animal Welfare Bureau (AWB) under the Department of Agriculture. Its salient features are as follows:\na. Section 7 (Animal Welfare Bureau) provides for the establishment of the Bureau under the Department of Agriculture.\nb. Section 8 (Composition of the Bureau) provides that the Bureau shall be headed by a Director, who must be a licensed and practicing veterinarian with at least ten years of experience, assisted by three Assistant Directors for administrative, adjudicative and technical services; no salary grades are specified.\nc. Section 11 (Animal Welfare Advisory Council) and Section 12 (Composition of the Advisory Council) provide for an advisory council of eleven ex officio representatives from government agencies and sector groups and appointive members from animal welfare organizations, a veterinary professional association and the poultry, livestock and fisheries associations, with additional members as the Secretary deems necessary.\nd. Section 15 (Appointment by the Secretary) provides that non-government members are appointed by the Secretary upon Council resolution and Bureau Director endorsement, for one-year renewable terms.\ne. Sections 19 to 23 set minimum standards on food and water, shelter, veterinary care, transport facilities and natural behavior, with Section 22 (Provision of Appropriate Transport Facilities) directing the Bureau to issue transport guidelines.\nf. Sections 24 to 31 prohibit cruelty, neglect, killing, animal fighting, dog meat trading, abandonment, certain mutilations and operating an animal facility without a permit or certification.\ng. Section 64 (Role of Private Properties and Establishments) requires establishments and properties with stray animals to implement regular trap-neuter-vaccinate-return (TNVR) programs, directs LGUs to provide free or subsidized spay-neuter and vaccination services, and makes participating businesses eligible for tax incentives or certifications.\nh. Section 66 (Implementing Rules and Regulations) requires the Bureau to issue the IRR within 120 days, while existing issuances under RA No. 8485, as amended by RA No. 10631, remain in effect in the interim.\ni. Section 68 (Appropriation) provides ₱50,000,000 for the first year from the General Appropriations of the Department of Agriculture, with subsequent funding included in the annual General Appropriations Act.",
+  "related_measures_policy": "HB No. 9108 may be considered alongside HB No. 1746, a near-identical measure in the same Congress, and alongside HB Nos. 1602, 9771 and 2080, which likewise propose an Animal Welfare Bureau under the Department of Agriculture but with a different organizational design, as well as SB Nos. 847 and 1276 on a Revised Animal Welfare Act in the Senate. The measure would revise the framework of RA No. 8485, as amended by RA No. 10631, as reflected in Section 66 (Implementing Rules and Regulations). It may be linked to the Food Security priority under the FY 2027 Budget Priorities Framework through its farm animal and live animal trade provisions. The review should assess whether a separate line bureau is warranted given the mandate of the Bureau of Animal Industry under RA No. 12308 and the streamlining objectives of the Government Optimization Act (RA No. 12231), and the fiscal implications of Section 8 (Composition of the Bureau), Section 59 (Animal Welfare Fund), Section 64 (Role of Private Properties and Establishments) and Section 68 (Appropriation).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "₱50,000,000 for the first year, from the General Appropriations of the Department of Agriculture",
+    "section": "Section 68 (Appropriation)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Subsequent funding to be included in the annual General Appropriations Act",
+    "section": "Section 68 (Appropriation)"
+   },
+   {
+    "item": "Position",
+    "detail": "One Director and three Assistant Directors; salary grades not specified",
+    "section": "Section 8 (Composition of the Bureau)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Animal Welfare Advisory Council with ex officio and appointive members",
+    "section": "Section 12 (Composition of the Advisory Council)"
+   },
+   {
+    "item": "LGU services",
+    "detail": "Free or subsidized spay-neuter and vaccination services by LGUs; possible tax incentives for participating businesses",
+    "section": "Section 64 (Role of Private Properties and Establishments)"
+   }
+  ],
+  "reviewer_checks": [
+   "Confirm the interim leadership and staffing arrangements in Section 9 (Personnel and Staffing Pattern) and whether salary grades for the Director and Assistant Directors are specified.",
+   "Verify the source, size and use of the Animal Welfare Fund under Section 59 and its relation to the appropriation under Section 68.",
+   "Check the scope of Section 69 (Repealing Clause) against RA No. 8485 and RA No. 10631.",
+   "Section 64 refers to tax incentives without specifying their type or legal basis; assess revenue implications and consistency with existing tax incentive laws.",
+   "Section 12 lists non-government bodies (veterinary league association, academe) among ex officio members; check consistency with Section 15.",
+   "The heading of Section 39 appears truncated; check for typographical errors.",
+   "Confirm the status of HB No. 1746 and the Senate measures with the House and Senate."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Same chamber and Congress with near-identical text, including Section 8 (Composition of the Bureau) and Section 68 (Appropriation).",
+   "section": "HB-20-1746:s8",
+   "quote": "The Bureau shall be headed by a Director and assisted by three (3) Assistant Directors who shall supervise the administrative, adjudicative, and technical services of the Bureau.",
+   "check": "verified"
+  },
+  {
+   "claim": "A 19th Congress bill creating the Bureau with matching provisions on shelter, transport and the ₱50,000,000 first-year appropriation, though with a Board instead of a Council.",
+   "section": "HB-19-1396:s49",
+   "quote": "The initial funding to establish the Bureau shall be taking from the General Appropriations of the Department of Agriculture to the extent of the amount of 50,000,000 for the first year.",
+   "check": "verified"
+  },
+  {
+   "claim": "A 19th Congress bill with closely matching provisions to HB No. 1396, including the same first-year appropriation.",
+   "section": "HB-19-8082:s50",
+   "quote": "The initial funding to establish the Bureau shall be taking from the General Appropriations of the Department of Agriculture to the extent of the amount of 50,000,000 for the first year.",
+   "check": "verified"
+  },
+  {
+   "claim": "A 19th Congress bill creating the Bureau under the Department of Agriculture with matching shelter, transport and appropriation provisions, without a fixed amount.",
+   "section": "HB-19-10232:s8",
+   "quote": "The Bureau shall be headed by a Director who shall be appointed by the President as well as a Deputy Director.",
+   "check": "verified"
+  },
+  {
+   "claim": "A 19th Congress bill creating the Bureau with closely matching organizational, shelter and transport provisions.",
+   "section": "HB-19-7932:s8",
+   "quote": "The Bureau shall be headed by a Director who shall be appointed by the President as well as a Deputy Director.",
+   "check": "verified"
+  },
+  {
+   "claim": "A 19th Congress bill creating the Bureau with closely matching organizational, shelter and transport provisions.",
+   "section": "HB-19-8555:s8",
+   "quote": "The Bureau shall be headed by a Director who shall be appointed by the President as well as a Deputy Director.",
+   "check": "verified"
+  },
+  {
+   "claim": "A 20th Congress bill creating the Bureau but with a Deputy Director, an Animal Welfare Board and no fixed initial appropriation.",
+   "section": "HB-20-9771:s12",
+   "quote": "The Animal Welfare Board shall be composed as follows:",
+   "check": "verified"
+  },
+  {
+   "claim": "A 20th Congress bill creating the Bureau with a Director appointed by the President, a Deputy Director and an Animal Welfare Board.",
+   "section": "HB-20-1602:s8",
+   "quote": "The Bureau shall be headed by a Director who shall be appointed by the President as well as a Deputy Director.",
+   "check": "verified"
+  },
+  {
+   "claim": "A 20th Congress bill creating an Animal Welfare Bureau and revising RA No. 8485; only its Section 1 (Title) and Section 2 (Declaration of Policy) were reviewed.",
+   "section": "HB-20-2080:s1",
+   "quote": "This Act shall be known as the “Revised Animal Welfare Act of 2025”.",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-20-847",
+   "quote": "ENACTING A REVISED ANIMAL WELFARE ACT, THEREBY REPEALING REPUBLIC ACT NO. 8485, AS AMENDED BY REPUBLIC ACT NO. 10631",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-20-1276",
+   "quote": "ENACTING A REVISED ANIMAL WELFARE ACT, THEREBY REPEALING REPUBLIC ACT NO. 8485, AS AMENDED BY REPUBLIC ACT NO. 10631",
+   "check": "verified"
+  },
+  {
+   "claim": "The bill revises the Animal Welfare Act, and Section 66 (Implementing Rules and Regulations) carries over existing rules and pending cases under RA No. 8485 pending the new IRR.",
+   "section": "HB-20-9108:s66",
+   "quote": "All pending administrative or criminal cases under R.A. No. 8485 shall continue under this Act.",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 66 (Implementing Rules and Regulations) treats RA No. 8485 as amended by RA No. 10631 as the framework being revised and carries over its issuances.",
+   "section": "HB-20-9108:s66",
+   "quote": "issued pursuant to Republic Act No. 8485, as amended by R.A. No. 10631, shall remain in full force and effect insofar as they are not inconsistent with this Act.",
+   "check": "verified"
+  },
+  {
+   "claim": "RA No. 12308 strengthens the Bureau of Animal Industry, whose role should be delineated from the AWB functions under Section 10 (Functions of the Bureau).",
+   "section": "law:RA-12308",
+   "quote": "STRENGTHENING THE BUREAU OF ANIMAL INDUSTRY",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-12-06T00:10:17+00:00"
+ }
+}
