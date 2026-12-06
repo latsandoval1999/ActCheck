@@ -1,0 +1,647 @@
+{
+ "output": {
+  "target": "HB-20-8962",
+  "entity_proposed": "Department of Disaster Resilience (DDR)",
+  "proposal": "HB No. 8962 seeks to create the Department of Disaster Resilience (DDR) as the primary government agency for disaster risk reduction, preparedness, response, recovery and rehabilitation, absorbing the disaster risk reduction and management functions of the Office of Civil Defense and two DSWD bureaus and abolishing the NDRRMC. It aims to provide a single, clear direction for reducing the risk of natural hazards and the effects of climate change and for building disaster resilient communities.",
+  "alignment": "As a government organization measure, the review should examine how the proposed Department fits with existing bodies, given that Section 85 (Transfer) moves the disaster risk reduction and management functions of the OCD and of the DSWD Disaster Response Assistance and Management Bureau and National Resource and Logistics Management Bureau to the Department while the DILG, DND, DSWD, AFP, BFP, PNP and PCG retain functions on human-induced disasters, and that Section 86 (Coordination and Convergence with the Climate Change Commission) requires a convergence mechanism with the Climate Change Commission; the review should assess whether the measure reduces or adds overlapping mandates in light of the streamlining and reorganization of the Executive branch under the Government Optimization Act (RA No. 12231). The measure aligns with the Environment, Climate, and Disaster Resilience priority area of the FY 2027 Budget Priorities Framework, particularly its focus on stronger forecasting and early warning, which Section 40 (Multi-Hazard Early Warning and Risk Communication Standards) and Section 41 (Early Warning Mandate) address. The measure is not among the LEDAC Common Legislative Agenda items provided.",
+  "legislative_history": [
+   "HB No. 8962 was filed on April 22, 2026 by Representative Eric G. Yap; its status is Filed, and later stages are not reflected in the available records.",
+   "Bills with closely matching text were filed in the 19th Congress: HB Nos. 2102, 5977, 3883, 336, 6387, 3449, 3665, 48, 1263, 13 and 329, and SB No. 791.",
+   "Bills with the same or a near-identical title, whose text was not reviewed, were filed in the 19th Congress (HB Nos. 196, 452, 2737, 5223 and 5866, all pending in committee) and in the 18th Congress (HB Nos. 164, 195, 3999, 4301 and 5989).",
+   "Bills with near-identical text have been filed in the 20th Congress: HB Nos. 2844, 3245, 5615 and 8483.",
+   "Bills with the same title, whose text was not reviewed, were also filed in the 20th Congress and are pending in committee: HB No. 373 (filed June 30, 2025), HB No. 1356 (filed July 7, 2025), HB No. 3521 (filed August 12, 2025) and HB No. 3694 (filed August 13, 2025).",
+   "No Senate counterpart in the 20th Congress, substitute bill or committee report was identified."
+  ],
+  "related": [
+   {
+    "id": "HB-20-2844",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "HB No. 2844 contains near-identical provisions on the creation, Secretary, transfers and appropriations of the Department.",
+    "section": "HB-20-2844:s8",
+    "quote": "The Department shall be headed by the Secretary of Disaster Resilience"
+   },
+   {
+    "id": "HB-20-8483",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "HB No. 8483 carries the same short title and near-identical provisions, although its recorded title is blank.",
+    "section": "HB-20-8483:s8",
+    "quote": "The Department shall be headed by the Secretary of Disaster Resilience"
+   },
+   {
+    "id": "HB-20-5615",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "HB No. 5615 contains near-identical provisions on the creation, Secretary, transfers and appropriations of the Department.",
+    "section": "HB-20-5615:s8",
+    "quote": "The Department shall be headed by the Secretary of Disaster Resilience"
+   },
+   {
+    "id": "HB-20-3245",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "HB No. 3245 shares the same short title and declaration of policy and has highly similar text.",
+    "section": "HB-20-3245:s2",
+    "quote": "Protect the lives and properties of its citizens by addressing and"
+   },
+   {
+    "id": "HB-20-373",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-373",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS"
+   },
+   {
+    "id": "HB-20-1356",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-1356",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS"
+   },
+   {
+    "id": "HB-20-3521",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-3521",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS"
+   },
+   {
+    "id": "HB-20-3694",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-3694",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS"
+   },
+   {
+    "id": "HB-19-2102",
+    "relationship": "Filed in a past Congress",
+    "basis": "HB No. 2102 (19th Congress) contains closely matching provisions, including the transfer of OCD functions and abolition of the NDRRMC.",
+    "section": "HB-19-2102:s85",
+    "quote": "The NDRRMC is hereby abolished."
+   },
+   {
+    "id": "HB-19-5977",
+    "relationship": "Filed in a past Congress",
+    "basis": "HB No. 5977 (19th Congress) contains closely matching provisions, including the transfer of OCD functions and abolition of the NDRRMC.",
+    "section": "HB-19-5977:s85",
+    "quote": "The NDRRMC is hereby abolished."
+   },
+   {
+    "id": "HB-19-3883",
+    "relationship": "Filed in a past Congress",
+    "basis": "HB No. 3883 (19th Congress) contains closely matching provisions on the Department and its Secretary.",
+    "section": "HB-19-3883:s8",
+    "quote": "The Department shall be headed by the Secretary of Disaster Resilience"
+   },
+   {
+    "id": "HB-19-336",
+    "relationship": "Filed in a past Congress",
+    "basis": "HB No. 336 (19th Congress) contains closely matching provisions on the Department and its Secretary.",
+    "section": "HB-19-336:s8",
+    "quote": "The Department shall be headed by the Secretary of Disaster Resilience"
+   },
+   {
+    "id": "HB-19-6387",
+    "relationship": "Filed in a past Congress",
+    "basis": "HB No. 6387 (19th Congress) contains closely matching provisions on the Department and its Secretary.",
+    "section": "HB-19-6387:s8",
+    "quote": "The Department shall be headed by the Secretary of Disaster Resilience"
+   },
+   {
+    "id": "HB-19-3449",
+    "relationship": "Filed in a past Congress",
+    "basis": "HB No. 3449 (19th Congress) shares the short title and declaration of policy and has highly similar text.",
+    "section": "HB-19-3449:s2",
+    "quote": "Protect the lives and properties of its citizens by addressing and preventing"
+   },
+   {
+    "id": "HB-19-3665",
+    "relationship": "Filed in a past Congress",
+    "basis": "HB No. 3665 (19th Congress) shares the short title and declaration of policy and has highly similar text.",
+    "section": "HB-19-3665:s2",
+    "quote": "Protect the lives and properties of its citizens by addressing and preventing"
+   },
+   {
+    "id": "HB-19-48",
+    "relationship": "Filed in a past Congress",
+    "basis": "HB No. 48 (19th Congress) shares the short title and declaration of policy and has highly similar text.",
+    "section": "HB-19-48:s2",
+    "quote": "Protect the lives and properties of its citizens by addressing and preventing"
+   },
+   {
+    "id": "HB-19-1263",
+    "relationship": "Filed in a past Congress",
+    "basis": "HB No. 1263 (19th Congress) shares the short title and declaration of policy and has highly similar text.",
+    "section": "HB-19-1263:s2",
+    "quote": "Protect the lives and properties of its citizens by addressing and preventing"
+   },
+   {
+    "id": "SB-19-791",
+    "relationship": "Filed in a past Congress",
+    "basis": "SB No. 791 (19th Congress) is a Senate measure with the same short title and declaration of policy and highly similar text.",
+    "section": "SB-19-791:s2",
+    "quote": "Protect the lives and properties of its citizens by addressing and preventing"
+   },
+   {
+    "id": "HB-19-13",
+    "relationship": "Filed in a past Congress",
+    "basis": "HB No. 13 (19th Congress) shares the short title and declaration of policy, with somewhat lower text similarity.",
+    "section": "HB-19-13:s2",
+    "quote": "Protect the lives and properties of its citizens by addressing and preventing"
+   },
+   {
+    "id": "HB-19-329",
+    "relationship": "Filed in a past Congress",
+    "basis": "HB No. 329 (19th Congress) shares the short title and policy objectives, but its lower text similarity suggests a revised version.",
+    "section": "HB-19-329:s1",
+    "quote": "This Act shall be known as the"
+   },
+   {
+    "id": "HB-19-196",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-196",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS"
+   },
+   {
+    "id": "HB-19-452",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-452",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS"
+   },
+   {
+    "id": "HB-19-2737",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-2737",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS"
+   },
+   {
+    "id": "HB-19-5223",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-5223",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS"
+   },
+   {
+    "id": "HB-19-5866",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-5866",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS"
+   },
+   {
+    "id": "HB-18-5989",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-5989",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS"
+   },
+   {
+    "id": "HB-18-164",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-164",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE"
+   },
+   {
+    "id": "HB-18-195",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-195",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE"
+   },
+   {
+    "id": "HB-18-3999",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-3999",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE"
+   },
+   {
+    "id": "HB-18-4301",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-4301",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-10121",
+    "label": "Amends or repeals",
+    "overlap": "Section 58 (National Disaster Resilience Fund) renames the NDRRM Fund under Section 22 of RA No. 10121 and places it under the Department, Section 85 (Transfer) abolishes the NDRRMC, and Section 105 (Repealing Clause) repeals or amends inconsistent provisions of RA No. 10121.",
+    "section": "HB-20-8962:s58",
+    "quote": "is hereby renamed as the National Disaster Resilience Fund (NDRF) and shall be managed and controlled by the Department"
+   },
+   {
+    "law": "RA-7160",
+    "label": "Amends or repeals",
+    "overlap": "Section 19 (Retention of Local DRRM Offices and Creation of Local Disaster Resilience Offices) and Section 105 (Repealing Clause) modify local DRRM offices and exempt LGUs from the Personnel Services limitation under the Local Government Code.",
+    "section": "HB-20-8962:s19",
+    "quote": "Provinces, cities or municipalities shall be exempted from the Personnel Services (PS) limitation on local government budgets"
+   },
+   {
+    "law": "RA-7916",
+    "label": "Amends or repeals",
+    "overlap": "Section 105 (Repealing Clause) lists RA No. 7916 among the laws repealed or amended, without an evident related provision in the bill.",
+    "section": "HB-20-8962:s105",
+    "quote": "RA No. 7916, otherwise known as"
+   },
+   {
+    "law": "RA-9729",
+    "label": "Overlapping functions",
+    "overlap": "Section 86 (Coordination and Convergence with the Climate Change Commission) requires a convergence mechanism with the Climate Change Commission on risk assessment, information systems, capacity building and monitoring.",
+    "section": "HB-20-8962:s86",
+    "quote": "shall establish and implement a convergence mechanism to facilitate coordination on the following areas"
+   },
+   {
+    "law": "RA-10174",
+    "label": "Overlapping functions",
+    "overlap": "Section 59 (People's Survival Fund) makes the Secretary a member of the People's Survival Fund Board and has the Department facilitate LGU use of the Fund.",
+    "section": "HB-20-8962:s59",
+    "quote": "facilitate its utilization by LGUs, through ROs, to implement climate change adaptation projects of LGUs"
+   },
+   {
+    "law": "EO-52-2018",
+    "label": "Overlapping functions",
+    "overlap": "Section 90 (Program Management Office for the Earthquake Resiliency of the Greater Metro Manila Area) transfers the PMOERG created under EO No. 52, s. 2018 to the Department.",
+    "section": "HB-20-8962:s90",
+    "quote": "shall be transferred to the Department under the supervision and control of the Secretary and shall continue to exercise its mandated functions"
+   },
+   {
+    "law": "RA-9184",
+    "label": "Referenced in the bill",
+    "overlap": "Section 53 (Mandatory and Remedial Measures), Section 67 (Procurement), Section 68 (Alternative Modes of Procurement), Section 70 (Procurement from Qualified Suppliers or Contractors) and Section 71 (Framework Agreements) apply alternative procurement methods under RA No. 9184.",
+    "section": "HB-20-8962:s67",
+    "quote": "may resort to any of the Alternative Methods of Procurement provided in RA No. 9184"
+   },
+   {
+    "law": "RA-10863",
+    "label": "Referenced in the bill",
+    "overlap": "Section 42 (Management of Humanitarian Assistance), Section 61 (Donations Management) and Section 65 (Customs Duties and Tariffs on Donations) rely on Sections 120 and 121 of the CMTA for donated goods.",
+    "section": "HB-20-8962:s65",
+    "quote": "hasten the processing and release of donated goods and equipment to disaster victims"
+   },
+   {
+    "law": "RA-10821",
+    "label": "Referenced in the bill",
+    "overlap": "Section 5 (Powers and Functions of the Department) and Section 39 (Standards for Disaster Preparedness Activities) require evacuation centers to meet the standards of RA No. 10821.",
+    "section": "HB-20-8962:s39",
+    "quote": "to avoid disruption of school classes and lessen the use of school buildings and facilities as evacuation centers"
+   },
+   {
+    "law": "RA-10639",
+    "label": "Referenced in the bill",
+    "overlap": "Section 41 (Early Warning Mandate) directs the Department to require mobile alerts under RA No. 10639.",
+    "section": "HB-20-8962:s41",
+    "quote": "require mobile phone service providers to send out alerts at regular intervals in the event of an impending natural hazard"
+   },
+   {
+    "law": "RA-7581",
+    "label": "Referenced in the bill",
+    "overlap": "Section 53 (Mandatory and Remedial Measures) allows price ceilings under RA No. 7581 upon a declaration of a state of calamity.",
+    "section": "HB-20-8962:s53",
+    "quote": "Imposition of price ceiling on basic necessities and prime commodities by the President"
+   },
+   {
+    "law": "RA-6656",
+    "label": "Referenced in the bill",
+    "overlap": "Section 98 (Separation Benefits of Officials and Employees of Affected Agencies) grants separation and retirement benefits to displaced personnel under RA No. 6656.",
+    "section": "HB-20-8962:s98",
+    "quote": "shall be entitled to separation pay, retirement and other benefits in accordance with RA No. 6656"
+   },
+   {
+    "law": "RA-8439",
+    "label": "Referenced in the bill",
+    "overlap": "Section 96 (Magna Carta Benefits) extends Magna Carta benefits under RA No. 8439, RA No. 7305 and RA No. 9433 to qualified Department employees.",
+    "section": "HB-20-8962:s96",
+    "quote": "shall be covered by and entitled to the benefits under RA No. 8439"
+   }
+  ],
+  "salient_features": "HB No. 8962 seeks to create the Department of Disaster Resilience (DDR) as the lead agency for disaster risk reduction, preparedness, response, recovery and rehabilitation. Its salient features are as follows:\na. Section 4 (Creation and Mandate of the Department of Disaster Resilience) provides that the DDR is created as the primary agency leading the national effort to reduce disaster risk, respond to disasters and build forward better, and as the principal institution for safe, adaptive and disaster resilient communities.\nb. Section 5 (Powers and Functions of the Department) provides that the Department shall, among others, conduct local risk and vulnerability assessments, build evacuation centers to be maintained by LGUs, maintain an integrated disaster resilience information system, and formulate disaster resilience policies, plans and budgets.\nc. Section 8 (The Secretary) and Section 9 (Powers and Functions of the Secretary) provide that the Department shall be headed by a Secretary appointed by the President subject to confirmation, with executive, disciplinary and resource management powers; Section 10 (The Undersecretaries) and Section 11 (The Assistant Secretaries and Directors) provide for further officials, whose number and salary grades should be confirmed from the full text.\nd. Section 13 (Structure and Staffing Pattern) provides that the Department shall determine its own organizational structure and staffing pattern, and Section 14 (National Disaster Operations Center, Alternative Command Center, and DRRTI) and Section 17 (Disaster Assistance Action Center) provide for operations and support centers.\ne. Section 19 (Retention of Local DRRM Offices and Creation of Local Disaster Resilience Offices) and Section 20 (Composition and Organization of LDROs) provide that local DRRM offices are renamed Local Disaster Resilience Offices under the local chief executive, each with an officer and five permanent personnel funded from the LGU General Fund, local DRRM councils are abolished, and LGUs are exempted from the Personnel Services limitation for this purpose.\nf. Section 25 (Regional Offices) to Section 27 (Powers and Functions of ROs and NCRO) provide for regional offices that review local plans, monitor LGUs and disburse the Supplemental LDRF.\ng. Section 31 (Reconstruction and Rehabilitation Powers of the Department) provides that the Department identifies, plans and funds priority reconstruction projects, with the DPWH as primary implementor of infrastructure works.\nh. Section 36 (Establishment of a Multi-Stakeholders Convergence Unit) provides for a unit to align private sector, CSO and academe efforts, including business continuity and incentives for MSMEs.\ni. Section 40 (Multi-Hazard Early Warning and Risk Communication Standards) and Section 41 (Early Warning Mandate) provide that the Department issues integrated early warning alerts and requires mobile alerts.\nj. Section 42 (Management of Humanitarian Assistance) to Section 50 (Accreditation) provide that the Department receives, assesses, requests and regulates local and international humanitarian assistance.\nk. Section 51 (Declaration of State of Calamity) to Section 53 (Mandatory and Remedial Measures) provide for the declaration of a state of calamity and remedial measures such as price ceilings, tax relief and alternative procurement.\nl. Section 56 (Local Disaster Resilience Fund and Local Disaster Contingency Fund) to Section 60 (Multi-Donor Trust Fund) provide for local and national disaster funds, with Section 58 (National Disaster Resilience Fund) renaming the NDRRM Fund, placing it under the Department and setting aside thirty percent (30%) as a Quick Response Fund.\nm. Section 67 (Procurement) to Section 72 (Other Procurement Rules and Policies) provide for emergency and alternative procurement and framework agreements.\nn. Section 77 (Prohibited Acts) to Section 84 (Imposition of Temporary Restraining Order) provide for prohibited acts, penalties, disciplinary powers of the President over local officials, special courts and special prosecutors.\no. Section 85 (Transfer) and Section 89 (Transfer of Resources) provide that the disaster risk reduction and management functions, funds and personnel of the OCD and of two DSWD bureaus are transferred to the Department, the OCD systems serve as its core organization, and the NDRRMC is abolished; Section 90 transfers the PMOERG to the Department.\np. Section 96 (Magna Carta Benefits), Section 97 (Hazard Pay) and Section 98 (Separation Benefits of Officials and Employees of Affected Agencies) provide for employee benefits, hazard pay and separation benefits for displaced personnel.\nq. Section 99 (Appropriations) provides that initial funding comes from the current appropriations of the absorbed agencies and that funding thereafter is included in the annual General Appropriations Act.\nr. Section 101 (Joint Congressional Oversight Committee on Disaster Resilience) and Section 102 (Mandatory Review) provide for legislative oversight and periodic review of the Act.",
+  "related_measures_policy": "HB No. 8962 may be considered alongside HB Nos. 2844, 3245, 5615 and 8483 of the 20th Congress, which contain near-identical provisions, as well as HB Nos. 373, 1356, 3521 and 3694, which carry the same title, and continues proposals filed in the 19th Congress, including HB No. 2102 and SB No. 791. The measure aligns with the Environment, Climate, and Disaster Resilience priority area of the FY 2027 Budget Priorities Framework, particularly stronger forecasting and early warning. The review should assess the reorganization under Section 85 (Transfer) and Section 89 (Transfer of Resources) against the streamlining objectives of the Government Optimization Act (RA No. 12231); the effect of Section 58 (National Disaster Resilience Fund) on the NDRRM Fund under Section 22 of RA No. 10121; the interface with the Climate Change Commission under RA No. 9729 and the People's Survival Fund under RA No. 10174 as provided in Section 86 (Coordination and Convergence with the Climate Change Commission) and Section 59 (People's Survival Fund); and the fiscal impact on LGUs of Section 19 (Retention of Local DRRM Offices and Creation of Local Disaster Resilience Offices) and Section 20 (Composition and Organization of LDROs) in relation to RA No. 7160.",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Taken from the current-year appropriations of the absorbed agencies; no amount stated.",
+    "section": "Section 99 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Included in the annual General Appropriations Act.",
+    "section": "Section 99 (Appropriations)"
+   },
+   {
+    "item": "Transfer of resources",
+    "detail": "Funds, appropriations, plantilla positions and assets of the OCD (disaster risk reduction and management functions) and of two DSWD bureaus move to the Department, subject to its reorganization.",
+    "section": "Section 85 (Transfer); Section 89 (Transfer of Resources)"
+   },
+   {
+    "item": "Positions",
+    "detail": "Secretary, Undersecretaries, Assistant Secretaries and Directors; staffing pattern set by the Department; number and salary grades to be confirmed.",
+    "section": "Section 8 (The Secretary); Section 13 (Structure and Staffing Pattern)"
+   },
+   {
+    "item": "Support bodies",
+    "detail": "Regional offices, operations and command centers, a training institute, a Disaster Assistance Action Center and a Multi-Stakeholders Convergence Unit.",
+    "section": "Section 14 (National Disaster Operations Center, Alternative Command Center, and DRRTI); Section 25 (Regional Offices); Section 36 (Establishment of a Multi-Stakeholders Convergence Unit)"
+   },
+   {
+    "item": "Disaster funds",
+    "detail": "NDRRM Fund renamed the National Disaster Resilience Fund under the Department, with thirty percent (30%) as Quick Response Fund; Supplemental LDRF to LGUs.",
+    "section": "Section 58 (National Disaster Resilience Fund); Section 57 (Supplemental LDRF)"
+   },
+   {
+    "item": "LGU personnel",
+    "detail": "Each LDRO has an officer and five (5) permanent personnel funded from the LGU General Fund, with exemption from the Personnel Services limitation.",
+    "section": "Section 19 (Retention of Local DRRM Offices and Creation of Local Disaster Resilience Offices); Section 20 (Composition and Organization of LDROs)"
+   },
+   {
+    "item": "Personnel benefits",
+    "detail": "Magna Carta benefits, hazard pay, and separation and retirement benefits for displaced personnel.",
+    "section": "Section 96 (Magna Carta Benefits); Section 97 (Hazard Pay); Section 98 (Separation Benefits of Officials and Employees of Affected Agencies)"
+   },
+   {
+    "item": "Capital outlay",
+    "detail": "Establishment or construction of evacuation centers by the Department, with upkeep by LGUs.",
+    "section": "Section 5 (Powers and Functions of the Department)"
+   }
+  ],
+  "reviewer_checks": [
+   "Confirm the number of Undersecretaries, Assistant Secretaries and Directors and their salary grades under Sections 10 and 11.",
+   "Section 8 refers to confirmation by the 'Committee on Appointments'; verify the intended body.",
+   "Section 59 describes RA No. 10174 as the 'Climate Change Act of 2009', which is the short title of RA No. 9729; verify the citation.",
+   "The acronym NDRF is used both for the National Disaster Resilience Fund (Section 58) and for the national framework cited in Sections 22, 24 and 27; check for consistency.",
+   "Section 27(b) directs offices to implement 'their respective LDROs and PDROs', which appears to refer to plans; check for a typographical error.",
+   "Section 105 lists RA No. 7916 (Special Economic Zone Act) among laws repealed or amended; verify the intended provisions.",
+   "Sections 42 and 61, and Sections 67 and 68, contain overlapping provisions; check for duplication.",
+   "The heading of the section on penalties following Section 77 appears garbled; verify section numbering.",
+   "Confirm the current status of the related 20th Congress bills on the same subject with the House of Representatives."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "HB No. 2844 contains near-identical provisions on the creation, Secretary, transfers and appropriations of the Department.",
+   "section": "HB-20-2844:s8",
+   "quote": "The Department shall be headed by the Secretary of Disaster Resilience",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 8483 carries the same short title and near-identical provisions, although its recorded title is blank.",
+   "section": "HB-20-8483:s8",
+   "quote": "The Department shall be headed by the Secretary of Disaster Resilience",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 5615 contains near-identical provisions on the creation, Secretary, transfers and appropriations of the Department.",
+   "section": "HB-20-5615:s8",
+   "quote": "The Department shall be headed by the Secretary of Disaster Resilience",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 3245 shares the same short title and declaration of policy and has highly similar text.",
+   "section": "HB-20-3245:s2",
+   "quote": "Protect the lives and properties of its citizens by addressing and",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-373",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-1356",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-3521",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-3694",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 2102 (19th Congress) contains closely matching provisions, including the transfer of OCD functions and abolition of the NDRRMC.",
+   "section": "HB-19-2102:s85",
+   "quote": "The NDRRMC is hereby abolished.",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 5977 (19th Congress) contains closely matching provisions, including the transfer of OCD functions and abolition of the NDRRMC.",
+   "section": "HB-19-5977:s85",
+   "quote": "The NDRRMC is hereby abolished.",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 3883 (19th Congress) contains closely matching provisions on the Department and its Secretary.",
+   "section": "HB-19-3883:s8",
+   "quote": "The Department shall be headed by the Secretary of Disaster Resilience",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 336 (19th Congress) contains closely matching provisions on the Department and its Secretary.",
+   "section": "HB-19-336:s8",
+   "quote": "The Department shall be headed by the Secretary of Disaster Resilience",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 6387 (19th Congress) contains closely matching provisions on the Department and its Secretary.",
+   "section": "HB-19-6387:s8",
+   "quote": "The Department shall be headed by the Secretary of Disaster Resilience",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 3449 (19th Congress) shares the short title and declaration of policy and has highly similar text.",
+   "section": "HB-19-3449:s2",
+   "quote": "Protect the lives and properties of its citizens by addressing and preventing",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 3665 (19th Congress) shares the short title and declaration of policy and has highly similar text.",
+   "section": "HB-19-3665:s2",
+   "quote": "Protect the lives and properties of its citizens by addressing and preventing",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 48 (19th Congress) shares the short title and declaration of policy and has highly similar text.",
+   "section": "HB-19-48:s2",
+   "quote": "Protect the lives and properties of its citizens by addressing and preventing",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 1263 (19th Congress) shares the short title and declaration of policy and has highly similar text.",
+   "section": "HB-19-1263:s2",
+   "quote": "Protect the lives and properties of its citizens by addressing and preventing",
+   "check": "verified"
+  },
+  {
+   "claim": "SB No. 791 (19th Congress) is a Senate measure with the same short title and declaration of policy and highly similar text.",
+   "section": "SB-19-791:s2",
+   "quote": "Protect the lives and properties of its citizens by addressing and preventing",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 13 (19th Congress) shares the short title and declaration of policy, with somewhat lower text similarity.",
+   "section": "HB-19-13:s2",
+   "quote": "Protect the lives and properties of its citizens by addressing and preventing",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 329 (19th Congress) shares the short title and policy objectives, but its lower text similarity suggests a revised version.",
+   "section": "HB-19-329:s1",
+   "quote": "This Act shall be known as the",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-196",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-452",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-2737",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-5223",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-5866",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-5989",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE, DEFINING ITS MANDATE, POWERS AND FUNCTIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-164",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-195",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-3999",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-4301",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF DISASTER RESILIENCE",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 58 (National Disaster Resilience Fund) renames the NDRRM Fund under Section 22 of RA No. 10121 and places it under the Department, Section 85 (Transfer) abolishes the NDRRMC, and Section 105 (Repealing Clause) repeals or amends inconsistent provisions of RA No. 10121.",
+   "section": "HB-20-8962:s58",
+   "quote": "is hereby renamed as the National Disaster Resilience Fund (NDRF) and shall be managed and controlled by the Department",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 19 (Retention of Local DRRM Offices and Creation of Local Disaster Resilience Offices) and Section 105 (Repealing Clause) modify local DRRM offices and exempt LGUs from the Personnel Services limitation under the Local Government Code.",
+   "section": "HB-20-8962:s19",
+   "quote": "Provinces, cities or municipalities shall be exempted from the Personnel Services (PS) limitation on local government budgets",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 105 (Repealing Clause) lists RA No. 7916 among the laws repealed or amended, without an evident related provision in the bill.",
+   "section": "HB-20-8962:s105",
+   "quote": "RA No. 7916, otherwise known as",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 86 (Coordination and Convergence with the Climate Change Commission) requires a convergence mechanism with the Climate Change Commission on risk assessment, information systems, capacity building and monitoring.",
+   "section": "HB-20-8962:s86",
+   "quote": "shall establish and implement a convergence mechanism to facilitate coordination on the following areas",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 59 (People's Survival Fund) makes the Secretary a member of the People's Survival Fund Board and has the Department facilitate LGU use of the Fund.",
+   "section": "HB-20-8962:s59",
+   "quote": "facilitate its utilization by LGUs, through ROs, to implement climate change adaptation projects of LGUs",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 90 (Program Management Office for the Earthquake Resiliency of the Greater Metro Manila Area) transfers the PMOERG created under EO No. 52, s. 2018 to the Department.",
+   "section": "HB-20-8962:s90",
+   "quote": "shall be transferred to the Department under the supervision and control of the Secretary and shall continue to exercise its mandated functions",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 53 (Mandatory and Remedial Measures), Section 67 (Procurement), Section 68 (Alternative Modes of Procurement), Section 70 (Procurement from Qualified Suppliers or Contractors) and Section 71 (Framework Agreements) apply alternative procurement methods under RA No. 9184.",
+   "section": "HB-20-8962:s67",
+   "quote": "may resort to any of the Alternative Methods of Procurement provided in RA No. 9184",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 42 (Management of Humanitarian Assistance), Section 61 (Donations Management) and Section 65 (Customs Duties and Tariffs on Donations) rely on Sections 120 and 121 of the CMTA for donated goods.",
+   "section": "HB-20-8962:s65",
+   "quote": "hasten the processing and release of donated goods and equipment to disaster victims",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 5 (Powers and Functions of the Department) and Section 39 (Standards for Disaster Preparedness Activities) require evacuation centers to meet the standards of RA No. 10821.",
+   "section": "HB-20-8962:s39",
+   "quote": "to avoid disruption of school classes and lessen the use of school buildings and facilities as evacuation centers",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 41 (Early Warning Mandate) directs the Department to require mobile alerts under RA No. 10639.",
+   "section": "HB-20-8962:s41",
+   "quote": "require mobile phone service providers to send out alerts at regular intervals in the event of an impending natural hazard",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 53 (Mandatory and Remedial Measures) allows price ceilings under RA No. 7581 upon a declaration of a state of calamity.",
+   "section": "HB-20-8962:s53",
+   "quote": "Imposition of price ceiling on basic necessities and prime commodities by the President",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 98 (Separation Benefits of Officials and Employees of Affected Agencies) grants separation and retirement benefits to displaced personnel under RA No. 6656.",
+   "section": "HB-20-8962:s98",
+   "quote": "shall be entitled to separation pay, retirement and other benefits in accordance with RA No. 6656",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 96 (Magna Carta Benefits) extends Magna Carta benefits under RA No. 8439, RA No. 7305 and RA No. 9433 to qualified Department employees.",
+   "section": "HB-20-8962:s96",
+   "quote": "shall be covered by and entitled to the benefits under RA No. 8439",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-12-06T00:11:33+00:00"
+ }
+}
