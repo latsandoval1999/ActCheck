@@ -1,0 +1,54 @@
+{
+ "output": {
+  "target": "HB-20-8993",
+  "entity_proposed": "National Interagency Council for Flood Mitigation (NICFM)",
+  "proposal": "HB No. 8993 seeks to establish the National Interagency Council for Flood Mitigation as the primary policy-making and coordinating body for flood mitigation and control, tasked to formulate a National Flood Mitigation Master Plan and to coordinate and harmonize the related programs and budgets of government agencies.",
+  "alignment": "As a government organization measure, the review should examine how the proposed Council's coordinating, planning and budget-harmonization functions under Section 5 (Powers and Functions) fit with those of the existing departments and bodies it would convene, including DepDev, DPWH, DENR, DOST, DILG, DOTr and MMDA, and whether creating a new interagency body is consistent with the streamlining of the Executive branch and the reduction of overlapping functions under the Government Optimization Act (RA No. 12231). The review should also assess the implications of a Council mandate to coordinate and harmonize agency budgets for the regular budget preparation process. No FY 2027 Budget Priorities Framework priority area or LEDAC Common Legislative Agenda item was identified for this measure.",
+  "legislative_history": [
+   "HB No. 8993 was filed in the 20th Congress on April 29, 2026 by Representative Eduardo \"Bro. Eddie\" C. Villanueva.",
+   "Its status is recorded as filed; later stages of the legislative process are not reflected in the available information.",
+   "No earlier version, counterpart measure, substitute bill or committee report was identified."
+  ],
+  "related": [],
+  "existing_law_overlaps": [],
+  "salient_features": "HB No. 8993 seeks to establish the National Interagency Council for Flood Mitigation to lead the planning and coordination of flood mitigation and control. Its salient features are as follows:\na. Section 2 (Declaration of Policy) provides that the State shall adopt an integrated, science-based, environmentally sustainable and participatory approach to flood risks, and shall ensure the coordination of flood control programs, projects and budgets and a comprehensive national master plan.\nb. Section 3 (Creation of the Council) provides for the creation of the Council as the primary policy-making and coordinating body for the formulation, implementation and monitoring of the national flood control master plan.\nc. Section 4 (Composition) provides that the Council shall be chaired by the DepDev Secretary, with the DOST and DPWH Secretaries as Vice Chairpersons, the DENR, DILG, DBM and DOTr Secretaries and the MMDA Chairperson as members, together with three private sector and three civil society representatives appointed by the President upon the Council's recommendation; no salary grades or compensation are specified.\nd. Section 5 (Powers and Functions) provides that the Council shall formulate and oversee the master plan, coordinate and harmonize agency budgets and programs on flood mitigation, integrate research and climate change adaptation, set performance benchmarks, engage stakeholders, recommend policy measures, and report annually to Congress.\ne. Section 6 (Formulation and Presentation of the National Flood Mitigation) provides that the Council shall formulate the National Flood Mitigation Master Plan within six months from effectivity and present it to the President and both Houses of Congress.\nf. Section 7 (Integrated, Sustainable and Ecologically Sound Projects) provides that the master plan shall prioritize nature-based and ridge-to-reef approaches and the reuse of rain or flood waters over piecemeal lowland infrastructure.\ng. Section 8 (Secretariat) provides that a Secretariat hosted by DepDev shall provide technical, administrative and logistical support to the Council.\nh. Section 9 (Funding) provides that initial funding shall be charged against the current appropriations of the agencies and entities, and that funding for continued operation shall thereafter be included in the annual General Appropriations Act.\ni. Section 10 (Implementing Rules and Regulations) provides that DepDev, in coordination with the Council's member agencies, shall issue the implementing rules within ninety days from effectivity.",
+  "related_measures_policy": "No related bill or existing law was identified with which HB No. 8993 may be considered alongside, and no FY 2027 Budget Priorities Framework or LEDAC alignment was found. The review should assess whether the functions under Section 3 (Creation of the Council) and Section 5 (Powers and Functions) duplicate the planning, coordination and flood control mandates of the member departments and bodies listed in Section 4 (Composition), consistent with the Government Optimization Act (RA No. 12231), and should examine the funding arrangement under Section 9 (Funding) and the Secretariat arrangement under Section 8 (Secretariat), including whether additional positions or resources would be required.",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Charged against current appropriations of the agencies and entities; no amount stated and the agencies are not identified",
+    "section": "Section 9 (Funding)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Amount necessary for continued operation to be included in the annual General Appropriations Act",
+    "section": "Section 9 (Funding)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Secretariat hosted by DepDev; no staffing or positions specified",
+    "section": "Section 8 (Secretariat)"
+   },
+   {
+    "item": "Members",
+    "detail": "Eight ex officio heads of agencies plus three private sector and three civil society representatives; no honoraria or allowances specified",
+    "section": "Section 4 (Composition)"
+   }
+  ],
+  "reviewer_checks": [
+   "Section 3 (Creation of the Council) refers to a national flood control master plan while Sections 5 and 6 refer to the National Flood Mitigation Master Plan; confirm the intended name.",
+   "The heading of Section 6 appears incomplete and may need to read National Flood Mitigation Master Plan.",
+   "Section 9 (Funding) does not identify which agencies' current appropriations would bear the initial funding.",
+   "Section 4 (Composition) sets no term of office or qualifications for the private sector and civil society representatives, and no compensation or allowances.",
+   "Section 10 (Implementing Rules and Regulations) assigns rule-making to DepDev rather than to the Council; confirm the intended arrangement.",
+   "Confirm the current status of HB No. 8993 and whether any counterpart measure has been filed in the Senate."
+  ]
+ },
+ "checks": [],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "C",
+  "time": "2026-12-06T00:09:22+00:00"
+ }
+}
