@@ -1,0 +1,234 @@
+{
+ "output": {
+  "target": "HB-20-9011",
+  "entity_proposed": "Department of Water, Irrigation, Sewage, and Sanitation Resource Management (no acronym stated)",
+  "proposal": "HB No. 9011 seeks to create the Department of Water, Irrigation, Sewage, and Sanitation Resource Management to consolidate water supply, irrigation, sewerage, sanitation and water-related public works functions now spread across several agencies, in pursuit of universal access to safe water and sanitation and the sustainable allocation of water resources among competing uses.",
+  "alignment": "As a government organization measure, the review should examine how the proposed Department fits with existing bodies whose water-related functions it would absorb under Section 18 (Interface with Other Sector Regulations) and Section 19 (Transfer of Rights and Obligations), including the DPWH, NIA, NWRB, MWSS, LWUA, MMDA and DILG, and whether creating a new department is consistent with the government's intent to streamline the Executive branch and reduce overlapping functions under the Government Optimization Act (RA No. 12231). The measure may be considered under the Food Security priority area of the FY 2027 Budget Priorities Framework insofar as it covers irrigation and water infrastructure; no corresponding LEDAC Common Legislative Agenda item is identified.",
+  "legislative_history": [
+   "HB No. 9011 was filed on April 29, 2026 by Representative Patrick Michael \"PM\" D. Vargas; it is pending at the filing stage, and later stages are not reflected in the available records.",
+   "In the 20th Congress, HB No. 247 proposes a near-identical department; HB No. 1685 (filed July 9, 2025; pending in the Committee) bears a matching title, but its text was not reviewed.",
+   "In the 19th Congress, HB Nos. 2818, 2298, 4057 and 482 carried closely matching provisions; HB No. 2523 bears a matching title (text not reviewed).",
+   "In the 18th Congress, HB Nos. 232, 1320, 2272, 2481, 2981, 3347, 3350, 3987, 4251 and 4654 bear matching titles; their texts were not reviewed.",
+   "Alternative designs include SB No. 426 (20th Congress), which proposes a Water Resources and Management Authority, and the proposed Department of Water Resources Management in SB Nos. 1395 and 2412 and HB No. 2880 (19th Congress)."
+  ],
+  "related": [
+   {
+    "id": "HB-20-247",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "A House bill in the same Congress creating the same Department with the same 120-day organization period and near-identical powers and transfer provisions.",
+    "section": "HB-20-247:s4",
+    "quote": "which shall be organized within one hundred twenty (120) days after the effectivity of this Act"
+   },
+   {
+    "id": "meta:HB-20-1685",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-1685",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF WATER, IRRIGATION, SEWAGE AND SANITATION RESOURCE MANAGEMENT"
+   },
+   {
+    "id": "HB-19-2818",
+    "relationship": "Filed in a past Congress",
+    "basis": "A 19th Congress bill with matching powers, transfer and appropriations provisions, although its appropriations section expressly appropriates funds for organization and initial operations.",
+    "section": "HB-19-2818:s22",
+    "quote": "is hereby appropriated and authorized to be released for the organization of the Department and its initial operations"
+   },
+   {
+    "id": "HB-19-2298",
+    "relationship": "Filed in a past Congress",
+    "basis": "A 19th Congress bill with the same short title and matching powers, Secretary and transfer provisions.",
+    "section": "HB-19-2298:s19",
+    "quote": "be subrogated to all the rights, and assume all the obligations of the relevant parts of any government agency or unit"
+   },
+   {
+    "id": "HB-19-4057",
+    "relationship": "Filed in a past Congress",
+    "basis": "A 19th Congress bill with the same structure, though it allows two rather than three Assistant Secretaries per Undersecretary.",
+    "section": "HB-19-4057:s9",
+    "quote": "the five (5) Undersecretaries shall each be assisted by not more than two (2) Assistant Secretaries"
+   },
+   {
+    "id": "HB-19-482",
+    "relationship": "Filed in a past Congress",
+    "basis": "A 19th Congress bill with the same short title and matching powers, Secretary and transfer provisions.",
+    "section": "HB-19-482:s1",
+    "quote": "Department of Water, Irrigation, Sewage, and Sanitation Resource Management Act of 2022"
+   },
+   {
+    "id": "meta:HB-19-2523",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-2523",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF WATER, IRRIGATION, SEWAGE, AND SANITATION RESOURCE MANAGEMENT"
+   },
+   {
+    "id": "HB-19-1014",
+    "relationship": "Filed in a past Congress",
+    "basis": "A 19th Congress bill creating a Department of Water, Sewage, and Sanitation whose policy objectives match Section 2 (Declaration of Policy).",
+    "section": "HB-19-1014:s2",
+    "quote": "To strengthen and coordinate water resource planning and policy making to ensure sustainable and fair allocation and efficient use of water resources"
+   },
+   {
+    "id": "SB-20-426",
+    "relationship": "Alternative proposal",
+    "basis": "A Senate bill in the same Congress addressing water supply and sanitation through an authority rather than a department.",
+    "section": "SB-20-426:s1",
+    "quote": "Water Resources and Management Authority Act"
+   },
+   {
+    "id": "SB-19-1395",
+    "relationship": "Alternative proposal",
+    "basis": "A Department of Water Resources Management with similar powers but a broader set of transferred offices.",
+    "section": "SB-19-1395:s1",
+    "quote": "Department of Water Resources Management Act of 2022"
+   },
+   {
+    "id": "SB-19-2412",
+    "relationship": "Alternative proposal",
+    "basis": "A Department of Water Resources Management that would also absorb river basin, Manila Bay and lake management offices.",
+    "section": "SB-19-2412:s23",
+    "quote": "River Basin Control Office, Manila Bay Coordinating Office"
+   },
+   {
+    "id": "HB-19-2880",
+    "relationship": "Alternative proposal",
+    "basis": "A Department of Water Resources Management with a broader transfer list and a stated initial appropriation.",
+    "section": "HB-19-2880:s25",
+    "quote": "The sum of Two billion pesos (Php 2,000,000,000) shall be set aside from any available funds of the National Treasury"
+   }
+  ],
+  "existing_law_overlaps": [],
+  "salient_features": "HB No. 9011 seeks to create the Department of Water, Irrigation, Sewage, and Sanitation Resource Management as the lead executive department for water supply, irrigation, sewerage and sanitation. Its salient features are as follows:\na. Section 2 (Declaration of Policy) provides that the State recognizes the right to safe, affordable and accessible water, sanitation and irrigation, and sets the objectives of universal access and coordinated, sustainable water allocation among competing users.\nb. Section 4 (The Department of Water, Irrigation, Sewage, and Sanitation) provides for the creation of the Department, to be organized within 120 days of effectivity, to develop and implement a comprehensive national water, irrigation, sewage and sanitation program and an updated national road map.\nc. Section 5 (Powers and Duties of the Department) provides that the Department shall develop policies for universal access, coordinate sector targets, manage and protect water resources and water rights, and undertake water resources research and hydrologic surveys, among others.\nd. Section 6 (Secretary of the Department of Water, Sewage, and) provides that the Department shall be headed by a Secretary appointed by the President, with supervision and control over the Department and its attached agencies; no salary grade is stated.\ne. Section 8 (Undersecretaries) and Section 9 (Assistance Secretaries) provide for not more than five Undersecretaries (for finance, administration, planning and engineering, regulatory and financial assistance, and operations), one Assistant Secretary for Internal Audit, and not more than three Assistant Secretaries per Undersecretary, all appointed by the President.\nf. Section 10 (Organizational Structure) provides that the Department shall consist of the Department Proper and such Regional Offices as the Secretary deems necessary.\ng. Sections 11 to 16 (Internal Audit; Finance Service; Administrative Service; Planning and Engineering Services; Regulatory and Financial Assistance Services; Operation) provide for the support and operating units and their functions, including regulation of attached corporations, local water districts and other water service providers.\nh. Section 17 (Regional Director) provides that each Regional Office shall be headed by a Regional Director assisted by two Assistant Regional Directors.\ni. Section 18 (Interface with Other Sector Regulations) provides that the DENR and DOH retain their primary environmental and drinking water quality mandates, while the Department subsumes from the DPWH responsibility for wholly or primarily water-related public works.\nj. Section 19 (Transfer of Rights and Obligations) provides that the Department shall assume the rights, obligations, funds, personnel, records and property of the relevant parts of the DPWH, NIA, NWRB, MWSS, LWUA, MMDA and DILG within 180 days of effectivity.\nk. Section 20 (Implementing Rules and Regulations) provides that the Department shall issue the implementing rules within 180 days of effectivity.\nl. Section 21 (Appropriations) provides that initial implementation shall be funded from available funds of the National Treasury and that funds thereafter shall be included in the annual General Appropriations Act.",
+  "related_measures_policy": "HB No. 9011 may be considered alongside HB No. 247 and HB No. 1685 in the 20th Congress, which propose the same Department, and SB No. 426, which proposes a Water Resources and Management Authority instead. The measure relates to the Food Security priority of the FY 2027 Budget Priorities Framework through its irrigation and water infrastructure functions. The review should assess the overlap of the proposed Department with the DPWH, NIA, NWRB, MWSS, LWUA, MMDA and DILG under Section 18 (Interface with Other Sector Regulations) and Section 19 (Transfer of Rights and Obligations), the size of the proposed organization under Sections 8 to 17, and whether a new department is consistent with streamlining under the Government Optimization Act (RA No. 12231).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "From any available funds of the National Treasury; no amount stated",
+    "section": "Section 21 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Included in the annual General Appropriations Act",
+    "section": "Section 21 (Appropriations)"
+   },
+   {
+    "item": "Position",
+    "detail": "One Secretary appointed by the President; salary grade not stated",
+    "section": "Section 6 (Secretary of the Department of Water, Sewage, and)"
+   },
+   {
+    "item": "Position",
+    "detail": "Not more than five Undersecretaries",
+    "section": "Section 8 (Undersecretaries)"
+   },
+   {
+    "item": "Position",
+    "detail": "One Assistant Secretary for Internal Audit and not more than three Assistant Secretaries per Undersecretary",
+    "section": "Section 9 (Assistance Secretaries)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Internal Audit, Finance, Administrative, Planning and Engineering, Regulatory and Financial Assistance, and Operations units",
+    "section": "Sections 11 to 16"
+   },
+   {
+    "item": "Position",
+    "detail": "A Regional Director and two Assistant Regional Directors per Regional Office; number of regions not stated",
+    "section": "Section 17 (Regional Director)"
+   },
+   {
+    "item": "Transfers",
+    "detail": "Funds, personnel, records, property and equipment of relevant units of DPWH, NIA, NWRB, MWSS, LWUA, MMDA and DILG",
+    "section": "Section 19 (Transfer of Rights and Obligations)"
+   }
+  ],
+  "reviewer_checks": [
+   "Section 21 (Appropriations) appears incomplete: it identifies a funding source for initial implementation but omits the operative appropriation and release clause found in earlier versions.",
+   "The Department is named inconsistently: Section 6 refers to the Secretary of the Department of Water, Sewage and Sanitation, omitting irrigation and resource management.",
+   "Correct typographical errors, including 'Assistance Secretaries' in Section 9, 'the Development' in Section 15, and the broken sentence in Section 23 (Repealing Clause).",
+   "Confirm whether the transfer of NIA, NWRB, MWSS and LWUA functions requires express amendment of their charters, since no law is specifically amended or repealed.",
+   "Confirm the number of Regional Offices and the salary grades of the proposed positions, which the bill does not state.",
+   "Confirm the status of HB No. 247, HB No. 1685 and SB No. 426 with the House and Senate."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "A House bill in the same Congress creating the same Department with the same 120-day organization period and near-identical powers and transfer provisions.",
+   "section": "HB-20-247:s4",
+   "quote": "which shall be organized within one hundred twenty (120) days after the effectivity of this Act",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-1685",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF WATER, IRRIGATION, SEWAGE AND SANITATION RESOURCE MANAGEMENT",
+   "check": "verified"
+  },
+  {
+   "claim": "A 19th Congress bill with matching powers, transfer and appropriations provisions, although its appropriations section expressly appropriates funds for organization and initial operations.",
+   "section": "HB-19-2818:s22",
+   "quote": "is hereby appropriated and authorized to be released for the organization of the Department and its initial operations",
+   "check": "verified"
+  },
+  {
+   "claim": "A 19th Congress bill with the same short title and matching powers, Secretary and transfer provisions.",
+   "section": "HB-19-2298:s19",
+   "quote": "be subrogated to all the rights, and assume all the obligations of the relevant parts of any government agency or unit",
+   "check": "verified"
+  },
+  {
+   "claim": "A 19th Congress bill with the same structure, though it allows two rather than three Assistant Secretaries per Undersecretary.",
+   "section": "HB-19-4057:s9",
+   "quote": "the five (5) Undersecretaries shall each be assisted by not more than two (2) Assistant Secretaries",
+   "check": "verified"
+  },
+  {
+   "claim": "A 19th Congress bill with the same short title and matching powers, Secretary and transfer provisions.",
+   "section": "HB-19-482:s1",
+   "quote": "Department of Water, Irrigation, Sewage, and Sanitation Resource Management Act of 2022",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-2523",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF WATER, IRRIGATION, SEWAGE, AND SANITATION RESOURCE MANAGEMENT",
+   "check": "verified"
+  },
+  {
+   "claim": "A 19th Congress bill creating a Department of Water, Sewage, and Sanitation whose policy objectives match Section 2 (Declaration of Policy).",
+   "section": "HB-19-1014:s2",
+   "quote": "To strengthen and coordinate water resource planning and policy making to ensure sustainable and fair allocation and efficient use of water resources",
+   "check": "verified"
+  },
+  {
+   "claim": "A Senate bill in the same Congress addressing water supply and sanitation through an authority rather than a department.",
+   "section": "SB-20-426:s1",
+   "quote": "Water Resources and Management Authority Act",
+   "check": "verified"
+  },
+  {
+   "claim": "A Department of Water Resources Management with similar powers but a broader set of transferred offices.",
+   "section": "SB-19-1395:s1",
+   "quote": "Department of Water Resources Management Act of 2022",
+   "check": "verified"
+  },
+  {
+   "claim": "A Department of Water Resources Management that would also absorb river basin, Manila Bay and lake management offices.",
+   "section": "SB-19-2412:s23",
+   "quote": "River Basin Control Office, Manila Bay Coordinating Office",
+   "check": "verified"
+  },
+  {
+   "claim": "A Department of Water Resources Management with a broader transfer list and a stated initial appropriation.",
+   "section": "HB-19-2880:s25",
+   "quote": "The sum of Two billion pesos (Php 2,000,000,000) shall be set aside from any available funds of the National Treasury",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-12-06T00:10:12+00:00"
+ }
+}
