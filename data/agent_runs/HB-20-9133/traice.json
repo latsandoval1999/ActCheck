@@ -1,0 +1,79 @@
+{
+ "output": {
+  "target": "HB-20-9133",
+  "entity_proposed": "Bureau of Halal Industry (BHI)",
+  "proposal": "HB No. 9133 seeks to establish the Bureau of Halal Industry (BHI) under the Department of Trade and Industry (DTI) as the primary agency for the domestic regulation, market expansion and certification oversight of the Halal industry, in order to set up a unified, credible and efficient Halal certification system. It also extends Halal requirements to healthcare, grants tax and fee incentives for Halal compliance, and penalizes related violations.",
+  "alignment": "As a government organization measure, the review should examine how the proposed BHI fits with existing bodies with Halal-related functions, including the National Commission on Muslim Filipinos (NCMF), the Philippine Accreditation Bureau (PAB) and the bodies created under RA No. 10817, and whether a new bureau is consistent with the intent to streamline the Executive branch and reduce overlapping functions under the Government Optimization Act (RA No. 12231). The measure relates to the Food security priority area of the FY 2027 Budget Priorities Framework through Halal certification of food products, and to the Human capital development priority area through its healthcare provisions on medicine disclosure and procurement of Halal-certified pharmaceuticals; no corresponding item in the LEDAC Common Legislative Agenda is identified.",
+  "legislative_history": [
+   "HB No. 9133 was filed in the 20th Congress on May 6, 2026 by Representative Omar Vincent S. Duterte.",
+   "The measure is pending at the filing stage; later stages are not reflected in the available records.",
+   "No earlier version, counterpart measure in the Senate, substitute bill or committee report is identified."
+  ],
+  "related": [],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-10817",
+    "label": "Overlapping functions",
+    "overlap": "Section 11 (Transitory Provisions) transfers certification activities and records under RA No. 10817 to the BHI, overlapping with the Halal export development and promotion functions created by that law.",
+    "section": "HB-20-9133:s11",
+    "quote": "All certification activities and records from previous 2 accreditation functions under Republic Act No. 10817 or the Philippine Halal Export Development and Promotion Act of 2016, shall be transferred to the Bureau of Halal Industry (BHI)."
+   }
+  ],
+  "salient_features": "HB No. 9133 seeks to establish the Bureau of Halal Industry (BHI) under the DTI and to institute a unified Halal certification system covering food, consumer products, healthcare and services. Its salient features are as follows:\na. Section 2 (Declaration of Policy) provides that the State shall protect the beliefs and traditions of Muslim Filipinos and establish a unified, credible and efficient Halal certification system to ensure product integrity and market competitiveness.\nb. Section 4 (Establishment of the Bureau of Halal Industry (BHI)) provides that the BHI is created under the DTI as the primary agency for domestic regulation, market expansion and certification oversight of the Halal industry, in coordination with the NCMF, BARMM and other relevant agencies.\nc. Section 5 (Halal in the Healthcare and Wellness Sector) provides that the BHI, with the DOH, shall require essential medicines and vaccines to disclose porcine-derived ingredients, and that the State shall prioritize procurement of Halal-certified pharmaceutical alternatives for public health facilities.\nd. Section 6 (Strengthening Accreditation) provides that the PAB remains the technical accrediting body for Halal Certifying Bodies, which may not operate without a Certificate of Authority from the BHI.\ne. Section 7 (Incentives for Halal Compliance) provides for a 10% tax credit on Halal compliance costs of large-scale food establishments and manufacturers, a one-time 50% rebate on certification fees for first-time MSME certification, and priority access to financing programs of LandBank and DBP.\nf. Section 8 (Prohibited Acts and Penalties) provides for fines and sanctions for unauthorized use of the Halal Logo, failure to maintain segregated storage of Halal products, and obstruction of BHI inspection.\ng. Section 9 (Appropriations) provides for an initial appropriation for the establishment and initial operations of the BHI, with continuing funding through the annual GAA; the amount in words and in figures is inconsistent.\nh. Section 10 (Implementing Rules and Regulations (IRR)) provides that the DTI, in consultation with the NCMF and DOST, shall issue the IRR within 90 days from effectivity.\ni. Section 11 (Transitory Provisions) provides for the transfer to the BHI of certification activities and records under RA No. 10817 and for recertification of previously certified entities under a BHI transition plan.",
+  "related_measures_policy": "No related bill is identified for consideration alongside HB No. 9133. The measure may be considered in relation to RA No. 10817, whose certification activities and records Section 11 (Transitory Provisions) transfers to the BHI, and it relates to the Food security and Human capital development priority areas of the FY 2027 Budget Priorities Framework. The review should assess whether creating a new bureau is warranted given the existing functions of the NCMF, the PAB and the bodies under RA No. 10817, consistent with the Government Optimization Act (RA No. 12231); the fiscal impact of Section 9 (Appropriations), including the discrepancy in the stated amount; and the revenue implications of the tax credit and fee rebate under Section 7 (Incentives for Halal Compliance).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Initial appropriation for establishment and initial operations of the BHI; amount stated as five hundred thousand pesos in words but PHP 500,000,000.00 in figures, to be clarified",
+    "section": "Section 9 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Such sums as may be necessary, included in the annual GAA",
+    "section": "Section 9 (Appropriations)"
+   },
+   {
+    "item": "New body",
+    "detail": "Bureau of Halal Industry under the DTI; organizational structure, positions and salary grades not specified",
+    "section": "Section 4 (Establishment of the Bureau of Halal Industry (BHI))"
+   },
+   {
+    "item": "Tax expenditure",
+    "detail": "10% tax credit on Halal compliance costs of large-scale food establishments and manufacturers",
+    "section": "Section 7 (Incentives for Halal Compliance)"
+   },
+   {
+    "item": "Fee rebate",
+    "detail": "One-time 50% rebate on certification fees for first-time MSME certification; funding source not specified",
+    "section": "Section 7 (Incentives for Halal Compliance)"
+   },
+   {
+    "item": "Procurement",
+    "detail": "Priority procurement of Halal-certified pharmaceutical alternatives for public health facilities may affect DOH costs",
+    "section": "Section 5 (Halal in the Healthcare and Wellness Sector)"
+   }
+  ],
+  "reviewer_checks": [
+   "Section 9 (Appropriations) states the initial sum as five hundred thousand pesos in words but PHP 500,000,000.00 in figures; confirm the intended amount.",
+   "Confirm the relationship of the BHI with the NCMF, the PAB and the bodies created under RA No. 10817, and whether those bodies are abolished, retained or modified.",
+   "Section 11 (Transitory Provisions) contains a stray numeral within its text, apparently a page number; check the wording.",
+   "Section 7 (Incentives for Halal Compliance) does not specify the agency administering the 50% fee rebate or the source of funds.",
+   "Section 8 (Prohibited Acts and Penalties) imposes permanent revocation of business licenses without specifying the issuing authority or due process.",
+   "Confirm with the House whether a counterpart Senate measure or earlier versions of the bill exist."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Section 11 (Transitory Provisions) transfers certification activities and records under RA No. 10817 to the BHI, overlapping with the Halal export development and promotion functions created by that law.",
+   "section": "HB-20-9133:s11",
+   "quote": "All certification activities and records from previous 2 accreditation functions under Republic Act No. 10817 or the Philippine Halal Export Development and Promotion Act of 2016, shall be transferred to the Bureau of Halal Industry (BHI).",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-12-06T00:09:25+00:00"
+ }
+}
