@@ -1,0 +1,211 @@
+{
+ "output": {
+  "target": "HB-20-9123",
+  "entity_proposed": "Philippine Agricultural Zone Authority (PAZA)",
+  "proposal": "HB No. 9123 seeks to establish a legal framework for special agricultural growth zones and to create the Philippine Agricultural Zone Authority (PAZA), a body corporate attached to the Department of Agriculture, to operate, administer and regulate these zones and the agribusiness enterprises within them, with access to fiscal incentives, in order to raise farm productivity and investment in agriculture.",
+  "alignment": "As a government organization measure, the review should examine how the PAZA's proposed functions under Section 8 (General Powers and Functions of the Authority) and Section 10 (Functions and Powers of the PAZA Board) fit with those of the Department of Agriculture, the Department of Agrarian Reform and the Philippine Economic Zone Authority, which already administers agro-industrial economic zones under RA No. 7916, as amended, and whether the creation of a new investment promotion agency is consistent with the government's intent to streamline agencies and reduce overlapping mandates under the Government Optimization Act (RA No. 12231). The measure may be aligned with the Food Security priority area of the FY 2027 Budget Priorities Framework, particularly its focus on targeted infrastructure and mechanization and Farm and Fisheries Clustering and Consolidation (F2C2), given the land clustering and support services provided in Section 19 (Agricultural Development Strategy of Each Special Agricultural Growth Zone). The measure is not among the LEDAC Common Legislative Agenda measures listed.",
+  "legislative_history": [
+   "HB No. 9123 was filed on May 6, 2026 by Representative Ferdinand Martin G. Romualdez; it is at the filing stage, and later stages are not reflected in the available records.",
+   "HB No. 7077 (19th Congress, filed February 6, 2023, pending in the Committee) carries the same title; its text was not reviewed.",
+   "HB No. 8299 (19th Congress, filed May 23, 2023, pending in the Committee) carries a near-identical title; its text was not reviewed.",
+   "No counterpart Senate bill, substitute bill or committee report was identified."
+  ],
+  "related": [
+   {
+    "id": "HB-19-7077",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-7077",
+    "quote": "SPECIAL AGRICULTURAL GROWTH ZONES IN THE PHILIPPINES, CREATING FOR THIS PURPOSE, THE PHILIPPINE AGRICULTURAL GROWTH ZONE AUTHORITY"
+   },
+   {
+    "id": "HB-19-8299",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-8299",
+    "quote": "SPECIAL AGRICULTURAL GROWTH ZONES IN THE PHILIPPINES, CREATING FOR THIS PURPOSE, THE PHILIPPINE AGRICULTURAL GROWTH ZONE AUTHORITY"
+   },
+   {
+    "id": "HB-20-8122",
+    "relationship": "Alternative proposal",
+    "basis": "The bill would strengthen the PEZA and expressly cover agro-industrial ecozones, an alternative vehicle for agricultural zone development to a new authority.",
+    "section": "HB-20-8122:s3",
+    "quote": "to be developed into agro-industrial, Industrial tourist/recreational, commercial, banking, investment and financial centers"
+   },
+   {
+    "id": "HB-20-7815",
+    "relationship": "Alternative proposal",
+    "basis": "The bill, near-identical to HB No. 8122, would strengthen the PEZA and expressly cover agro-industrial ecozones.",
+    "section": "HB-20-7815:s3",
+    "quote": "to be developed into agro-industrial, Industrial tourist/recreational, commercial, banking, investment and financial centers"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-7916",
+    "label": "Overlapping functions",
+    "overlap": "Section 39 (Fiscal Incentives) extends the special economic zone incentives to zone enterprises, and the PAZA structure and powers in Sections 8, 10 and 12 parallel those of the PEZA.",
+    "section": "HB-20-9123:s39",
+    "quote": "Republic Act No. 7916, as amended by Republic Act No. 8748, also known as the Special Economic Zone Act of 1995"
+   },
+   {
+    "law": "RA-11534",
+    "label": "Referenced in the bill",
+    "overlap": "Section 43 (Sequential Availment of Incentives) allows registered enterprises to avail of the income tax holiday under the CREATE Act before the bill's final tax incentive.",
+    "section": "HB-20-9123:s43",
+    "quote": "The income tax holiday (ITH) incentive granted under Republic Act No. 11534"
+   },
+   {
+    "law": "EO-226",
+    "label": "Referenced in the bill",
+    "overlap": "Section 39 (Fiscal Incentives) also allows availment of incentives under the Omnibus Investments Code.",
+    "section": "HB-20-9123:s39",
+    "quote": "Executive Order No. 226, as amended, otherwise known as the Omnibus Investment Code of 1987"
+   },
+   {
+    "law": "RA-6657",
+    "label": "Referenced in the bill",
+    "overlap": "Section 4 (Definition of Terms) defines agrarian reform lands by reference to the agrarian reform laws, which bear on Section 25 (Control Over Agrarian Reform Lands).",
+    "section": "HB-20-9123:s4",
+    "quote": "refer to lands awarded under Presidential Decree No. 27 and Republic Act No. 6657"
+   },
+   {
+    "law": "RA-10708",
+    "label": "Referenced in the bill",
+    "overlap": "Section 41 (Administration, Implementation, and Monitoring of Incentives) requires the PAZA to comply with the Tax Incentives Management and Transparency Act.",
+    "section": "HB-20-9123:s41",
+    "quote": "the PAZA shall comply with the provisions of Republic Act No. 10708"
+   },
+   {
+    "law": "RA-7653",
+    "label": "Referenced in the bill",
+    "overlap": "Section 46 (Remittances) makes the remittance of foreign investment earnings subject to the New Central Bank Act.",
+    "section": "HB-20-9123:s46",
+    "quote": "subject to the provisions of Republic Act No. 7653, otherwise known as “The New Central Bank Act.”"
+   },
+   {
+    "law": "RA-7160",
+    "label": "Referenced in the bill",
+    "overlap": "Section 48 (Relations with Local Government Units) preserves the autonomy of LGUs within the zones under the Local Government Code.",
+    "section": "HB-20-9123:s48",
+    "quote": "the municipalities shall operate and function in accordance with Republic Act No. 7160"
+   }
+  ],
+  "salient_features": "HB No. 9123, to be known as the Philippine Agricultural Growth Zone Act, seeks to create the Philippine Agricultural Zone Authority (PAZA) to establish and administer special agricultural growth zones. Its salient features are as follows:\na. Section 5 (Establishment of Special Agricultural Growth Zones) provides that the zones shall be established by presidential proclamation upon the evaluation and recommendation of the Secretary of Agriculture, in consultation with LGUs, agencies, NGOs and farmer groups, based on agro-climatic, locational, market and agrarian reform community criteria.\nb. Section 6 (Criteria for the Establishment of Special Agricultural Growth Zones) provides that the PAZA shall evaluate proposed zones on the basis of a detailed feasibility and engineering study against criteria such as infrastructure, water and power, land and labor availability, and competitive advantage.\nc. Section 7 (Creation of the Philippine Agricultural Zone Authority) provides for the creation of the PAZA as a body corporate attached to the Department of Agriculture.\nd. Section 8 (General Powers and Functions of the Authority) provides that the PAZA shall operate and develop the zones, register and regulate zone enterprises, and build or contract for zone facilities and infrastructure, including through build-operate-transfer or joint venture schemes.\ne. Section 10 (Functions and Powers of the PAZA Board) provides that the Board shall set general policies, endorse new zones to the President, regulate utilities and fix their rates, approve the PAZA's annual budget, and report annually to the President and Congress.\nf. Section 12 (Powers and Functions of the Director-General) provides that the Director-General shall act as chief executive officer, determine the PAZA's structure, staffing pattern and regional offices subject to Board approval, and manage zone revenues and properties.\ng. Section 14 (Personnel) provides that the Board shall provide for the PAZA's organization and staff and appoint its officers and employees upon the recommendation of the Director-General.\nh. Section 19 (Agricultural Development Strategy of Each Special Agricultural Growth Zone) provides that the PAZA, with the DA, DAR, DTI, DEPDev and LGUs, shall formulate each zone's development strategy, including land clustering in units of at least fifty hectares.\ni. Section 24 (Mandatory Provisions of Agribusiness Enterprise Arrangements) provides safeguards for farmer-landowners, including limiting arrangements to two-thirds of a landholding and preserving agrarian reform rights.\nj. Sections 39 (Fiscal Incentives) and 43 (Sequential Availment of Incentives) provide that zone enterprises may avail of incentives under RA No. 7916, as amended, the Omnibus Investments Code and the CREATE Act, subject to rules on sequencing.\nk. Section 41 (Administration, Implementation, and Monitoring of Incentives) provides that the PAZA shall administer the incentives and comply with RA No. 10708.\nl. Section 42 (Duration of Incentives) provides that fiscal incentives shall end after a cumulative period of twenty years from registration or start of commercial operation.\nm. Section 48 (Relations with Local Government Units) provides that LGUs within the zones retain their autonomy.\nn. Section 51 (Appropriations) provides that funds needed to augment the PAZA's capital outlay shall be included in the General Appropriations Act as national government equity, supplemented by rentals, fees and charges, bond proceeds and advance payments.",
+  "related_measures_policy": "HB No. 9123 may be considered alongside HB No. 7077 and HB No. 8299 of the 19th Congress, which carry the same or a near-identical title, and alongside HB No. 8122 and HB No. 7815, which seek to strengthen the PEZA, including over agro-industrial ecozones. The measure may be aligned with the Food Security priority area of the FY 2027 Budget Priorities Framework. The review should assess whether the PAZA's mandate under Section 8 (General Powers and Functions of the Authority) duplicates the PEZA's functions under RA No. 7916, as amended, given that Section 39 (Fiscal Incentives) extends the same incentive regime, and whether a new investment promotion agency is warranted in light of the Government Optimization Act (RA No. 12231); it should also assess the fiscal implications of the incentives under Sections 39 (Fiscal Incentives), 42 (Duration of Incentives) and 43 (Sequential Availment of Incentives) in relation to RA No. 11534, and the PAZA's compliance with RA No. 10708 under Section 41.",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "The President may advance initial funding (heading only; terms and amount to be verified in the full text)",
+    "section": "Section 53 (Authority of the President to Advance Initial Funding)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Sums necessary to augment capital outlay to be included in the GAA as national government equity; no amount stated",
+    "section": "Section 51 (Appropriations)"
+   },
+   {
+    "item": "Other funding sources",
+    "detail": "Rentals, fees and charges, bond proceeds (domestic and abroad) and advance payments by investors",
+    "section": "Section 51 (Appropriations)"
+   },
+   {
+    "item": "Position",
+    "detail": "Director-General as chief executive officer; rank and salary grade not stated in the available text",
+    "section": "Section 11 (Director-General)"
+   },
+   {
+    "item": "Support body",
+    "detail": "PAZA organization, staff and regional offices to be set by the Board and Director-General",
+    "section": "Section 14 (Personnel)"
+   },
+   {
+    "item": "Tax expenditure",
+    "detail": "Fiscal incentives up to a cumulative twenty years per registered enterprise",
+    "section": "Section 42 (Duration of Incentives)"
+   }
+  ],
+  "reviewer_checks": [
+   "The title and short title refer to a Philippine Agricultural Growth Zone Authority, while Section 7 (Creation of the Philippine Agricultural Zone Authority) creates the Philippine Agricultural Zone Authority (PAZA); the name should be made consistent.",
+   "Section 43 (Sequential Availment of Incentives) refers to a five percent final tax on gross income under Section 39, but Section 39 (Fiscal Incentives) refers to existing incentive laws; confirm the correct cross-reference.",
+   "Confirm the composition of the PAZA Board, the rank and salary grade of the Director-General, and the terms of the presidential advance of initial funding in Sections 9, 11 and 53.",
+   "Confirm the interaction of Section 38 (Exemption from National and Local Taxes) and Section 39 (Fiscal Incentives) with the incentive rules of RA No. 11534.",
+   "Confirm the authority of the PAZA to float bonds domestically and abroad under Section 51 (Appropriations) and its implications for national government contingent liabilities.",
+   "Confirm with the House the status of HB No. 7077 and HB No. 8299 of the 19th Congress and whether a Senate counterpart has been filed."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-7077",
+   "quote": "SPECIAL AGRICULTURAL GROWTH ZONES IN THE PHILIPPINES, CREATING FOR THIS PURPOSE, THE PHILIPPINE AGRICULTURAL GROWTH ZONE AUTHORITY",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-8299",
+   "quote": "SPECIAL AGRICULTURAL GROWTH ZONES IN THE PHILIPPINES, CREATING FOR THIS PURPOSE, THE PHILIPPINE AGRICULTURAL GROWTH ZONE AUTHORITY",
+   "check": "verified"
+  },
+  {
+   "claim": "The bill would strengthen the PEZA and expressly cover agro-industrial ecozones, an alternative vehicle for agricultural zone development to a new authority.",
+   "section": "HB-20-8122:s3",
+   "quote": "to be developed into agro-industrial, Industrial tourist/recreational, commercial, banking, investment and financial centers",
+   "check": "verified"
+  },
+  {
+   "claim": "The bill, near-identical to HB No. 8122, would strengthen the PEZA and expressly cover agro-industrial ecozones.",
+   "section": "HB-20-7815:s3",
+   "quote": "to be developed into agro-industrial, Industrial tourist/recreational, commercial, banking, investment and financial centers",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 39 (Fiscal Incentives) extends the special economic zone incentives to zone enterprises, and the PAZA structure and powers in Sections 8, 10 and 12 parallel those of the PEZA.",
+   "section": "HB-20-9123:s39",
+   "quote": "Republic Act No. 7916, as amended by Republic Act No. 8748, also known as the Special Economic Zone Act of 1995",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 43 (Sequential Availment of Incentives) allows registered enterprises to avail of the income tax holiday under the CREATE Act before the bill's final tax incentive.",
+   "section": "HB-20-9123:s43",
+   "quote": "The income tax holiday (ITH) incentive granted under Republic Act No. 11534",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 39 (Fiscal Incentives) also allows availment of incentives under the Omnibus Investments Code.",
+   "section": "HB-20-9123:s39",
+   "quote": "Executive Order No. 226, as amended, otherwise known as the Omnibus Investment Code of 1987",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 4 (Definition of Terms) defines agrarian reform lands by reference to the agrarian reform laws, which bear on Section 25 (Control Over Agrarian Reform Lands).",
+   "section": "HB-20-9123:s4",
+   "quote": "refer to lands awarded under Presidential Decree No. 27 and Republic Act No. 6657",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 41 (Administration, Implementation, and Monitoring of Incentives) requires the PAZA to comply with the Tax Incentives Management and Transparency Act.",
+   "section": "HB-20-9123:s41",
+   "quote": "the PAZA shall comply with the provisions of Republic Act No. 10708",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 46 (Remittances) makes the remittance of foreign investment earnings subject to the New Central Bank Act.",
+   "section": "HB-20-9123:s46",
+   "quote": "subject to the provisions of Republic Act No. 7653, otherwise known as “The New Central Bank Act.”",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 48 (Relations with Local Government Units) preserves the autonomy of LGUs within the zones under the Local Government Code.",
+   "section": "HB-20-9123:s48",
+   "quote": "the municipalities shall operate and function in accordance with Republic Act No. 7160",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-12-06T00:10:15+00:00"
+ }
+}
