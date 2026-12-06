@@ -1,0 +1,482 @@
+{
+ "output": {
+  "target": "HB-20-9113",
+  "entity_proposed": "Department of Technical Education and Skills Development (DTESD)",
+  "proposal": "HB No. 9113 seeks to elevate the Technical Education and Skills Development Authority into a full executive department, the Department of Technical Education and Skills Development (DTESD), as the primary government entity for technical education and skills development, repealing RA No. 7796. It aims to strengthen the quality and relevance of technical-vocational education and training to meet industry demand and support inclusive growth.",
+  "alignment": "As a government organization measure, the review should examine whether converting TESDA into a department is warranted relative to its current functions and attachment arrangement, how the DTESD's mandate in Section 5 (Creation and Mandate) and Section 6 (Powers and Functions) would interact with existing education and labor agencies and the Professional Regulation Commission, and whether the added department-level structure is consistent with the streamlining objectives of the Government Optimization Act (RA No. 12231). The measure is aligned with the Human Capital Development priority area of the FY 2027 Budget Priorities Framework, particularly its focus on equitable access to quality education. No corresponding item in the LEDAC Common Legislative Agenda was identified.",
+  "legislative_history": [
+   "HB No. 9113 was filed on May 6, 2026 by Representative Ferdinand Martin G. Romualdez; it is pending, with no later stage recorded.",
+   "Bills with near-identical text were filed in the House in the 20th Congress: HB No. 3048, HB No. 3683, HB No. 4767, HB No. 5145 and HB No. 5613.",
+   "In the 19th Congress, closely matching bills include HB No. 643, HB No. 909, HB No. 1036, HB No. 1389, HB No. 1660, HB No. 6230, HB No. 9871, HB No. 9903 and HB No. 11094; HB No. 2176 and HB No. 2601 proposed an alternative Department of Technical Education Training and Certification.",
+   "In the 18th Congress, bills with matching titles (HB No. 4309, HB No. 4410, HB No. 4417, HB No. 4702, HB No. 4927, HB No. 5433, HB No. 6996, HB No. 8642 and HB No. 8693) were filed between 2019 and 2021 and remained pending in committee; their texts were not reviewed.",
+   "No Senate counterpart, substitute bill or committee report was identified."
+  ],
+  "related": [
+   {
+    "id": "HB-20-5613",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Same chamber and Congress, with near-identical provisions on creation, powers and functions, and appropriations under Section 5 (Creation and Mandate) and Section 34 (Appropriations).",
+    "section": "HB-20-5613:s5",
+    "quote": "There is hereby created a Department of Technical Education and Skills Development (DTESD), which shall be the primary policy formulation"
+   },
+   {
+    "id": "HB-20-3683",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Same chamber and Congress, with near-identical Section 5 (Creation and Mandate), Section 8 (Powers and Functions of the Secretary) and Section 34 (Appropriations).",
+    "section": "HB-20-3683:s5",
+    "quote": "There is hereby created a Department of Technical Education and Skills Development (DTESD) hereinafter referred to as DTESD."
+   },
+   {
+    "id": "HB-20-4767",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Same chamber and Congress, with near-identical provisions, including the same funding arrangement under Section 34 (Appropriations).",
+    "section": "HB-20-4767:s34",
+    "quote": "The amount needed for the initial implementation of this Act shall be taken from the current fiscal year’s appropriation of TESDA."
+   },
+   {
+    "id": "HB-20-5145",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Same chamber and Congress, with near-identical creation, composition and appropriations provisions, renumbered by one section.",
+    "section": "HB-20-5145:s4",
+    "quote": "There is hereby created a Department of Technical Education and Skills Development (DTESD) hereinafter referred to as DTESD."
+   },
+   {
+    "id": "HB-20-3048",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Same chamber and Congress, with a near-identical title and the same Section 1 (Short Title); only its opening sections were available for comparison.",
+    "section": "HB-20-3048:s1",
+    "quote": "Department of Technical Education and Skills Development (DTESD) Act"
+   },
+   {
+    "id": "HB-19-1660",
+    "relationship": "Filed in a past Congress",
+    "basis": "A 19th Congress bill with the same title and near-identical text, including Section 5 (Creation and Mandate) and Section 34 (Appropriations).",
+    "section": "HB-19-1660:s5",
+    "quote": "The DTESD shall be the primary policy formulation, planning, coordinating, implementing, regulating and administrative entity of the Government for technical education and skills development agenda."
+   },
+   {
+    "id": "HB-19-6230",
+    "relationship": "Filed in a past Congress",
+    "basis": "A 19th Congress bill with closely matching provisions, including the same funding arrangement under Section 34 (Appropriations).",
+    "section": "HB-19-6230:s34",
+    "quote": "The amount needed for the initial implementation of this Act shall be taken from the current fiscal year’s appropriation of TESDA."
+   },
+   {
+    "id": "HB-19-909",
+    "relationship": "Filed in a past Congress",
+    "basis": "A 19th Congress bill with closely matching creation, composition and appropriations provisions, numbered one section earlier.",
+    "section": "HB-19-909:s4",
+    "quote": "There is hereby created a Department of Technical Education and Skills Development (DTESD) hereinafter referred to as DTESD."
+   },
+   {
+    "id": "HB-19-643",
+    "relationship": "Filed in a past Congress",
+    "basis": "A 19th Congress bill with closely matching provisions, including the same funding arrangement under Section 33 (Appropriations).",
+    "section": "HB-19-643:s33",
+    "quote": "The amount needed for the initial implementation of this Act shall be taken from the current fiscal year’s appropriation of TESDA."
+   },
+   {
+    "id": "HB-19-11094",
+    "relationship": "Filed in a past Congress",
+    "basis": "A 19th Congress bill with the same title and Section 1 (Short Title); only its opening sections were available for comparison.",
+    "section": "HB-19-11094:s1",
+    "quote": "Department of Technical Education and Skills Development (DTESD) Act"
+   },
+   {
+    "id": "HB-19-1036",
+    "relationship": "Filed in a past Congress",
+    "basis": "A 19th Congress bill proposing the same department under the same short title; only its opening sections were available for comparison.",
+    "section": "HB-19-1036:s1",
+    "quote": "Department of Technical Education and Skills Development (DTESD) Act"
+   },
+   {
+    "id": "HB-19-2176",
+    "relationship": "Alternative proposal",
+    "basis": "Addresses the same sector but proposes a differently named department that amends rather than repeals RA No. 7796.",
+    "section": "HB-19-2176:s1",
+    "quote": "Department of Technical Education Training and Certification (DepTeTC)"
+   },
+   {
+    "id": "HB-19-2601",
+    "relationship": "Alternative proposal",
+    "basis": "Proposes a Department of Technical Education Training and Certification, a materially different design for the same sector.",
+    "section": "HB-19-2601:s1",
+    "quote": "Technical Education, Training and Certification Act of 2022"
+   },
+   {
+    "id": "HB-18-6996",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-6996",
+    "quote": "REPEALING FOR THE PURPOSE REPUBLIC ACT NO. 7796, OTHERWISE KNOWN AS THE TESDA ACT OF 1994 AND APPROPRIATING FUNDS THEREFOR"
+   },
+   {
+    "id": "HB-18-4309",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-4309",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF TECHNICAL EDUCATION AND SKILLS DEVELOPMENT, DEFINING ITS POWERS AND FUNCTIONS, REPEALING REPUBLIC ACT NO. 7796"
+   },
+   {
+    "id": "HB-18-4410",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-4410",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF TECHNICAL EDUCATION AND SKILLS DEVELOPMENT, DEFINING ITS POWERS AND FUNCTIONS, REPEALING REPUBLIC ACT NO. 7796"
+   },
+   {
+    "id": "HB-18-4417",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-4417",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF TECHNICAL EDUCATION AND SKILLS DEVELOPMENT, DEFINING ITS POWERS AND FUNCTIONS, REPEALING REPUBLIC ACT NO. 7796"
+   },
+   {
+    "id": "HB-18-5433",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-5433",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF TECHNICAL EDUCATION AND SKILLS DEVELOPMENT, DEFINING ITS POWERS AND FUNCTIONS, REPEALING REPUBLIC ACT NO. 7796"
+   },
+   {
+    "id": "HB-18-8693",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-8693",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF TECHNICAL EDUCATION AND SKILLS DEVELOPMENT, DEFINING ITS POWERS AND FUNCTIONS, REPEALING REPUBLIC ACT NO. 7796"
+   },
+   {
+    "id": "HB-18-4927",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-4927",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF TECHNICAL EDUCATION AND SKILLS DEVELOPMENT, DEFINING ITS POWERS AND FUNCTIONS, REPEALING REPUBLIC ACT NO. 7796"
+   },
+   {
+    "id": "HB-18-8642",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-8642",
+    "quote": "AN ACT CREATING THE DEPARTMENT OF TECHNICAL EDUCATION AND SKILLS DEVELOPMENT, DEFINING ITS POWERS AND FUNCTIONS, REPEALING FOR THE PURPOSE REPUBLIC ACT NO. 7796"
+   },
+   {
+    "id": "HB-18-4702",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-4702",
+    "quote": "DEFINING ITS MANDATE, POWERS AND FUNCTIONS, REPEALING FOR THE PURPOSE REPUBLIC ACT NO. 7796"
+   },
+   {
+    "id": "HB-18-1425",
+    "relationship": "Alternative proposal",
+    "basis": "Title indicates a differently named department that amends rather than repeals RA No. 7796; text not reviewed.",
+    "section": "meta:HB-18-1425",
+    "quote": "PROVIDING FOR THE CREATION OF THE DEPARTMENT OF TECHNICAL EDUCATION TRAINING AND CERTIFICATION (DEPTETC)"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-7796",
+    "label": "Amends or repeals",
+    "overlap": "Section 37 (Repealing Clause) repeals RA No. 7796 in full, and Section 33 (Transitory Provision) transfers the TESDA Secretariat created under that law to the DTESD.",
+    "section": "HB-20-9113:s37",
+    "quote": "Republic Act No. 7796, otherwise known as the “TESDA Act of 1994,” is hereby repealed."
+   },
+   {
+    "law": "RA-11192",
+    "label": "Overlapping functions",
+    "overlap": "Section 14 (Technical Education and Training Centers) has the DTESD absorb the CSITE established under RA No. 11192.",
+    "section": "HB-20-9113:s14",
+    "quote": "including the Cordillera State Institute of Technical Education or CSITE as provided by Republic Act No. 11192"
+   },
+   {
+    "law": "RA-6656",
+    "label": "Referenced in the bill",
+    "overlap": "Section 33 (Transitory Provision) makes RA No. 6656 govern the transfer and reorganization of personnel into the DTESD.",
+    "section": "HB-20-9113:s33",
+    "quote": "The laws and rules on government reorganization as provided under Republic Act No. 6656, otherwise known as the Reorganization Law, shall govern the transfer and reorganization process"
+   },
+   {
+    "law": "RA-10968",
+    "label": "Referenced in the bill",
+    "overlap": "Section 3 (Objectives) and Section 21 (Establishment and Administration of National Training Standards) tie DTESD standards to the Philippine Qualifications Framework.",
+    "section": "HB-20-9113:s3",
+    "quote": "Strongly support the implementation of the Philippine Qualification Framework Act (R.A. 10968)"
+   },
+   {
+    "law": "RA-10647",
+    "label": "Referenced in the bill",
+    "overlap": "Section 3 (Objectives) commits the DTESD to support the ladderized education program.",
+    "section": "HB-20-9113:s3",
+    "quote": "the Ladderized Education Program (R.A. 10647)"
+   },
+   {
+    "law": "RA-7686",
+    "label": "Referenced in the bill",
+    "overlap": "Section 3 (Objectives) commits the DTESD to support the Dual Training System.",
+    "section": "HB-20-9113:s3",
+    "quote": "the Dual Training System (R.A. 7686)"
+   },
+   {
+    "law": "RA-11310",
+    "label": "Referenced in the bill",
+    "overlap": "Section 27 (Inclusive Training Opportunities) directs community-based training to 4Ps beneficiaries under RA No. 11310.",
+    "section": "HB-20-9113:s27",
+    "quote": "including the beneficiaries of Pantawid Pamilyang Pilipino Program (4Ps) as provided under Republic Act No. 11310"
+   },
+   {
+    "law": "EO-5-2022",
+    "label": "Overlapping functions",
+    "overlap": "The current attachment of TESDA under this order would be superseded by the creation of the DTESD under Section 5 (Creation and Mandate) and the repeal in Section 37 (Repealing Clause).",
+    "section": "law:EO-5-2022",
+    "quote": "TRANSFERRING THE ATTACHMENT OF THE TECHNICAL EDUCATION AND SKILLS DEVELOPMENT AUTHORITY FROM THE DEPARTMENT OF TRADE AND INDUSTRY TO THE DEPARTMENT OF LABOR AND EMPLOYMENT"
+   }
+  ],
+  "salient_features": "HB No. 9113 seeks to establish the Department of Technical Education and Skills Development (DTESD), which would replace the Technical Education and Skills Development Authority (TESDA) under RA No. 7796. Its salient features are as follows:\na. Section 5 (Creation and Mandate of the Department of Technical Education and Skills Development) provides that the DTESD is created as the Government's primary policy formulation, planning, coordinating, implementing, regulating and administrative entity for technical education and skills development.\nb. Section 6 (Powers and Functions) provides that the DTESD shall, among others, formulate a roadmap and a National Technical Education and Skills Development Plan, recommend national policies, harmonize sector programs, enter into contracts, and restructure the middle-level manpower sub-sector through upgrading, merger or phase-out.\nc. Section 7 (Composition) provides that the DTESD shall consist of the Office of the Secretary (housing the Secretary, Undersecretaries, Assistant Secretaries and their support staff) and various bureaus, services, regional and provincial/district offices.\nd. Section 8 (Powers and Functions of the Secretary) provides that the Secretary shall direct and supervise the Department, set policies and standards, mobilize resources, appoint officers and employees other than the Undersecretaries, Assistant Secretaries and Regional Directors, and issue rules and regulations.\ne. Section 11 (Bureaus, Services, and Personnel) provides that the bureaus shall each be headed by an Executive Director appointed by the President upon the Secretary's recommendation.\nf. Section 12 (Regional Office) provides for a Regional Office in each region, headed by a Regional Director; Section 13 (The Provincial/District Offices) provides for provincial/district offices.\ng. Section 14 (Technical Education and Training Centers) provides that the DTESD shall absorb existing technical education and training centers, including the CSITE, and establish a national, regional and local network of centers.\nh. Section 21 (Establishment and Administration of National Training Standards) provides for national training standards set by accredited industry committees, a certification and accreditation program, mandatory certification of trades determined by the Secretary, and collaboration with the Professional Regulation Commission.\ni. Section 27 (Inclusive Training Opportunities) provides for community-based training for marginalized and disadvantaged sectors, including 4Ps beneficiaries.\nj. Section 29 (The TESD Development Fund) and Section 30 (Technical Assistance, Incentives and Scholarship Grants) provide for a development fund and scholarship and incentive programs.\nk. Section 33 (Transitory Provision) provides that the TESDA Secretariat shall form the initial manpower complement of the DTESD without termination, under RA No. 6656, with holdover of TESDA personnel and separation or retirement benefits for those not absorbed.\nl. Section 34 (Appropriations) provides that initial implementation shall be funded from TESDA's current-year appropriation, and that subsequent funding shall be included in the General Appropriations Act.\nm. Section 37 (Repealing Clause) provides for the repeal of RA No. 7796.",
+  "related_measures_policy": "HB No. 9113 may be considered alongside HB No. 3048, HB No. 3683, HB No. 4767, HB No. 5145 and HB No. 5613, which propose substantially the same department in the 20th Congress, and alongside similar measures in the 18th and 19th Congresses. The measure is aligned with the Human Capital Development priority under the FY 2027 Budget Priorities Framework. The review should assess the full repeal of RA No. 7796 under Section 37 (Repealing Clause), the absorption of the CSITE under RA No. 11192 through Section 14 (Technical Education and Training Centers), the personnel transfer under RA No. 6656 in Section 33 (Transitory Provision), the effect on TESDA's present attachment under EO No. 5 (2022), and whether the creation of a new department is consistent with the streamlining objectives of the Government Optimization Act (RA No. 12231).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Charged to TESDA's current fiscal year appropriation; no amount stated",
+    "section": "Section 34 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Included in the annual General Appropriations Act",
+    "section": "Section 34 (Appropriations)"
+   },
+   {
+    "item": "Positions",
+    "detail": "Secretary, Undersecretaries and Assistant Secretaries; number and salary grades not stated in the available text",
+    "section": "Section 7 (Composition)"
+   },
+   {
+    "item": "Positions",
+    "detail": "Executive Directors heading the bureaus",
+    "section": "Section 11 (Bureaus, Services, and Personnel)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Regional Office in each region and provincial/district offices",
+    "section": "Section 12 (Regional Office)"
+   },
+   {
+    "item": "Personnel",
+    "detail": "TESDA Secretariat as initial manpower complement; no termination; holdover salaries until new staffing pattern is approved",
+    "section": "Section 33 (Transitory Provision)"
+   },
+   {
+    "item": "Separation benefits",
+    "detail": "Separation or retirement benefits for personnel not included in the new staffing pattern",
+    "section": "Section 33 (Transitory Provision)"
+   },
+   {
+    "item": "Fund",
+    "detail": "TESD Development Fund; source and amount to be verified",
+    "section": "Section 29 (The TESD Development Fund)"
+   }
+  ],
+  "reviewer_checks": [
+   "Confirm with the House whether HB No. 9113 and the near-identical HB No. 3048, HB No. 3683, HB No. 4767, HB No. 5145 and HB No. 5613 have been referred to committee or consolidated.",
+   "Verify the source, amount and management of the TESD Development Fund under Section 29 and any scholarship grants under Section 30.",
+   "Check whether TESDA's current-year appropriation under Section 34 is sufficient to cover the initial cost of department-level positions and offices.",
+   "Confirm the cross-reference in Section 33 to Sections 10 to 15 of RA No. 7796 for the TESDA Secretariat.",
+   "Check consistency of Section 8(f) on the appointment of Regional Directors with Section 12, and correct grammatical errors in Section 8.",
+   "Confirm the full heading of Section 5, which appears truncated in the section list."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Same chamber and Congress, with near-identical provisions on creation, powers and functions, and appropriations under Section 5 (Creation and Mandate) and Section 34 (Appropriations).",
+   "section": "HB-20-5613:s5",
+   "quote": "There is hereby created a Department of Technical Education and Skills Development (DTESD), which shall be the primary policy formulation",
+   "check": "verified"
+  },
+  {
+   "claim": "Same chamber and Congress, with near-identical Section 5 (Creation and Mandate), Section 8 (Powers and Functions of the Secretary) and Section 34 (Appropriations).",
+   "section": "HB-20-3683:s5",
+   "quote": "There is hereby created a Department of Technical Education and Skills Development (DTESD) hereinafter referred to as DTESD.",
+   "check": "verified"
+  },
+  {
+   "claim": "Same chamber and Congress, with near-identical provisions, including the same funding arrangement under Section 34 (Appropriations).",
+   "section": "HB-20-4767:s34",
+   "quote": "The amount needed for the initial implementation of this Act shall be taken from the current fiscal year’s appropriation of TESDA.",
+   "check": "verified"
+  },
+  {
+   "claim": "Same chamber and Congress, with near-identical creation, composition and appropriations provisions, renumbered by one section.",
+   "section": "HB-20-5145:s4",
+   "quote": "There is hereby created a Department of Technical Education and Skills Development (DTESD) hereinafter referred to as DTESD.",
+   "check": "verified"
+  },
+  {
+   "claim": "Same chamber and Congress, with a near-identical title and the same Section 1 (Short Title); only its opening sections were available for comparison.",
+   "section": "HB-20-3048:s1",
+   "quote": "Department of Technical Education and Skills Development (DTESD) Act",
+   "check": "verified"
+  },
+  {
+   "claim": "A 19th Congress bill with the same title and near-identical text, including Section 5 (Creation and Mandate) and Section 34 (Appropriations).",
+   "section": "HB-19-1660:s5",
+   "quote": "The DTESD shall be the primary policy formulation, planning, coordinating, implementing, regulating and administrative entity of the Government for technical education and skills development agenda.",
+   "check": "verified"
+  },
+  {
+   "claim": "A 19th Congress bill with closely matching provisions, including the same funding arrangement under Section 34 (Appropriations).",
+   "section": "HB-19-6230:s34",
+   "quote": "The amount needed for the initial implementation of this Act shall be taken from the current fiscal year’s appropriation of TESDA.",
+   "check": "verified"
+  },
+  {
+   "claim": "A 19th Congress bill with closely matching creation, composition and appropriations provisions, numbered one section earlier.",
+   "section": "HB-19-909:s4",
+   "quote": "There is hereby created a Department of Technical Education and Skills Development (DTESD) hereinafter referred to as DTESD.",
+   "check": "verified"
+  },
+  {
+   "claim": "A 19th Congress bill with closely matching provisions, including the same funding arrangement under Section 33 (Appropriations).",
+   "section": "HB-19-643:s33",
+   "quote": "The amount needed for the initial implementation of this Act shall be taken from the current fiscal year’s appropriation of TESDA.",
+   "check": "verified"
+  },
+  {
+   "claim": "A 19th Congress bill with the same title and Section 1 (Short Title); only its opening sections were available for comparison.",
+   "section": "HB-19-11094:s1",
+   "quote": "Department of Technical Education and Skills Development (DTESD) Act",
+   "check": "verified"
+  },
+  {
+   "claim": "A 19th Congress bill proposing the same department under the same short title; only its opening sections were available for comparison.",
+   "section": "HB-19-1036:s1",
+   "quote": "Department of Technical Education and Skills Development (DTESD) Act",
+   "check": "verified"
+  },
+  {
+   "claim": "Addresses the same sector but proposes a differently named department that amends rather than repeals RA No. 7796.",
+   "section": "HB-19-2176:s1",
+   "quote": "Department of Technical Education Training and Certification (DepTeTC)",
+   "check": "verified"
+  },
+  {
+   "claim": "Proposes a Department of Technical Education Training and Certification, a materially different design for the same sector.",
+   "section": "HB-19-2601:s1",
+   "quote": "Technical Education, Training and Certification Act of 2022",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-6996",
+   "quote": "REPEALING FOR THE PURPOSE REPUBLIC ACT NO. 7796, OTHERWISE KNOWN AS THE TESDA ACT OF 1994 AND APPROPRIATING FUNDS THEREFOR",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-4309",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF TECHNICAL EDUCATION AND SKILLS DEVELOPMENT, DEFINING ITS POWERS AND FUNCTIONS, REPEALING REPUBLIC ACT NO. 7796",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-4410",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF TECHNICAL EDUCATION AND SKILLS DEVELOPMENT, DEFINING ITS POWERS AND FUNCTIONS, REPEALING REPUBLIC ACT NO. 7796",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-4417",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF TECHNICAL EDUCATION AND SKILLS DEVELOPMENT, DEFINING ITS POWERS AND FUNCTIONS, REPEALING REPUBLIC ACT NO. 7796",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-5433",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF TECHNICAL EDUCATION AND SKILLS DEVELOPMENT, DEFINING ITS POWERS AND FUNCTIONS, REPEALING REPUBLIC ACT NO. 7796",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-8693",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF TECHNICAL EDUCATION AND SKILLS DEVELOPMENT, DEFINING ITS POWERS AND FUNCTIONS, REPEALING REPUBLIC ACT NO. 7796",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-4927",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF TECHNICAL EDUCATION AND SKILLS DEVELOPMENT, DEFINING ITS POWERS AND FUNCTIONS, REPEALING REPUBLIC ACT NO. 7796",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-8642",
+   "quote": "AN ACT CREATING THE DEPARTMENT OF TECHNICAL EDUCATION AND SKILLS DEVELOPMENT, DEFINING ITS POWERS AND FUNCTIONS, REPEALING FOR THE PURPOSE REPUBLIC ACT NO. 7796",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-4702",
+   "quote": "DEFINING ITS MANDATE, POWERS AND FUNCTIONS, REPEALING FOR THE PURPOSE REPUBLIC ACT NO. 7796",
+   "check": "verified"
+  },
+  {
+   "claim": "Title indicates a differently named department that amends rather than repeals RA No. 7796; text not reviewed.",
+   "section": "meta:HB-18-1425",
+   "quote": "PROVIDING FOR THE CREATION OF THE DEPARTMENT OF TECHNICAL EDUCATION TRAINING AND CERTIFICATION (DEPTETC)",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 37 (Repealing Clause) repeals RA No. 7796 in full, and Section 33 (Transitory Provision) transfers the TESDA Secretariat created under that law to the DTESD.",
+   "section": "HB-20-9113:s37",
+   "quote": "Republic Act No. 7796, otherwise known as the “TESDA Act of 1994,” is hereby repealed.",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 14 (Technical Education and Training Centers) has the DTESD absorb the CSITE established under RA No. 11192.",
+   "section": "HB-20-9113:s14",
+   "quote": "including the Cordillera State Institute of Technical Education or CSITE as provided by Republic Act No. 11192",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 33 (Transitory Provision) makes RA No. 6656 govern the transfer and reorganization of personnel into the DTESD.",
+   "section": "HB-20-9113:s33",
+   "quote": "The laws and rules on government reorganization as provided under Republic Act No. 6656, otherwise known as the Reorganization Law, shall govern the transfer and reorganization process",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 3 (Objectives) and Section 21 (Establishment and Administration of National Training Standards) tie DTESD standards to the Philippine Qualifications Framework.",
+   "section": "HB-20-9113:s3",
+   "quote": "Strongly support the implementation of the Philippine Qualification Framework Act (R.A. 10968)",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 3 (Objectives) commits the DTESD to support the ladderized education program.",
+   "section": "HB-20-9113:s3",
+   "quote": "the Ladderized Education Program (R.A. 10647)",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 3 (Objectives) commits the DTESD to support the Dual Training System.",
+   "section": "HB-20-9113:s3",
+   "quote": "the Dual Training System (R.A. 7686)",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 27 (Inclusive Training Opportunities) directs community-based training to 4Ps beneficiaries under RA No. 11310.",
+   "section": "HB-20-9113:s27",
+   "quote": "including the beneficiaries of Pantawid Pamilyang Pilipino Program (4Ps) as provided under Republic Act No. 11310",
+   "check": "verified"
+  },
+  {
+   "claim": "The current attachment of TESDA under this order would be superseded by the creation of the DTESD under Section 5 (Creation and Mandate) and the repeal in Section 37 (Repealing Clause).",
+   "section": "law:EO-5-2022",
+   "quote": "TRANSFERRING THE ATTACHMENT OF THE TECHNICAL EDUCATION AND SKILLS DEVELOPMENT AUTHORITY FROM THE DEPARTMENT OF TRADE AND INDUSTRY TO THE DEPARTMENT OF LABOR AND EMPLOYMENT",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-12-06T00:10:56+00:00"
+ }
+}
