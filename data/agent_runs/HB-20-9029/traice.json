@@ -1,0 +1,105 @@
+{
+ "output": {
+  "target": "HB-20-9029",
+  "entity_proposed": "University of the Philippines National Climate Resilience Institute (UP NCRI)",
+  "proposal": "HB No. 9029 seeks to convert the University of the Philippines Research Institute (UP RI) into a national institute, the UP National Climate Resilience Institute (UP NCRI), to serve as a hub for research, knowledge integration and capacity building in support of the nation's climate change mitigation and adaptation and disaster resilience efforts.",
+  "alignment": "As a government organization and mandates measure, the review should examine how the UP NCRI's research, knowledge platform and capacity-building functions under Section 4 (Mandate of the UP NCRI) fit with those of existing bodies engaged in disaster risk reduction and management and climate change, including the system under RA No. 10121, and with the University of the Philippines as governed by RA No. 9500, consistent with the intent to streamline the Executive branch and reduce overlapping functions under the Government Optimization Act (RA No. 12231). The measure aligns primarily with the Environment, Climate, and Disaster Resilience priority area of the FY 2027 Budget Priorities Framework, particularly its focus on stronger forecasting and early warning. It is not among the measures in the LEDAC Common Legislative Agenda.",
+  "legislative_history": [
+   "HB No. 9029 was filed on May 4, 2026 by Representative Ferdinand Martin G. Romualdez; its status is filed, with later stages not yet recorded.",
+   "HB No. 2577, filed on July 29, 2025 in the 20th Congress and pending in the Committee, bears an identical title; its text was not reviewed.",
+   "HB No. 4533, filed on September 11, 2025 in the 20th Congress and pending in the Committee, proposes a UP National Climate and Disaster Resilience Institute; its text was not reviewed.",
+   "No earlier-Congress measure or Senate counterpart with a matching title was identified."
+  ],
+  "related": [
+   {
+    "id": "HB-20-2577",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed (identical title in the same chamber and Congress).",
+    "section": "meta:HB-20-2577",
+    "quote": "AN ACT ESTABLISHING THE UNIVERSITY OF THE PHILIPPINES NATIONAL CLIMATE RESILIENCE INSTITUTE"
+   },
+   {
+    "id": "HB-20-4533",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed (its title indicates a climate and disaster resilience institute with its own organization, funding and sustainability mechanisms).",
+    "section": "meta:HB-20-4533",
+    "quote": "NATIONAL CLIMATE AND DISASTER RESILIENCE INSTITUTE, DEFINING ITS MANDATE, POWERS, FUNCTIONS, ORGANIZATION, FUNDING, AND SUSTAINABILITY MECHANISMS"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-10121",
+    "label": "Referenced in the bill",
+    "overlap": "The bill refers to RA No. 10121 on the disaster risk reduction and management system, which Section 2 (Declaration of Policy) and Section 4 (Mandate of the UP NCRI) build on.",
+    "section": "law:RA-10121",
+    "quote": "AN ACT STRENGTHENING THE PHILIPPINE DISASTER RISK REDUCTION AND MANAGEMENT SYSTEM"
+   },
+   {
+    "law": "RA-9500",
+    "label": "Overlapping functions",
+    "overlap": "Section 3 (Establishment of the University of the Philippines National Climate Resilience Institute) and Section 6 (Implementing Rules and Regulations) place the institute within and under the University of the Philippines, whose charter is RA No. 9500.",
+    "section": "law:RA-9500",
+    "quote": "AN ACT TO STRENGTHEN THE UNIVERSITY OF THE PHILIPPINES AS THE NATIONAL UNIVERSITY"
+   }
+  ],
+  "salient_features": "HB No. 9029 seeks to establish the University of the Philippines National Climate Resilience Institute (UP NCRI) by converting the existing UP Research Institute. Its salient features are as follows:\na. Section 1 (Short Title) provides that the measure shall be known as the University of the Philippines National Climate Resilience Institute Act.\nb. Section 2 (Declaration of Policy) provides that the State shall uphold the protection of lives and livelihoods from disasters, mainstream climate resilience in governance, promote a risk-informed approach to disaster risk reduction and management, and create a permanent national institute to oversee and coordinate resilience programs.\nc. Section 3 (Establishment of the University of the Philippines National Climate Resilience Institute) provides that the UP RI is converted into a national institute, the UP NCRI.\nd. Section 4 (Mandate of the UP NCRI) provides that the UP NCRI shall continue the mandate of the UP RI and shall, among others, conduct policy and interdisciplinary research, disseminate findings, offer non-degree programs and support degree programs, institutionalize a national system for resilience research and foresight, partner with universities, LGUs and other stakeholders, maintain a Resilience Knowledge Platform, and convert research into guidance materials for LGUs.\ne. Section 5 (Appropriations) provides that initial implementation shall be charged against the current appropriations of the UP RI, whose functions are absorbed, transferred or realigned to the UP NCRI, and that subsequent funding shall be included in the annual General Appropriations Act.\nf. Section 6 (Implementing Rules and Regulations) provides that the University of the Philippines, in coordination with the DBM and other relevant agencies, shall issue the implementing rules within ninety (90) days from effectivity, through a consultative process.\ng. Section 8 (Separability Clause), Section 9 (Repealing Clause) and Section 10 (Effectivity) provide the standard separability and repealing clauses and effectivity fifteen (15) days after publication.",
+  "related_measures_policy": "HB No. 9029 may be considered alongside HB No. 2577, which bears an identical title, and HB No. 4533, which proposes a UP National Climate and Disaster Resilience Institute with its own organization and funding mechanisms, both pending in the 20th Congress. The measure aligns with the Environment, Climate, and Disaster Resilience priority area of the FY 2027 Budget Priorities Framework. The review should assess whether the research, knowledge platform and coordination functions under Section 4 (Mandate of the UP NCRI) overlap with bodies under RA No. 10121, how the conversion under Section 3 (Establishment of the University of the Philippines National Climate Resilience Institute) relates to the governance of the University of the Philippines under RA No. 9500, and whether the conversion is consistent with streamlining under the Government Optimization Act (RA No. 12231).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Charged against the current year's available appropriations of the UP RI; no amount stated",
+    "section": "Section 5 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Such sums as may be necessary, to be included in the annual General Appropriations Act",
+    "section": "Section 5 (Appropriations)"
+   },
+   {
+    "item": "Transfer",
+    "detail": "Functions of the UP RI absorbed, transferred or realigned to the UP NCRI; no positions or salary grades stated",
+    "section": "Section 5 (Appropriations)"
+   }
+  ],
+  "reviewer_checks": [
+   "Section numbering moves from Section 6 to Section 8; confirm whether a section is missing.",
+   "Confirm the exact name and current legal basis of the 'UP Research Institute' being converted under Section 3.",
+   "The bill does not specify the institute's organizational structure, head, staffing or salary grades; confirm the personnel and funding implications of the conversion.",
+   "Section 2 calls for an institute with authority to oversee and coordinate resilience programs, while Section 4 describes mainly research and knowledge functions; check consistency.",
+   "Confirm the status of HB No. 2577 and HB No. 4533 and whether they may be consolidated with this bill.",
+   "Check typographical errors, such as a stray page number within Section 4."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Title match only; text not reviewed (identical title in the same chamber and Congress).",
+   "section": "meta:HB-20-2577",
+   "quote": "AN ACT ESTABLISHING THE UNIVERSITY OF THE PHILIPPINES NATIONAL CLIMATE RESILIENCE INSTITUTE",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed (its title indicates a climate and disaster resilience institute with its own organization, funding and sustainability mechanisms).",
+   "section": "meta:HB-20-4533",
+   "quote": "NATIONAL CLIMATE AND DISASTER RESILIENCE INSTITUTE, DEFINING ITS MANDATE, POWERS, FUNCTIONS, ORGANIZATION, FUNDING, AND SUSTAINABILITY MECHANISMS",
+   "check": "verified"
+  },
+  {
+   "claim": "The bill refers to RA No. 10121 on the disaster risk reduction and management system, which Section 2 (Declaration of Policy) and Section 4 (Mandate of the UP NCRI) build on.",
+   "section": "law:RA-10121",
+   "quote": "AN ACT STRENGTHENING THE PHILIPPINE DISASTER RISK REDUCTION AND MANAGEMENT SYSTEM",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 3 (Establishment of the University of the Philippines National Climate Resilience Institute) and Section 6 (Implementing Rules and Regulations) place the institute within and under the University of the Philippines, whose charter is RA No. 9500.",
+   "section": "law:RA-9500",
+   "quote": "AN ACT TO STRENGTHEN THE UNIVERSITY OF THE PHILIPPINES AS THE NATIONAL UNIVERSITY",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "C",
+  "time": "2026-12-06T00:09:52+00:00"
+ }
+}
