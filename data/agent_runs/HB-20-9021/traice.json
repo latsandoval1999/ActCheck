@@ -1,0 +1,158 @@
+{
+ "output": {
+  "target": "HB-20-9021",
+  "entity_proposed": "Oil Industry Regulatory Board",
+  "proposal": "HB No. 9021 seeks to repeal RA No. 8479 (Downstream Oil Industry Deregulation Act of 1998) and to create an Oil Industry Regulatory Board with power to regulate and fix the prices of petroleum products. It also seeks to establish a Strategic Petroleum Reserve and to mandate a fuel subsidy program for public transport workers and other vulnerable sectors.",
+  "alignment": "As a government organization and mandates measure, the review should examine how the proposed Board's price-setting, licensing and supervisory functions under Section 10 (Jurisdiction, General Powers and Functions of the Board) and Section 11 (Powers of the Board Upon Notice and Hearing) fit with those of existing energy agencies and regulatory bodies, and whether creating a new board is consistent with the streamlining of the Executive branch and the reduction of overlapping functions under the Government Optimization Act (RA No. 12231); the review should also identify which agency will administer the Strategic Petroleum Reserve and the fuel subsidy program. The fuel subsidy component under Section 21 (Mandatory Fuel Subsidy Program) relates most closely to the Human Capital Development priority of the FY 2027 Budget Priorities Framework, particularly its focus on better targeting of social protection. The measure also relates to item 26 of the LEDAC Common Legislative Agenda (Amendments to the Downstream Oil Industry Deregulation Law), although the bill proposes an outright repeal of RA No. 8479 rather than amendments.",
+  "legislative_history": [
+   "HB No. 9021 was filed on May 4, 2026 by Representative Claudine Diana D. Bautista-Lim; it is pending at the filing stage, and later stages are not recorded.",
+   "HB No. 7328, filed in the same Congress, contains Board provisions that closely match HB No. 9021 but does not include the Strategic Petroleum Reserve or the fuel subsidy program and provides a fixed initial appropriation.",
+   "HB No. 3056 (20th Congress, filed August 5, 2025, pending in the Committee) and HB No. 9639 (19th Congress, filed November 30, 2023, pending in the Committee) bear titles that match the Board-creation and repeal components; their text was not reviewed.",
+   "Other measures in the 20th Congress, HB No. 8839 and HB No. 8125, propose alternative regulatory bodies for the downstream oil industry."
+  ],
+  "related": [
+   {
+    "id": "HB-20-7328",
+    "relationship": "Alternative proposal",
+    "basis": "Its Board composition and powers are nearly identical, but HB No. 9021 adds a Strategic Petroleum Reserve and fuel subsidy program and drops the fixed appropriation.",
+    "section": "HB-20-7328:s3",
+    "quote": "The Board shall be composed of a Chairperson and four (4) Members to be appointed by the President, with the consent of the Commission on Appointments."
+   },
+   {
+    "id": "HB-20-8839",
+    "relationship": "Alternative proposal",
+    "basis": "It addresses the same problem through a Fuel Regulatory Board attached to the Department of Energy, an Oil Price Stabilization Fund and a strategic reserve.",
+    "section": "HB-20-8839:s3",
+    "quote": "There is hereby created a Fuel Regulatory Board (FRB) which shall serve as the primary regulatory body overseeing the pricing, supply, and distribution of petroleum products in the country."
+   },
+   {
+    "id": "HB-20-8125",
+    "relationship": "Alternative proposal",
+    "basis": "It addresses downstream oil price regulation through a seven-member Petroleum Regulatory Council and an Oil Price Buffer Fund.",
+    "section": "HB-20-8125:s5",
+    "quote": "There is hereby created an independent, quasi-judicial regulatory body to be named the Petroleum Regulatory Council (PRC), hereafter referred to as the Council."
+   },
+   {
+    "id": "HB-20-3056",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-3056",
+    "quote": "CREATING AN OIL INDUSTRY REGULATORY BOARD, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES"
+   },
+   {
+    "id": "HB-19-9639",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-9639",
+    "quote": "CREATING AN OIL INDUSTRY REGULATORY BOARD, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSE"
+   },
+   {
+    "id": "HB-19-8898",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-8898",
+    "quote": "REPEALING FOR THE PURPOSE REPUBLIC ACT NO. 8479"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-8479",
+    "label": "Amends or repeals",
+    "overlap": "Section 3 (Repeal) and Section 25 (Repealing Clause) of the bill both repeal RA No. 8479 in its entirety.",
+    "section": "HB-20-9021:s3",
+    "quote": "Republic Act No. 8479, otherwise known as the Oil Deregulation Law of 1998, is hereby repealed."
+   }
+  ],
+  "salient_features": "HB No. 9021 seeks to repeal the downstream oil deregulation law, create an Oil Industry Regulatory Board, establish a Strategic Petroleum Reserve and mandate a fuel subsidy program. Its salient features are as follows:\na. Section 3 (Repeal) provides that RA No. 8479 is repealed.\nb. Section 4 (Regulation of the Downstream Oil Industry) provides for the regulation of the downstream oil industry by the Board.\nc. Section 5 (Composition and Qualification of the Board) provides that the Board is composed of a Chairperson and four Members appointed by the President with the consent of the Commission on Appointments, who must be natural-born citizens of at least thirty-five years of age with recognized competence in specified fields, free of conflicts with oil companies, and serving full time.\nd. Section 6 (Term of Office of the Board), Section 8 (Compensation) and Section 9 (Staffing) provide for the term, compensation and staff of the Board.\ne. Section 10 (Jurisdiction, General Powers and Functions of the Board) provides that the Board has jurisdiction and supervision over entities engaged in importing, refining, storing, distributing and selling petroleum products, including setting conditions for engaging in the business and planning for supply contingencies.\nf. Section 11 (Powers of the Board Upon Notice and Hearing) provides that the Board may, after notice and hearing, determine the reasonableness of prices, regulate and fix the prices of petroleum products, regulate refinery capacities, and regulate trade practices to prevent monopolies and collusion.\ng. Section 12 (Powers of the Board Without Hearing) provides that the Board may require importers and refiners to file cost data, require registration of dealership agreements, and issue subpoenas.\nh. Section 13 (Other Powers and Duties of the Board) provides that the Board conducts continuing industry studies, submits an annual report to Congress and the President, and may conduct unannounced inspections and spot audits of oil companies.\ni. Section 18 (Strategic Petroleum Reserve (SPR)) to Section 20 (Administration of the SPR) provide for the establishment, objectives and administration of a Strategic Petroleum Reserve.\nj. Section 21 (Mandatory Fuel Subsidy Program) provides for a fuel subsidy program for public transport workers and other vulnerable sectors.\nk. Section 22 (Appropriations) provides that the amount necessary for the current year is charged against unappropriated funds of the National Treasury, and that the necessary amount shall thereafter be included in the General Appropriations Act.",
+  "related_measures_policy": "HB No. 9021 may be considered alongside HB No. 7328, which proposes a nearly identical Oil Industry Regulatory Board and a fixed initial appropriation, and alongside HB No. 8839 and HB No. 8125, which propose alternative regulatory bodies and price stabilization or buffer funds for the downstream oil industry. The measure relates to item 26 of the LEDAC Common Legislative Agenda on amendments to the downstream oil deregulation law, and its fuel subsidy component relates to the Human Capital Development priority of the FY 2027 Budget Priorities Framework on better targeting of social protection. The review should assess the full repeal of RA No. 8479 under Section 3 (Repeal) and Section 25 (Repealing Clause), the fit of the Board's price-setting powers under Section 11 (Powers of the Board Upon Notice and Hearing) with existing energy agencies in light of the Government Optimization Act (RA No. 12231), and the fiscal implications of the Strategic Petroleum Reserve and the fuel subsidy program, for which no cost estimate is stated.",
+  "fiscal_requirements": [
+   {
+    "item": "Members",
+    "detail": "Chairperson and four Members, full time; compensation level to be confirmed",
+    "section": "Section 5 (Composition and Qualification of the Board)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Board staff; size and positions to be confirmed",
+    "section": "Section 9 (Staffing)"
+   },
+   {
+    "item": "Strategic Petroleum Reserve",
+    "detail": "Establishment and administration of a reserve; no amount stated",
+    "section": "Section 20 (Administration of the SPR)"
+   },
+   {
+    "item": "Fuel subsidy program",
+    "detail": "Mandatory subsidy for public transport workers and vulnerable sectors; no amount stated",
+    "section": "Section 21 (Mandatory Fuel Subsidy Program)"
+   },
+   {
+    "item": "Initial funding",
+    "detail": "Amount necessary for the current year from unappropriated National Treasury funds; no amount stated",
+    "section": "Section 22 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Necessary amount to be included in the General Appropriations Act",
+    "section": "Section 22 (Appropriations)"
+   }
+  ],
+  "reviewer_checks": [
+   "Confirm the duplicate repeal of RA No. 8479 in Section 3 (Repeal) and Section 25 (Repealing Clause) and the inconsistent short titles used for that law.",
+   "Check typographical errors in Section 11 (Powers of the Board Upon Notice and Hearing), such as 'pubic notice', 'real of stimulated' and 'welfare of security'.",
+   "Verify the compensation, salary grades and staffing complement of the Board under Section 8 (Compensation) and Section 9 (Staffing).",
+   "Verify the agency responsible for, and the cost and funding source of, the Strategic Petroleum Reserve and the fuel subsidy program.",
+   "Confirm with the House the status of HB No. 7328 and HB No. 3056 and whether they may be consolidated with this bill."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Its Board composition and powers are nearly identical, but HB No. 9021 adds a Strategic Petroleum Reserve and fuel subsidy program and drops the fixed appropriation.",
+   "section": "HB-20-7328:s3",
+   "quote": "The Board shall be composed of a Chairperson and four (4) Members to be appointed by the President, with the consent of the Commission on Appointments.",
+   "check": "verified"
+  },
+  {
+   "claim": "It addresses the same problem through a Fuel Regulatory Board attached to the Department of Energy, an Oil Price Stabilization Fund and a strategic reserve.",
+   "section": "HB-20-8839:s3",
+   "quote": "There is hereby created a Fuel Regulatory Board (FRB) which shall serve as the primary regulatory body overseeing the pricing, supply, and distribution of petroleum products in the country.",
+   "check": "verified"
+  },
+  {
+   "claim": "It addresses downstream oil price regulation through a seven-member Petroleum Regulatory Council and an Oil Price Buffer Fund.",
+   "section": "HB-20-8125:s5",
+   "quote": "There is hereby created an independent, quasi-judicial regulatory body to be named the Petroleum Regulatory Council (PRC), hereafter referred to as the Council.",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-3056",
+   "quote": "CREATING AN OIL INDUSTRY REGULATORY BOARD, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-9639",
+   "quote": "CREATING AN OIL INDUSTRY REGULATORY BOARD, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSE",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-8898",
+   "quote": "REPEALING FOR THE PURPOSE REPUBLIC ACT NO. 8479",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 3 (Repeal) and Section 25 (Repealing Clause) of the bill both repeal RA No. 8479 in its entirety.",
+   "section": "HB-20-9021:s3",
+   "quote": "Republic Act No. 8479, otherwise known as the Oil Deregulation Law of 1998, is hereby repealed.",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-12-06T00:09:54+00:00"
+ }
+}
