@@ -1,0 +1,197 @@
+{
+ "output": {
+  "target": "HB-20-8858",
+  "entity_proposed": "Digital Media Anti-Piracy Commission (DMC)",
+  "proposal": "HB No. 8858, to be known as \"The Digital Media Act\", seeks to abolish the Optical Media Board, repeal RA No. 9239 (Optical Media Act of 2003), and create the Digital Media Anti-Piracy Commission (DMC) to improve enforcement against digital piracy. The DMC would license and register covered activities, exercise quasi-judicial, prosecutorial and closure powers, and absorb the funds, assets and records of the Optical Media Board.",
+  "alignment": "As a government organization measure that abolishes an existing body and creates a successor commission, the review should examine whether the expanded mandate of the DMC under Section 9 (General Powers and Functions of DMC), Section 12 (Prosecutorial powers of the Commission) and Section 13 (Power to close establishments, and cancel business registrations) duplicates functions of existing agencies, and how the reorganization relates to the streamlining of the Executive branch and the reduction of overlapping functions under the Government Optimization Act (RA No. 12231). The review should also assess the exemption of DMC compensation from RA No. 6758 under Section 7 (Compensation and Other Emoluments for DMC Personnel). The measure may be considered under the Digitalization priority area of the FY 2027 Budget Priorities Framework, although its focus is on enforcement against digital piracy rather than interoperable digital platforms, the eGovPH system or digital infrastructure. The measure is not among the LEDAC Common Legislative Agenda items.",
+  "legislative_history": [
+   "HB No. 8858 was filed in the 20th Congress on April 14, 2026 by Representative Maximo B. Rodriguez, Jr.; it is pending at the filing stage, and later stages are not reflected in the available data.",
+   "SB No. 991 (20th Congress, filed August 6, 2025, pending in the Committee) also seeks to abolish the Optical Media Board; only its title was available for review.",
+   "Measures with similar titles on abolishing the Optical Media Board were filed in earlier Congresses: SB No. 1904 (19th Congress, filed February 21, 2023) and HB No. 6699 (18th Congress, filed May 7, 2020), both pending in the Committee; only their titles were available for review."
+  ],
+  "related": [
+   {
+    "id": "SB-20-991",
+    "relationship": "Counterpart in the other chamber",
+    "basis": "Title match only; text not reviewed. The Senate bill in the same Congress likewise abolishes the Optical Media Board, but its title does not mention a successor commission.",
+    "section": "meta:SB-20-991",
+    "quote": "AN ACT ABOLISHING THE OPTICAL MEDIA BOARD, CREATED BY VIRTUE OF REPUBLIC ACT NO. 9239, OTHERWISE KNOWN AS THE OPTICAL MEDIA ACT OF 2003"
+   },
+   {
+    "id": "SB-19-1904",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed. The 19th Congress bill addresses the abolition of the Optical Media Board without a stated successor body.",
+    "section": "meta:SB-19-1904",
+    "quote": "AN ACT ABOLISHING THE OPTICAL MEDIA BOARD, CREATED BY VIRTUE OF REPUBLIC ACT NO. 9239, OTHERWISE KNOWN AS THE OPTICAL MEDIA ACT OF 2003, AND FOR OTHER PURPOSES"
+   },
+   {
+    "id": "HB-18-6699",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed. The 18th Congress bill addresses the abolition of the Optical Media Board without a stated successor body.",
+    "section": "meta:HB-18-6699",
+    "quote": "AN ACT ABOLISHING THE OPTICAL MEDIA BOARD, CREATED BY VIRTUE OF REPUBLIC ACT NO. 9239, OTHERWISE KNOWN AS THE OPTICAL MEDIA ACT OF 2003, AND FOR OTHER PURPOSES"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-9239",
+    "label": "Amends or repeals",
+    "overlap": "Section 53 (Repealing Clause) repeals RA No. 9239, while Section 45 (On-going Administrative Cases) and Section 46 (Prosecution of Pending Cases) keep it applicable to pending cases.",
+    "section": "HB-20-8858:s53",
+    "quote": "R.A. No. 9239 Optical Media Act of 2003, other laws, rules, regulations, decrees, executive orders, and other issuances or parts thereof which are inconsistent with the provisions of this Act are hereby repealed"
+   },
+   {
+    "law": "RA-6758",
+    "label": "Referenced in the bill",
+    "overlap": "Section 7 (Compensation and Other Emoluments for DMC Personnel) exempts the compensation of the Commission and DMC personnel from RA No. 6758.",
+    "section": "HB-20-8858:s7",
+    "quote": "shall be exempted from the coverage of Republic Act No. 6758, otherwise known as the Salary Standardization Act"
+   },
+   {
+    "law": "PD-1987",
+    "label": "Referenced in the bill",
+    "overlap": "Section 46 (Prosecution of Pending Cases) continues the prosecution of pending cases for violation of PD No. 1987.",
+    "section": "HB-20-8858:s46",
+    "quote": "all pending cases for violation of Presidential Decree No. 1987, and R.A. No. 9239 shall continue to be prosecuted"
+   },
+   {
+    "law": "RA-7916",
+    "label": "Referenced in the bill",
+    "overlap": "Section 17 (DMC License and Registration as a Condition Precedent) bars PEZA accreditation and registration under RA No. 7916 without a DMC license, and Section 3 (Definition of Terms) uses it to define economic zones.",
+    "section": "HB-20-8858:s17",
+    "quote": "no TIEZA and PEZA accreditations and registration under R.A. No. 9593 and R.A. No. 7916 shall be issued without DMC License and Registration"
+   },
+   {
+    "law": "RA-9593",
+    "label": "Referenced in the bill",
+    "overlap": "Section 17 (DMC License and Registration as a Condition Precedent) bars TIEZA accreditation and registration under RA No. 9593 without a DMC license.",
+    "section": "HB-20-8858:s17",
+    "quote": "no TIEZA and PEZA accreditations and registration under R.A. No. 9593 and R.A. No. 7916 shall be issued without DMC License and Registration"
+   },
+   {
+    "law": "RA-9298",
+    "label": "Referenced in the bill",
+    "overlap": "Section 6 (Qualification of the Chairman and the Commissioners) requires one Commission member to be a certified public accountant with experience under RA No. 9298.",
+    "section": "HB-20-8858:s6",
+    "quote": "one (1) shall be a certified public accountant with at least eight (8) years cumulative experience in any scope of practice under Section 4 of R.A. No. 9298"
+   },
+   {
+    "law": "EO-519-2006",
+    "label": "Overlapping functions",
+    "overlap": "The executive order delegates oversight over the Optical Media Board to the Secretary of Trade and Industry, which Section 5 (Abolishment of the Optical Media Board and Creation of the Digital Media Anti-Piracy Commission) would affect.",
+    "section": "law:EO-519-2006",
+    "quote": "DELEGATING TO THE SECRETARY OF TRADE AND INDUSTRY THE POWER TO EXERCISE OVERSIGHT FUNCTION OVER THE OPTICAL MEDIA BOARD"
+   }
+  ],
+  "salient_features": "HB No. 8858 seeks to abolish the Optical Media Board and create the Digital Media Anti-Piracy Commission (DMC) as the agency for enforcement against digital piracy. Its salient features are as follows:\na. Section 1 (Short Title) provides that the measure shall be known as \"The Digital Media Act\".\nb. Section 3 (Definition of Terms) defines key terms, including the Commission as the decision-making body of the DMC composed of a Chairman and four Member-Commissioners.\nc. Section 5 (Abolishment of the Optical Media Board and Creation of the Digital Media Anti-Piracy Commission) provides for the abolition of the Optical Media Board and the creation of the DMC, composed of a Chairman and four Commissioners appointed by the President, subject to the transitory provisions.\nd. Section 6 (Qualification of the Chairman and the Commissioners) provides for seven-year terms and sets qualifications, including that at least three members be lawyers and one be a certified public accountant, each with at least eight years of experience.\ne. Section 7 (Compensation and Other Emoluments for DMC Personnel) provides that DMC compensation is exempt from RA No. 6758, that the Chairman and Commissioners initially receive the salaries and benefits of the Presiding Justice and Associate Justices of the Court of Appeals, and that a new compensation schedule be approved by the President and implemented within three months.\nf. Section 9 (General Powers and Functions of DMC) provides that the DMC shall formulate policies, evaluate and license entities engaged in optical media and digital content activities, regulate registrations and licenses, and conduct enforcement inspections.\ng. Section 12 (Prosecutorial powers of the Commission) provides that the Commission, through its Deputy Chief of Legal Division, shall be the lead government prosecutor in digital piracy cases, in coordination with city or provincial prosecutors.\nh. Section 13 (Power to close establishments, and cancel business registrations) provides that the DMC may temporarily close violating establishments pending administrative cases and permanently close those adjudged with finality.\ni. Section 17 (DMC License and Registration as a Condition Precedent) provides that LGU business permits, TIEZA and PEZA accreditations, and Bureau of Customs clearance for covered articles require a DMC license and registration.\nj. Section 34 (Offenses and Penalties) provides for imprisonment and fines ranging from Five Hundred Thousand Pesos (Php 500,000.00) to Three Million Pesos (Php 3,000,000.00) for unlicensed and unauthorized activities involving optical, magnetic and other media.\nk. Section 43 (Transfer of Funds, Assets, Liabilities and Records) provides for the transfer of the unexpended appropriations, property, records, assets and liabilities of the Optical Media Board to the DMC.\nl. Section 45 (On-going Administrative Cases) and Section 46 (Prosecution of Pending Cases) provide that pending administrative and criminal cases under RA No. 9239 and PD No. 1987 shall continue.\nm. Section 49 (Appropriations) provides that the current appropriations of the Optical Media Board shall fund initial implementation, and that funds thereafter shall be included in the annual General Appropriations Act.\nn. Section 53 (Repealing Clause) provides for the repeal of RA No. 9239 and of inconsistent laws and issuances.",
+  "related_measures_policy": "HB No. 8858 may be considered alongside SB No. 991 in the 20th Congress and earlier measures on the abolition of the Optical Media Board, SB No. 1904 (19th Congress) and HB No. 6699 (18th Congress), whose texts should be compared to determine whether they likewise create a successor body. The measure would repeal RA No. 9239 under Section 53 (Repealing Clause), exempt DMC compensation from RA No. 6758 under Section 7 (Compensation and Other Emoluments for DMC Personnel), and make DMC licensing a precondition for permits and accreditations under RA No. 7916 and RA No. 9593 under Section 17 (DMC License and Registration as a Condition Precedent). It may be considered under the Digitalization priority of the FY 2027 Budget Priorities Framework. The review should assess whether the expanded enforcement, prosecutorial and quasi-judicial functions overlap with those of existing agencies, the fiscal implications of the compensation exemption and Court of Appeals-equivalent salaries, and consistency with the Government Optimization Act (RA No. 12231).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Current General Appropriations Act appropriations of the Optical Media Board; no amount stated",
+    "section": "Section 49 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Such sums as may be necessary, included in the annual General Appropriations Act",
+    "section": "Section 49 (Appropriations)"
+   },
+   {
+    "item": "Transfer of resources",
+    "detail": "Unexpended appropriations, property, assets and liabilities of the Optical Media Board transferred to the DMC",
+    "section": "Section 43 (Transfer of Funds, Assets, Liabilities and Records)"
+   },
+   {
+    "item": "Members",
+    "detail": "Chairman and four Commissioners appointed by the President, seven-year terms",
+    "section": "Section 5 (Abolishment of the Optical Media Board and Creation of the Digital Media Anti-Piracy Commission)"
+   },
+   {
+    "item": "Position",
+    "detail": "Chairman and Commissioners initially paid the salaries, allowances, benefits and retirement privileges of the Presiding Justice and Associate Justices of the Court of Appeals; no salary grade stated",
+    "section": "Section 7 (Compensation and Other Emoluments for DMC Personnel)"
+   },
+   {
+    "item": "Compensation schedule",
+    "detail": "DMC personnel exempt from RA No. 6758; new schedule approved by the President, implemented within three months, upgradable once a year",
+    "section": "Section 7 (Compensation and Other Emoluments for DMC Personnel)"
+   }
+  ],
+  "reviewer_checks": [
+   "Section 34 (Offenses and Penalties) states two inconsistent imprisonment ranges for the same offenses; confirm the intended penalty.",
+   "Section 12 (Prosecutorial powers of the Commission) appears inconsistent on whether the DMC or the handling prosecutor takes full charge of prosecution; clarify the intended arrangement.",
+   "Confirm the organizational structure, staffing pattern and positions of the DMC, including the divisions referred to in Section 28 to Section 32 and Section 47 (Organization Structure).",
+   "Assess the provisions authorizing DMC lawyers and agents to carry firearms under Section 15 and Section 25 and the related cost implications.",
+   "Verify whether the bill's coverage of magnetic media and online content overlaps with the mandates of other agencies such as the Intellectual Property Office.",
+   "Confirm the texts and current status of SB No. 991, SB No. 1904 and HB No. 6699 with the Senate and the House of Representatives."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Title match only; text not reviewed. The Senate bill in the same Congress likewise abolishes the Optical Media Board, but its title does not mention a successor commission.",
+   "section": "meta:SB-20-991",
+   "quote": "AN ACT ABOLISHING THE OPTICAL MEDIA BOARD, CREATED BY VIRTUE OF REPUBLIC ACT NO. 9239, OTHERWISE KNOWN AS THE OPTICAL MEDIA ACT OF 2003",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed. The 19th Congress bill addresses the abolition of the Optical Media Board without a stated successor body.",
+   "section": "meta:SB-19-1904",
+   "quote": "AN ACT ABOLISHING THE OPTICAL MEDIA BOARD, CREATED BY VIRTUE OF REPUBLIC ACT NO. 9239, OTHERWISE KNOWN AS THE OPTICAL MEDIA ACT OF 2003, AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed. The 18th Congress bill addresses the abolition of the Optical Media Board without a stated successor body.",
+   "section": "meta:HB-18-6699",
+   "quote": "AN ACT ABOLISHING THE OPTICAL MEDIA BOARD, CREATED BY VIRTUE OF REPUBLIC ACT NO. 9239, OTHERWISE KNOWN AS THE OPTICAL MEDIA ACT OF 2003, AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 53 (Repealing Clause) repeals RA No. 9239, while Section 45 (On-going Administrative Cases) and Section 46 (Prosecution of Pending Cases) keep it applicable to pending cases.",
+   "section": "HB-20-8858:s53",
+   "quote": "R.A. No. 9239 Optical Media Act of 2003, other laws, rules, regulations, decrees, executive orders, and other issuances or parts thereof which are inconsistent with the provisions of this Act are hereby repealed",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 7 (Compensation and Other Emoluments for DMC Personnel) exempts the compensation of the Commission and DMC personnel from RA No. 6758.",
+   "section": "HB-20-8858:s7",
+   "quote": "shall be exempted from the coverage of Republic Act No. 6758, otherwise known as the Salary Standardization Act",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 46 (Prosecution of Pending Cases) continues the prosecution of pending cases for violation of PD No. 1987.",
+   "section": "HB-20-8858:s46",
+   "quote": "all pending cases for violation of Presidential Decree No. 1987, and R.A. No. 9239 shall continue to be prosecuted",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 17 (DMC License and Registration as a Condition Precedent) bars PEZA accreditation and registration under RA No. 7916 without a DMC license, and Section 3 (Definition of Terms) uses it to define economic zones.",
+   "section": "HB-20-8858:s17",
+   "quote": "no TIEZA and PEZA accreditations and registration under R.A. No. 9593 and R.A. No. 7916 shall be issued without DMC License and Registration",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 17 (DMC License and Registration as a Condition Precedent) bars TIEZA accreditation and registration under RA No. 9593 without a DMC license.",
+   "section": "HB-20-8858:s17",
+   "quote": "no TIEZA and PEZA accreditations and registration under R.A. No. 9593 and R.A. No. 7916 shall be issued without DMC License and Registration",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 6 (Qualification of the Chairman and the Commissioners) requires one Commission member to be a certified public accountant with experience under RA No. 9298.",
+   "section": "HB-20-8858:s6",
+   "quote": "one (1) shall be a certified public accountant with at least eight (8) years cumulative experience in any scope of practice under Section 4 of R.A. No. 9298",
+   "check": "verified"
+  },
+  {
+   "claim": "The executive order delegates oversight over the Optical Media Board to the Secretary of Trade and Industry, which Section 5 (Abolishment of the Optical Media Board and Creation of the Digital Media Anti-Piracy Commission) would affect.",
+   "section": "law:EO-519-2006",
+   "quote": "DELEGATING TO THE SECRETARY OF TRADE AND INDUSTRY THE POWER TO EXERCISE OVERSIGHT FUNCTION OVER THE OPTICAL MEDIA BOARD",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "C",
+  "time": "2026-12-13T00:09:31+00:00"
+ }
+}
