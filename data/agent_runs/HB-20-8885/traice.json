@@ -1,0 +1,186 @@
+{
+ "output": {
+  "target": "HB-20-8885",
+  "entity_proposed": "First Congressional Commission on Health (HEALTHCOM)",
+  "proposal": "HB No. 8885 seeks to create the First Congressional Commission on Health (HEALTHCOM), a ten-member joint congressional commission with a three-year mandate, to conduct a comprehensive national review of the Philippine health system and recommend evidence-based reforms, including on Universal Health Care implementation.",
+  "alignment": "As a government organization measure, the review should examine how HEALTHCOM's review and harmonization functions under Section 3 (Objectives of HEALTHCOM), Section 7 (Powers and Functions) and Section 8 (Scope of the National Assessment) relate to the existing mandates of the DOH, PhilHealth and other health agencies, and whether the creation of new support bodies, namely the Technical Secretariat, the Health Economics and Finance Program under PIDS and the Health Legislation and Policy Advisory Council, is consistent with the intent to streamline government and reduce overlapping functions under the Government Optimization Act (RA No. 12231); while the Commission is lodged in Congress, Section 12 (Health Economics and Finance Program as Research Arm) and Section 15 (Post-Commission Monitoring and Continuity) assign tasks to executive agencies. The measure aligns with the Human Capital Development priority area of the FY 2027 Budget Priorities Framework, particularly its focus on the Universal Health Care system. No LEDAC Common Legislative Agenda item was identified for this measure.",
+  "legislative_history": [
+   "HB No. 8885 was filed in the 20th Congress on April 21, 2026 by Representative Kaka Bag-Ao; its status is filed, with later stages not yet recorded.",
+   "HB No. 11909, also filed in the House in the 20th Congress, proposes a Philippine Health Commission (HEALTHCOM) with a similar health system review mandate but a different design, and may be considered alongside this measure.",
+   "No Senate counterpart, substitute bill or committee report on this measure was identified."
+  ],
+  "related": [
+   {
+    "id": "HB-20-11909",
+    "relationship": "Alternative proposal",
+    "basis": "Same chamber and Congress and same subject, but HB No. 11909 uses committee secretariats as the Technical Secretariat and reports to the President and Congress, unlike the separate support bodies in this bill.",
+    "section": "HB-20-11909:s4",
+    "quote": "There is hereby created a Philippine Health Commission (HEALTHCOM) which shall serve as an independent, multi- sectoral congressional commission"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-11223",
+    "label": "Referenced in the bill",
+    "overlap": "Section 2 (Declaration of Policy), Section 7 (Powers and Functions) and Section 12 (Health Economics and Finance Program as Research Arm) anchor the Commission's review on the implementation of the Universal Health Care Act.",
+    "section": "HB-20-8885:s2",
+    "quote": "Consistent with Republic Act No. 11223, or the Universal Health Care (UHC) Act, the State shall ensure financial risk protection"
+   },
+   {
+    "law": "RA-11899",
+    "label": "Referenced in the bill",
+    "overlap": "The bill cites the law creating the Second Congressional Commission on Education, a joint congressional commission of comparable form; the citing provision should be confirmed.",
+    "section": "law:RA-11899",
+    "quote": "AN ACT CREATING A SECOND CONGRESSIONAL COMMISSION ON EDUCATION TO REVIEW, ASSESS, AND EVALUATE THE STATE OF PHILIPPINE EDUCATION"
+   },
+   {
+    "law": "RA-9502",
+    "label": "Referenced in the bill",
+    "overlap": "The bill cites the Cheaper Medicines law, relevant to the review of drugs and medicines under Section 7 (Powers and Functions); the citing provision should be confirmed.",
+    "section": "law:RA-9502",
+    "quote": "AN ACT PROVIDING FOR CHEAPER AND QUALITY MEDICINES"
+   },
+   {
+    "law": "RA-10351",
+    "label": "Referenced in the bill",
+    "overlap": "The bill cites the law restructuring excise taxes on alcohol and tobacco, relevant to the health financing review under Section 7 (Powers and Functions); the citing provision should be confirmed.",
+    "section": "law:RA-10351",
+    "quote": "AN ACT RESTRUCTURING THE EXCISE TAX ON ALCOHOL AND TOBACCO PRODUCTS"
+   },
+   {
+    "law": "RA-11036",
+    "label": "Referenced in the bill",
+    "overlap": "The bill cites the National Mental Health Policy law among the health laws within the scope of review; the citing provision should be confirmed.",
+    "section": "law:RA-11036",
+    "quote": "An Act Establishing a National Mental Health Policy"
+   },
+   {
+    "law": "RA-10354",
+    "label": "Referenced in the bill",
+    "overlap": "The bill cites the Responsible Parenthood and Reproductive Health law among the health laws within the scope of review; the citing provision should be confirmed.",
+    "section": "law:RA-10354",
+    "quote": "AN ACT PROVIDING FOR A NATIONAL POLICY ON RESPONSIBLE PARENTHOOD AND REPRODUCTIVE HEALTH"
+   },
+   {
+    "law": "RA-11148",
+    "label": "Referenced in the bill",
+    "overlap": "The bill cites the First 1,000 Days law on maternal, neonatal and child health and nutrition among the health laws within the scope of review; the citing provision should be confirmed.",
+    "section": "law:RA-11148",
+    "quote": "AN ACT SCALING UP THE NATIONAL AND LOCAL HEALTH AND NUTRITION PROGRAMS"
+   }
+  ],
+  "salient_features": "HB No. 8885 seeks to create the First Congressional Commission on Health (HEALTHCOM), a ten-member joint commission of the Senate and the House of Representatives with a three-year mandate to review the Philippine health system and recommend reforms. Its salient features are as follows:\na. Section 3 (Objectives of HEALTHCOM) provides that the Commission shall develop targeted, time-bound reforms, assess the capacity and performance of the DOH, PhilHealth and local health systems, and review and harmonize the mandates of health-related agencies.\nb. Section 4 (Creation of HEALTHCOM) provides for the creation of the Commission to conduct a comprehensive national review of the health system and propose evidence-based reforms.\nc. Section 5 (Composition) provides that the Commission shall have five members each from the Senate and the House of Representatives, co-chaired by the Chairpersons of the Senate and House Committees on Health and Local Government, with the remaining members designated by the Senate President and the Speaker; members receive no compensation but are allowed travelling, communications and other necessary expenses.\nd. Section 6 (Duration) provides that the Commission shall complete its mandate within three years from its organization.\ne. Section 7 (Powers and Functions) provides that the Commission shall review the health system and UHC implementation, assess the performance of the DOH, PhilHealth and LGUs, formulate a short-, medium- and long-term reform agenda, approve its workplan and budget, and hire personnel on a temporary, contractual or consultancy basis.\nf. Section 8 (Scope of the National Assessment) provides that the assessment shall cover agency mandates and capacity, barriers to service delivery, sub-national health systems including the roles of LGUs, and a sector-wide monitoring and evaluation framework.\ng. Section 9 (Standing Committees) provides for standing committees on areas such as health financing, the health workforce and digital health, with conflict-of-interest disclosure and inhibition requirements.\nh. Section 10 (Technical Secretariat) provides for a Technical Secretariat headed by an Executive Director to give technical and administrative support.\ni. Section 11 (Executive Director) provides that the Executive Director shall be a recognized health expert with the rank and privileges of Executive Director IV (SG 29).\nj. Section 12 (Health Economics and Finance Program as Research Arm) provides that PIDS shall serve as the Commission's primary research arm through a dedicated Health Economics and Finance Program for the duration of the Commission, and that a research consortium shall be formed.\nk. Section 13 (Health Legislation and Policy Advisory Council) provides for a multisectoral advisory council of non-voting experts who receive no compensation but may be reimbursed for necessary expenses.\nl. Section 14 (Accountability and Government Response) provides that Congress and concerned agencies shall formally respond to the Commission's recommendations annually, including resource implications of approved actions.\nm. Section 15 (Post-Commission Monitoring and Continuity) provides that after the Commission's mandate expires, the DOH, in coordination with PhilHealth, the DILG, the Department of Budget and Management and other agencies, shall adopt and monitor the reform agenda and report annually to Congress.\nn. Section 16 (Appropriations) provides that initial funding shall be charged to the available appropriations of the Senate and House, and subsequent funding shall be included in the annual General Appropriations Act.",
+  "related_measures_policy": "HB No. 8885 may be considered alongside HB No. 11909, which proposes a Philippine Health Commission (HEALTHCOM) with a similar mandate but a different institutional design, and with RA No. 11223 (Universal Health Care Act), whose implementation is the central subject of the Commission's review under Section 2 (Declaration of Policy), Section 7 (Powers and Functions) and Section 12 (Health Economics and Finance Program as Research Arm). The measure aligns with the Human Capital Development priority area of the FY 2027 Budget Priorities Framework, particularly its focus on the Universal Health Care system. The review should assess whether the Commission's harmonization functions duplicate existing review and planning functions of the DOH, PhilHealth and other health agencies, the cost of the Technical Secretariat, the PIDS research program and the advisory council, the absence of a stated amount under Section 16 (Appropriations), and the continuing obligations placed on the DOH and other agencies under Section 14 (Accountability and Government Response) and Section 15 (Post-Commission Monitoring and Continuity).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "No amount stated; charged to the available appropriations of the Senate and House",
+    "section": "Section 16 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Subsequent funding to be included in the annual General Appropriations Act",
+    "section": "Section 16 (Appropriations)"
+   },
+   {
+    "item": "Members",
+    "detail": "Ten legislator-members; no compensation, but travelling, communications and other necessary expenses allowed",
+    "section": "Section 5 (Composition)"
+   },
+   {
+    "item": "Position",
+    "detail": "Executive Director, Executive Director IV (SG 29)",
+    "section": "Section 11 (Executive Director)"
+   },
+   {
+    "item": "Personnel",
+    "detail": "Employees and personnel hired on a temporary, contractual or consultancy basis; Commission approves its budget and personnel compensation",
+    "section": "Section 7 (Powers and Functions)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Technical Secretariat headed by the Executive Director",
+    "section": "Section 10 (Technical Secretariat)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Health Economics and Finance Program under PIDS for the duration of the Commission, plus a research consortium",
+    "section": "Section 12 (Health Economics and Finance Program as Research Arm)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Health Legislation and Policy Advisory Council; no compensation, reimbursement of necessary expenses",
+    "section": "Section 13 (Health Legislation and Policy Advisory Council)"
+   },
+   {
+    "item": "Agency obligations",
+    "detail": "DOH to integrate the reform agenda and submit annual progress reports after the Commission's mandate expires",
+    "section": "Section 15 (Post-Commission Monitoring and Continuity)"
+   }
+  ],
+  "reviewer_checks": [
+   "Section 7 (Powers and Functions) uses the letter (d) twice; the lettering of its items should be corrected.",
+   "Section 5 (Composition) names the Chairpersons of the Health and Local Government committees of both chambers as Co-Chairpersons; confirm that four Co-Chairpersons are intended.",
+   "Confirm whether the research program in Section 12 (Health Economics and Finance Program as Research Arm) is funded from the Commission's appropriation or from the PIDS budget.",
+   "Section 16 (Appropriations) states no amount; confirm the estimated cost of the Commission and its support bodies.",
+   "Confirm the provisions citing RA No. 9502, RA No. 10351, RA No. 10354, RA No. 11036, RA No. 11148 and RA No. 11899.",
+   "Confirm with the House the status of HB No. 11909 and whether the two measures are to be consolidated."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Same chamber and Congress and same subject, but HB No. 11909 uses committee secretariats as the Technical Secretariat and reports to the President and Congress, unlike the separate support bodies in this bill.",
+   "section": "HB-20-11909:s4",
+   "quote": "There is hereby created a Philippine Health Commission (HEALTHCOM) which shall serve as an independent, multi- sectoral congressional commission",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 2 (Declaration of Policy), Section 7 (Powers and Functions) and Section 12 (Health Economics and Finance Program as Research Arm) anchor the Commission's review on the implementation of the Universal Health Care Act.",
+   "section": "HB-20-8885:s2",
+   "quote": "Consistent with Republic Act No. 11223, or the Universal Health Care (UHC) Act, the State shall ensure financial risk protection",
+   "check": "verified"
+  },
+  {
+   "claim": "The bill cites the law creating the Second Congressional Commission on Education, a joint congressional commission of comparable form; the citing provision should be confirmed.",
+   "section": "law:RA-11899",
+   "quote": "AN ACT CREATING A SECOND CONGRESSIONAL COMMISSION ON EDUCATION TO REVIEW, ASSESS, AND EVALUATE THE STATE OF PHILIPPINE EDUCATION",
+   "check": "verified"
+  },
+  {
+   "claim": "The bill cites the Cheaper Medicines law, relevant to the review of drugs and medicines under Section 7 (Powers and Functions); the citing provision should be confirmed.",
+   "section": "law:RA-9502",
+   "quote": "AN ACT PROVIDING FOR CHEAPER AND QUALITY MEDICINES",
+   "check": "verified"
+  },
+  {
+   "claim": "The bill cites the law restructuring excise taxes on alcohol and tobacco, relevant to the health financing review under Section 7 (Powers and Functions); the citing provision should be confirmed.",
+   "section": "law:RA-10351",
+   "quote": "AN ACT RESTRUCTURING THE EXCISE TAX ON ALCOHOL AND TOBACCO PRODUCTS",
+   "check": "verified"
+  },
+  {
+   "claim": "The bill cites the National Mental Health Policy law among the health laws within the scope of review; the citing provision should be confirmed.",
+   "section": "law:RA-11036",
+   "quote": "An Act Establishing a National Mental Health Policy",
+   "check": "verified"
+  },
+  {
+   "claim": "The bill cites the Responsible Parenthood and Reproductive Health law among the health laws within the scope of review; the citing provision should be confirmed.",
+   "section": "law:RA-10354",
+   "quote": "AN ACT PROVIDING FOR A NATIONAL POLICY ON RESPONSIBLE PARENTHOOD AND REPRODUCTIVE HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "The bill cites the First 1,000 Days law on maternal, neonatal and child health and nutrition among the health laws within the scope of review; the citing provision should be confirmed.",
+   "section": "law:RA-11148",
+   "quote": "AN ACT SCALING UP THE NATIONAL AND LOCAL HEALTH AND NUTRITION PROGRAMS",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-12-13T00:09:43+00:00"
+ }
+}
