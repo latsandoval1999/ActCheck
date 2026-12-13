@@ -1,0 +1,259 @@
+{
+ "output": {
+  "target": "HB-20-8829",
+  "entity_proposed": "National Commission on Disability Affairs (the Commission; the bill assigns it no separate acronym)",
+  "proposal": "HB No. 8829 seeks to create the National Commission on Disability Affairs as the central national government agency and lead policy-making, planning, monitoring and coordinating body for persons with disabilities, abolishing the existing National Council on Disability Affairs (NCDA) and transferring its powers, assets and personnel to the Commission. It also establishes regional offices, an inter-agency Advisory Council and a Disability Support Fund.",
+  "alignment": "As a government organization measure, the review should examine how the Commission's mandate under Section 4 (Mandate) and Section 5 (Powers and Functions) relates to the existing NCDA, which Section 16 (Transitory Provisions) abolishes, and to the disability-related functions of the departments that sit on the Advisory Council under Section 13 (Advisory Council), including the DSWD; it should also assess the conversion of a council into an independent commission with regional offices, three deputy executive directors and seven sectoral commissioners against the government's intent to streamline agencies and reduce overlapping functions under the Government Optimization Act (RA No. 12231). No priority area of the FY 2027 Budget Priorities Framework and no item of the LEDAC Common Legislative Agenda was identified for this measure.",
+  "legislative_history": [
+   "HB No. 8829 was filed on April 8, 2026 by Representative Leila M. De Lima in the 20th Congress; its status is filed, with later stages not yet recorded.",
+   "Bills bearing nearly the same title, creating the National Commission on Disability Affairs, were filed in earlier Congresses: HB No. 3900 (18th Congress, filed August 14, 2019) and HB No. 7383 (19th Congress, filed March 1, 2023); SB No. 188 (18th Congress, filed July 2, 2019) carries a similar title. Their texts were not reviewed.",
+   "Bills proposing to reorganize the NCDA into the National Commission on Disability Affairs were filed in the 18th Congress (HB No. 6962, HB No. 9413 and SB No. 108), the 19th Congress (HB No. 7717, HB No. 11378 and SB No. 601) and the 20th Congress (HB No. 810, filed July 1, 2025, pending in the committee). Their texts were not reviewed.",
+   "No substitute bill, committee report or Senate counterpart in the 20th Congress was identified."
+  ],
+  "related": [
+   {
+    "id": "HB-20-810",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-810",
+    "quote": "AN ACT REORGANIZING THE NATIONAL COUNCIL ON DISABILITY AFFAIRS INTO THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWER AND FUNCTIONS, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES"
+   },
+   {
+    "id": "HB-19-7383",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-7383",
+    "quote": "AN ACT CREATING THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWERS, FUNCTIONS, AND RESPONSIBILITIES AND APPROPRIATING FUNDS THEREFOR AND FOR OTHER PURPOSES"
+   },
+   {
+    "id": "HB-18-3900",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-3900",
+    "quote": "AN ACT CREATING THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWERS, FUNCTIONS AND RESPONSIBILITIES AND APPROPRIATING FUNDS THEREFOR AND FOR OTHER PURPOSES"
+   },
+   {
+    "id": "SB-18-188",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-18-188",
+    "quote": "NATIONAL COMMISSION ON DISABILITY AFFAIRS ACT OF 2019: AN ACT CREATING THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWERS, FUNCTIONS AND RESPONSIBILITIES"
+   },
+   {
+    "id": "HB-19-11378",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-11378",
+    "quote": "AN ACT REORGANIZING THE NATIONAL COUNCIL ON DISABILITY AFFAIRS INTO THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWER AND FUNCTIONS, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES"
+   },
+   {
+    "id": "HB-19-7717",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-7717",
+    "quote": "AN ACT REORGANIZING THE NATIONAL COUNCIL ON DISABILITY AFFAIRS INTO THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWERS AND FUNCTIONS, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES"
+   },
+   {
+    "id": "SB-19-601",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-19-601",
+    "quote": "AN ACT REORGANIZING THE NATIONAL COUNCIL ON DISABILITY AFFAIRS INTO THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWERS AND FUNCTIONS, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES"
+   },
+   {
+    "id": "HB-18-9413",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-9413",
+    "quote": "AN ACT REORGANIZING THE NATIONAL COUNCIL ON DISABILITY AFFAIRS INTO THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWERS AND FUNCTIONS, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES"
+   },
+   {
+    "id": "HB-18-6962",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-6962",
+    "quote": "AN ACT REORGANIZING THE NATIONAL COUNCIL ON DISABILITY AFFAIRS INTO THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWERS AND FUNCTIONS, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES"
+   },
+   {
+    "id": "SB-18-108",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-18-108",
+    "quote": "NATIONAL COMMISSION ON DISABILITY AFFAIRS ACT: AN ACT REORGANIZING THE NATIONAL COUNCIL ON DISABILITY AFFAIRS INTO THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWERS AND FUNCTIONS"
+   },
+   {
+    "id": "HB-18-6317",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed; the title proposes a differently named commission for persons with disabilities.",
+    "section": "meta:HB-18-6317",
+    "quote": "AN ACT CREATING THE NATIONAL COMMISSION ON THE EMPOWERMENT OF PERSONS WITH DISABILITIES, DEFINING ITS POWERS, FUNCTIONS AND RESPONSIBILITIES AND APPROPRIATING FUNDS THEREFOR AND FOR OTHER PURPOSES"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "EO-709-2008",
+    "label": "Overlapping functions",
+    "overlap": "The order defines the functions and structure of the NCDA, which Section 16 (Transitory Provisions) abolishes and whose functions Sections 4 and 5 assign to the Commission; title only, text not reviewed.",
+    "section": "law:EO-709-2008",
+    "quote": "REDEFINING THE FUNCTIONS AND ORGANIZATIONAL STRUCTURE OF THE NATIONAL COUNCIL FOR THE WELFARE OF DISABLED PERSONS WHICH IS RENAMED AS THE NATIONAL COUNCIL ON DISABILITY AFFAIRS"
+   },
+   {
+    "law": "EO-33-2011",
+    "label": "Overlapping functions",
+    "overlap": "The order transfers the NCDA to the DSWD, which bears on the attachment of the Commission to the Office of the President under Section 3 (Creation of the National Commission on Disability Affairs) and the transfers under Section 16 (Transitory Provisions); title only, text not reviewed.",
+    "section": "law:EO-33-2011",
+    "quote": "TRANSFERRING THE NATIONAL COUNCIL ON DISABILITY AFFAIRS (NCDA) FROM THE OFFICE OF THE PRESIDENT (OP) TO THE DEPARTMENT OF SOCIAL WELFARE AND DEVELOPMENT (DSWD)"
+   }
+  ],
+  "salient_features": "HB No. 8829 seeks to create the National Commission on Disability Affairs, to replace the National Council on Disability Affairs as the central agency for persons with disabilities. Its salient features are as follows:\na. Section 3 (Creation of the National Commission on Disability Affairs) provides that the Commission is created as an independent and autonomous body with the status of a national government agency attached to the Office of the President.\nb. Section 4 (Mandate) provides that the Commission shall be the central national government agency attending to the needs of persons with disabilities and the lead policy-making, planning, monitoring and coordinating body for disability prevention, rehabilitation and equalization of opportunities.\nc. Section 5 (Powers and Functions) provides that the Commission shall, among others, uphold the rights of persons with disabilities under the Constitution and the UNCRPD, formulate policies and propose legislation, conduct research and consultations, and maintain a National Registry of PWDs.\nd. Section 6 (The Composition) provides that the Commission shall be composed of a Chairperson with the rank of a department undersecretary and seven sectoral Commissioners with the rank of assistant secretaries, all appointed by the President from sectoral nominees for a six-year term without reappointment; no salary grades are stated.\ne. Section 7 (Duties and Responsibilities of a Chairperson) provides that the Chairperson shall direct, supervise and represent the Commission, accept grants and donations, execute contracts and organize committees.\nf. Section 8 (Executive Director) provides that an Executive Director with the rank of assistant secretary, appointed by the President for a six-year term, shall manage the day-to-day operations of the Commission.\ng. Section 9 (Deputy Executive Directors) provides for three Deputy Executive Directors for Finance and Administration, Policy and Programs, and Information and Research, at least one of whom shall be a career officer.\nh. Section 10 (Qualifications) provides that the Chairperson, Executive Director and Deputy Executive Directors must be Filipino citizens and residents with at least seven years of experience in delivering services to persons with disabilities.\ni. Section 11 (Divisions) provides for divisions on finance and administration, policy formulation and research, and programs and projects, among others.\nj. Section 12 (Establishment of Regional Offices) provides for Regional Offices headed by Regional Managers that shall oversee and coordinate the Persons with Disability Affairs Offices of local government units.\nk. Section 13 (Advisory Council) provides for an Advisory Council chaired by the Commission Chairperson and composed of the heads of the DOH, DSWD, DepEd, DOLE, DOTr, DPWH, DILG, CHED and TESDA and the chairpersons of the relevant Senate and House committees, meeting at least quarterly.\nl. Section 14 (Annual Report) provides that the Commission shall prepare an annual report on the country's compliance with its international obligations concerning persons with disabilities.\nm. Section 15 (Disability Support Fund) provides for a Disability Support Fund sourced from PCSO and PAGCOR operations, one percent of sin tax and amusement tax collections, and private contributions, with tax shares automatically remitted to the Fund.\nn. Section 16 (Transitory Provisions) provides that the NCDA is abolished and its powers, functions, assets and liabilities transferred to the Commission, with qualified regular employees absorbed and separated employees given separation or retirement benefits.\no. Section 17 (Appropriations) provides that initial funding shall come from the current appropriation of the National Council on Disability Affairs and that subsequent funding shall be included in the General Appropriations Act.",
+  "related_measures_policy": "HB No. 8829 may be considered alongside HB No. 810 in the 20th Congress, which proposes to reorganize the NCDA into the National Commission on Disability Affairs, and the similarly titled measures filed in the 18th and 19th Congresses, subject to review of their texts. The review should assess the abolition of the NCDA and the transfer of its functions under Section 16 (Transitory Provisions) against Executive Order No. 709 (2008) and Executive Order No. 33 (2011), particularly the proposed attachment to the Office of the President under Section 3 (Creation of the National Commission on Disability Affairs) given that the NCDA was transferred to the DSWD; the possible overlap of the Commission's functions with those of the Advisory Council member agencies under Section 13 (Advisory Council); the earmarking of PCSO and PAGCOR proceeds and sin and amusement tax collections under Section 15 (Disability Support Fund); and the expanded organization against the streamlining objectives of the Government Optimization Act (RA No. 12231).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Taken from the current fiscal year's appropriation of the National Council on Disability Affairs; no amount stated.",
+    "section": "Section 17 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Amount for operation and maintenance to be included in the General Appropriations Act.",
+    "section": "Section 17 (Appropriations)"
+   },
+   {
+    "item": "Members",
+    "detail": "One Chairperson (rank of undersecretary) and seven Commissioners (rank of assistant secretary); no salary grades stated.",
+    "section": "Section 6 (The Composition)"
+   },
+   {
+    "item": "Position",
+    "detail": "Executive Director with the rank of assistant secretary.",
+    "section": "Section 8 (Executive Director)"
+   },
+   {
+    "item": "Position",
+    "detail": "Three Deputy Executive Directors; rank not stated.",
+    "section": "Section 9 (Deputy Executive Directors)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Divisions for finance and administration, policy and research, and programs and projects, among others.",
+    "section": "Section 11 (Divisions)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Regional Offices, each headed by a Regional Manager; number not stated.",
+    "section": "Section 12 (Establishment of Regional Offices)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Advisory Council, with technical support from the Commission.",
+    "section": "Section 13 (Advisory Council)"
+   },
+   {
+    "item": "Special fund",
+    "detail": "Disability Support Fund sourced from PCSO and PAGCOR operations, one percent of sin and amusement tax collections, and private contributions, automatically remitted.",
+    "section": "Section 15 (Disability Support Fund)"
+   },
+   {
+    "item": "Separation and retirement benefits",
+    "detail": "Separation pay and retirement benefits for NCDA employees separated by the abolition, chargeable to the Commission's funds.",
+    "section": "Section 16 (Transitory Provisions)"
+   }
+  ],
+  "reviewer_checks": [
+   "Confirm whether the Commission is intended to be independent and autonomous or attached to the Office of the President, as Section 3 provides both.",
+   "Section 12 refers to Regional Offices 'for the NCDA', the acronym of the council that Section 16 abolishes; confirm the intended reference.",
+   "Confirm the current attachment of the NCDA, since an executive order transferred it from the Office of the President to the DSWD.",
+   "Section 17 draws initial funding from the NCDA appropriation while Section 16 abolishes the NCDA; confirm the funding arrangement for the transition period.",
+   "Confirm the legal basis and amounts of the PCSO, PAGCOR and sin and amusement tax shares earmarked for the Disability Support Fund, and their effect on existing allocations of those revenues.",
+   "Check the text of Sections 5, 11 and 16, which appear incomplete in the version reviewed.",
+   "Check the term 'Development Disabilities' in Section 6 for a possible typographical error.",
+   "Confirm the status and texts of HB No. 810 and the earlier similarly titled bills with the House and Senate."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-810",
+   "quote": "AN ACT REORGANIZING THE NATIONAL COUNCIL ON DISABILITY AFFAIRS INTO THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWER AND FUNCTIONS, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-7383",
+   "quote": "AN ACT CREATING THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWERS, FUNCTIONS, AND RESPONSIBILITIES AND APPROPRIATING FUNDS THEREFOR AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-3900",
+   "quote": "AN ACT CREATING THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWERS, FUNCTIONS AND RESPONSIBILITIES AND APPROPRIATING FUNDS THEREFOR AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-18-188",
+   "quote": "NATIONAL COMMISSION ON DISABILITY AFFAIRS ACT OF 2019: AN ACT CREATING THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWERS, FUNCTIONS AND RESPONSIBILITIES",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-11378",
+   "quote": "AN ACT REORGANIZING THE NATIONAL COUNCIL ON DISABILITY AFFAIRS INTO THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWER AND FUNCTIONS, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-7717",
+   "quote": "AN ACT REORGANIZING THE NATIONAL COUNCIL ON DISABILITY AFFAIRS INTO THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWERS AND FUNCTIONS, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-19-601",
+   "quote": "AN ACT REORGANIZING THE NATIONAL COUNCIL ON DISABILITY AFFAIRS INTO THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWERS AND FUNCTIONS, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-9413",
+   "quote": "AN ACT REORGANIZING THE NATIONAL COUNCIL ON DISABILITY AFFAIRS INTO THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWERS AND FUNCTIONS, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-6962",
+   "quote": "AN ACT REORGANIZING THE NATIONAL COUNCIL ON DISABILITY AFFAIRS INTO THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWERS AND FUNCTIONS, APPROPRIATING FUNDS THEREFOR, AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-18-108",
+   "quote": "NATIONAL COMMISSION ON DISABILITY AFFAIRS ACT: AN ACT REORGANIZING THE NATIONAL COUNCIL ON DISABILITY AFFAIRS INTO THE NATIONAL COMMISSION ON DISABILITY AFFAIRS, DEFINING ITS POWERS AND FUNCTIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed; the title proposes a differently named commission for persons with disabilities.",
+   "section": "meta:HB-18-6317",
+   "quote": "AN ACT CREATING THE NATIONAL COMMISSION ON THE EMPOWERMENT OF PERSONS WITH DISABILITIES, DEFINING ITS POWERS, FUNCTIONS AND RESPONSIBILITIES AND APPROPRIATING FUNDS THEREFOR AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "The order defines the functions and structure of the NCDA, which Section 16 (Transitory Provisions) abolishes and whose functions Sections 4 and 5 assign to the Commission; title only, text not reviewed.",
+   "section": "law:EO-709-2008",
+   "quote": "REDEFINING THE FUNCTIONS AND ORGANIZATIONAL STRUCTURE OF THE NATIONAL COUNCIL FOR THE WELFARE OF DISABLED PERSONS WHICH IS RENAMED AS THE NATIONAL COUNCIL ON DISABILITY AFFAIRS",
+   "check": "verified"
+  },
+  {
+   "claim": "The order transfers the NCDA to the DSWD, which bears on the attachment of the Commission to the Office of the President under Section 3 (Creation of the National Commission on Disability Affairs) and the transfers under Section 16 (Transitory Provisions); title only, text not reviewed.",
+   "section": "law:EO-33-2011",
+   "quote": "TRANSFERRING THE NATIONAL COUNCIL ON DISABILITY AFFAIRS (NCDA) FROM THE OFFICE OF THE PRESIDENT (OP) TO THE DEPARTMENT OF SOCIAL WELFARE AND DEVELOPMENT (DSWD)",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "C",
+  "time": "2026-12-13T00:10:04+00:00"
+ }
+}
