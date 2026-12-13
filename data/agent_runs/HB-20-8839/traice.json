@@ -1,0 +1,225 @@
+{
+ "output": {
+  "target": "HB-20-8839",
+  "entity_proposed": "Fuel Regulatory Board (FRB)",
+  "proposal": "HB No. 8839 seeks to create the Fuel Regulatory Board (FRB), attached to the Department of Energy, to oversee the pricing, supply and distribution of petroleum products, and to establish an Oil Price Stabilization Fund (OPSF) and a Strategic Petroleum Reserve (SPR), in order to cushion consumers from volatile global oil prices; its title states that it repeals provisions of RA No. 8479 (Downstream Oil Industry Deregulation Act of 1998).",
+  "alignment": "As a government organization measure, the review should examine how the FRB's price-regulation, data-gathering and anti-competitive-practice functions under Section 7 (Powers and Functions of the Board) and Section 8 (Parameters for Price Regulation) fit with those of the Department of Energy, to which it is attached, and of the Philippine Competition Commission, with which it is to coordinate, and whether a new board is consistent with the intent to streamline the Executive branch and reduce overlapping functions under the Government Optimization Act (RA No. 12231). The review should also assess the creation of a special trust fund administered with the Department of Budget and Management under Section 9 (Establishment of the Oil Price Stabilization Fund) and its funding sources under Section 10 (Sources of the Stabilization Fund). No FY 2027 Budget Priorities Framework priority area was matched to the measure. The measure relates to item 26 of the LEDAC Common Legislative Agenda (Amendments to the Downstream Oil Industry Deregulation Law).",
+  "legislative_history": [
+   "HB No. 8839 was filed on April 13, 2026 by Representative Joel R. Chua; its status is filed, and later stages are not reflected in the available records.",
+   "In the 20th Congress, HB No. 9021 and HB No. 7328 likewise seek to repeal RA No. 8479 and create an Oil Industry Regulatory Board, with a materially different design; HB No. 3056 bears a title similar to HB No. 7328 (title only).",
+   "Earlier measures on the same subject include HB No. 9639 (19th Congress), which by title seeks to repeal RA No. 8479 and create an Oil Industry Regulatory Board, and several 18th and 19th Congress bills amending RA No. 8479; their texts were not reviewed.",
+   "No Senate counterpart, substitute bill or committee report for HB No. 8839 was identified."
+  ],
+  "related": [
+   {
+    "id": "HB-20-9021",
+    "relationship": "Alternative proposal",
+    "basis": "Also repeals RA No. 8479 and creates a regulatory board and strategic petroleum reserve, but with a five-member board requiring Commission on Appointments consent, hearing-based price fixing and a fuel subsidy program instead of a stabilization fund.",
+    "section": "HB-20-9021:s5",
+    "quote": "The Board shall be composed of a Chairperson and four (4) Members to be appointed by the President, with the consent of the Commission on Appointments."
+   },
+   {
+    "id": "HB-20-7328",
+    "relationship": "Alternative proposal",
+    "basis": "Repeals RA No. 8479 and creates an Oil Industry Regulatory Board with broad price-fixing powers and a PHP 150 million appropriation, without a stabilization fund or petroleum reserve.",
+    "section": "HB-20-7328:s9",
+    "quote": "To regulate and fix the prices of oil and other petroleum products."
+   },
+   {
+    "id": "HB-20-3056",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-3056",
+    "quote": "AN ACT REPEALING R.A. NO. 8479, OTHERWISE KNOWN AS THE “DOWNSTREAM OIL INDUSTRY DEREGULATION ACT OF 1998”, CREATING AN OIL INDUSTRY REGULATORY BOARD"
+   },
+   {
+    "id": "HB-19-9639",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-9639",
+    "quote": "AN ACT REPEALING R.A. NO. 8479, OTHERWISE KNOWN AS THE “DOWNSTREAM OIL INDUSTRY DEREGULATION ACT OF 1998”, CREATING AN OIL INDUSTRY REGULATORY BOARD"
+   },
+   {
+    "id": "HB-19-8898",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-8898",
+    "quote": "AN ACT ESTABLISHING THE BUDGET NG BAYAN PARA SA MURANG PETROLYO (BBMP), REPEALING FOR THE PURPOSE REPUBLIC ACT NO. 8479"
+   },
+   {
+    "id": "HB-20-4301",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-4301",
+    "quote": "AN ACT AMENDING REPUBLIC ACT NO. 8479, OTHERWISE KNOWN AS THE \"DOWNSTREAM OIL DEREGULATION ACT OF 1998\""
+   },
+   {
+    "id": "SB-20-62",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-20-62",
+    "quote": "AN ACT PROTECTING FILIPINO CONSUMERS FROM ARBITRARY PRICE INCREASES OF LIQUIFIED PETROLEUM GAS, AMENDING FOR THE PURPOSE SECTIONS 14 AND 19 OF REPUBLIC ACT NO. 8479"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-8479",
+    "label": "Amends or repeals",
+    "overlap": "The title states that provisions of RA No. 8479 are repealed, but Section 19 (Repealing Clause) is a general clause that does not identify which provisions are affected.",
+    "section": "law:RA-8479",
+    "quote": "AN ACT DEREGULATING THE DOWNSTREAM OIL INDUSTRY AND FOR OTHER PURPOSES"
+   },
+   {
+    "law": "RA-10963",
+    "label": "Referenced in the bill",
+    "overlap": "Section 10 (Sources of the Stabilization Fund) earmarks a portion of excise tax collections on petroleum products under RA No. 10963 for the Fund.",
+    "section": "HB-20-8839:s10",
+    "quote": "A portion of the excise tax collections on petroleum products under Republic Act No. 10963"
+   },
+   {
+    "law": "RA-6952",
+    "label": "Overlapping functions",
+    "overlap": "By title, RA No. 6952 already refers to an Oil Price Stabilization Fund (OPSF), the same name used in Section 9 (Establishment of the Oil Price Stabilization Fund); its text was not reviewed.",
+    "section": "law:RA-6952",
+    "quote": "AN ACT ESTABLISHING THE PETROLEUM PRICE STANDBY FUND TO SUPPORT THE OIL PRICE STABILIZATION FUND (OPSF)"
+   },
+   {
+    "law": "EO-137-1986",
+    "label": "Overlapping functions",
+    "overlap": "By title, EO No. 137 (1986) governs the sources and utilization of an existing OPSF, comparable to Section 10 (Sources of the Stabilization Fund) and Section 11 (Utilization of the Fund); its text was not reviewed.",
+    "section": "law:EO-137-1986",
+    "quote": "EXPANDING THE SOURCES AND UTILIZATION OF THE OIL PRICE STABILIZATION FUND (OPSF)"
+   },
+   {
+    "law": "EO-172-1987",
+    "label": "Overlapping functions",
+    "overlap": "By title, EO No. 172 (1987) created an Energy Regulatory Board, whose relationship to the regulatory role in Section 3 (Creation of the Fuel Regulatory Board) should be checked; its text was not reviewed.",
+    "section": "law:EO-172-1987",
+    "quote": "CREATING THE ENERGY REGULATORY BOARD"
+   }
+  ],
+  "salient_features": "HB No. 8839 seeks to create the Fuel Regulatory Board (FRB) and to establish an Oil Price Stabilization Fund (OPSF) and a Strategic Petroleum Reserve (SPR). Its salient features are as follows:\na. Section 3 (Creation of the Fuel Regulatory Board) provides that the FRB shall be the primary regulatory body over the pricing, supply and distribution of petroleum products, attached to the Department of Energy for policy coordination but exercising independent regulatory authority.\nb. Section 4 (Composition of the Board) provides that the Board shall have five members appointed by the President: a Chairperson, two members with energy expertise, one consumer representative and one transportation sector representative, each serving a three-year term with optional reappointment.\nc. Section 5 (Compensation of Board Members) provides that the Chairperson shall receive compensation equal to a Department Undersecretary and the Members compensation equal to an official next in rank, with retirement benefits under existing laws; no salary grades are specified.\nd. Section 6 (Staffing Requirements) provides that the Board shall appoint adequate staff, including a Secretary who is a member of the Integrated Bar of the Philippines, with positions generally subject to Civil Service Law and Rules.\ne. Section 7 (Powers and Functions of the Board) provides that the Board shall monitor and regulate fuel prices, set temporary price bands or ceilings, require cost and pricing data, investigate anti-competitive practices with the Philippine Competition Commission, require minimum inventory levels, and issue rules.\nf. Section 8 (Parameters for Price Regulation) provides the considerations the Board shall apply in setting or changing prices, including the reasonableness of costs, the impact on low-income groups and essential industries, and industry cost-profit levels.\ng. Section 9 (Establishment of the Oil Price Stabilization Fund) provides that the OPSF shall be a special trust fund administered by the Board in coordination with the Department of Budget and Management, releasable only upon a unanimous Board vote.\nh. Section 10 (Sources of the Stabilization Fund) provides that the Fund shall be sourced from a stabilization levy of up to PHP 1.00 per liter, a portion of petroleum excise taxes under RA No. 10963, annual appropriations, and grants or donations.\ni. Section 11 (Utilization of the Fund) provides the triggers for using the Fund, including a price shock of at least 10 percent within 15 days, an excessive price threshold, and supply disruption, with priority for critical sectors and a 90-day limit unless extended.\nj. Section 12 (Strategic Petroleum Reserve) provides that the government shall maintain emergency stockpiles, with reserve levels set by the Department of Energy in coordination with the Board and releases ordered by the President upon the Board's recommendation.\nk. Section 13 (Prohibited Acts) and Section 14 (Penalties) provide for prohibited acts such as false reporting, price manipulation and hoarding, with fines of PHP 500,000.00 to PHP 5,000,000.00 per violation, license suspension or revocation, and imprisonment of six to twelve years for specified offenses.\nl. Section 15 (Appropriations) provides an initial appropriation of PHP 10,000,000,000 from the National Treasury, with subsequent funding included in the General Appropriations Act.\nm. Section 16 (Transparency and Audit) provides for quarterly audits by the Commission on Audit of the Fund and the Reserve and quarterly reports by the Board to Congress.\nn. Section 17 (Implementing Rules and Regulations) provides that the Department of Energy, with relevant agencies, shall issue the implementing rules within 90 days of effectivity.",
+  "related_measures_policy": "HB No. 8839 may be considered alongside HB No. 9021 and HB No. 7328 of the 20th Congress, which also seek to repeal RA No. 8479 and create an oil industry regulatory board, as well as other pending measures amending RA No. 8479 (e.g., HB No. 4301 and SB No. 62), all of which fall under item 26 of the LEDAC Common Legislative Agenda (Amendments to the Downstream Oil Industry Deregulation Law). No FY 2027 Budget Priorities Framework priority area was matched. The review should assess which provisions of RA No. 8479 are intended to be repealed, given that Section 19 (Repealing Clause) is general; the earmarking of RA No. 10963 excise collections and the stabilization levy under Section 10 (Sources of the Stabilization Fund); the relationship of the proposed OPSF to existing issuances on an Oil Price Stabilization Fund (RA No. 6952 and EO No. 137, s. 1986); the fit of the FRB with the Department of Energy and the Energy Regulatory Board created under EO No. 172, s. 1987; and the creation of a new body in light of the Government Optimization Act (RA No. 12231).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Ten Billion Pesos (Php10,000,000,000) from the National Treasury; allocation among the Board, the Fund and the Reserve not specified",
+    "section": "Section 15 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Included in the General Appropriations Act for the succeeding year",
+    "section": "Section 15 (Appropriations)"
+   },
+   {
+    "item": "Special fund",
+    "detail": "Oil Price Stabilization Fund as a special trust fund administered with the DBM; sourced from a levy not exceeding ₱1.00 per liter, a portion of petroleum excise taxes, annual appropriations and grants",
+    "section": "Section 9 (Establishment of the Oil Price Stabilization Fund); Section 10 (Sources of the Stabilization Fund)"
+   },
+   {
+    "item": "Members",
+    "detail": "Five Board members; Chairperson compensated as a Department Undersecretary, Members as officials next in rank, with retirement benefits; salary grades not specified",
+    "section": "Section 4 (Composition of the Board); Section 5 (Compensation of Board Members)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Adequate staff including a Secretary; number and positions not specified",
+    "section": "Section 6 (Staffing Requirements)"
+   },
+   {
+    "item": "Strategic reserve",
+    "detail": "Emergency stockpiles of crude oil and refined products and storage facilities; reserve levels and cost not specified",
+    "section": "Section 12 (Strategic Petroleum Reserve)"
+   }
+  ],
+  "reviewer_checks": [
+   "Confirm which provisions of RA No. 8479 are intended to be repealed, as the title refers to a repeal but the repealing clause is general.",
+   "Verify the complete text of the powers and functions provision and of the fiscal safeguards in the utilization of the fund provision, which appear cut off.",
+   "Check consistent use of \"Chairperson\" and \"Chairman\" in the composition and compensation provisions.",
+   "Assess whether a stabilization levy may be adjusted through the General Appropriations Act, and the effect of earmarking excise tax collections on the general fund.",
+   "Assess whether the unanimous-vote requirement for releasing the fund is workable for timely price interventions.",
+   "Clarify why the implementing rules are issued by the Department of Energy rather than the Board, given the Board's independent regulatory authority.",
+   "Confirm the status of HB No. 9021, HB No. 7328 and HB No. 3056 with the House of Representatives."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Also repeals RA No. 8479 and creates a regulatory board and strategic petroleum reserve, but with a five-member board requiring Commission on Appointments consent, hearing-based price fixing and a fuel subsidy program instead of a stabilization fund.",
+   "section": "HB-20-9021:s5",
+   "quote": "The Board shall be composed of a Chairperson and four (4) Members to be appointed by the President, with the consent of the Commission on Appointments.",
+   "check": "verified"
+  },
+  {
+   "claim": "Repeals RA No. 8479 and creates an Oil Industry Regulatory Board with broad price-fixing powers and a PHP 150 million appropriation, without a stabilization fund or petroleum reserve.",
+   "section": "HB-20-7328:s9",
+   "quote": "To regulate and fix the prices of oil and other petroleum products.",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-3056",
+   "quote": "AN ACT REPEALING R.A. NO. 8479, OTHERWISE KNOWN AS THE “DOWNSTREAM OIL INDUSTRY DEREGULATION ACT OF 1998”, CREATING AN OIL INDUSTRY REGULATORY BOARD",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-9639",
+   "quote": "AN ACT REPEALING R.A. NO. 8479, OTHERWISE KNOWN AS THE “DOWNSTREAM OIL INDUSTRY DEREGULATION ACT OF 1998”, CREATING AN OIL INDUSTRY REGULATORY BOARD",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-8898",
+   "quote": "AN ACT ESTABLISHING THE BUDGET NG BAYAN PARA SA MURANG PETROLYO (BBMP), REPEALING FOR THE PURPOSE REPUBLIC ACT NO. 8479",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-4301",
+   "quote": "AN ACT AMENDING REPUBLIC ACT NO. 8479, OTHERWISE KNOWN AS THE \"DOWNSTREAM OIL DEREGULATION ACT OF 1998\"",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-20-62",
+   "quote": "AN ACT PROTECTING FILIPINO CONSUMERS FROM ARBITRARY PRICE INCREASES OF LIQUIFIED PETROLEUM GAS, AMENDING FOR THE PURPOSE SECTIONS 14 AND 19 OF REPUBLIC ACT NO. 8479",
+   "check": "verified"
+  },
+  {
+   "claim": "The title states that provisions of RA No. 8479 are repealed, but Section 19 (Repealing Clause) is a general clause that does not identify which provisions are affected.",
+   "section": "law:RA-8479",
+   "quote": "AN ACT DEREGULATING THE DOWNSTREAM OIL INDUSTRY AND FOR OTHER PURPOSES",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 10 (Sources of the Stabilization Fund) earmarks a portion of excise tax collections on petroleum products under RA No. 10963 for the Fund.",
+   "section": "HB-20-8839:s10",
+   "quote": "A portion of the excise tax collections on petroleum products under Republic Act No. 10963",
+   "check": "verified"
+  },
+  {
+   "claim": "By title, RA No. 6952 already refers to an Oil Price Stabilization Fund (OPSF), the same name used in Section 9 (Establishment of the Oil Price Stabilization Fund); its text was not reviewed.",
+   "section": "law:RA-6952",
+   "quote": "AN ACT ESTABLISHING THE PETROLEUM PRICE STANDBY FUND TO SUPPORT THE OIL PRICE STABILIZATION FUND (OPSF)",
+   "check": "verified"
+  },
+  {
+   "claim": "By title, EO No. 137 (1986) governs the sources and utilization of an existing OPSF, comparable to Section 10 (Sources of the Stabilization Fund) and Section 11 (Utilization of the Fund); its text was not reviewed.",
+   "section": "law:EO-137-1986",
+   "quote": "EXPANDING THE SOURCES AND UTILIZATION OF THE OIL PRICE STABILIZATION FUND (OPSF)",
+   "check": "verified"
+  },
+  {
+   "claim": "By title, EO No. 172 (1987) created an Energy Regulatory Board, whose relationship to the regulatory role in Section 3 (Creation of the Fuel Regulatory Board) should be checked; its text was not reviewed.",
+   "section": "law:EO-172-1987",
+   "quote": "CREATING THE ENERGY REGULATORY BOARD",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "C",
+  "time": "2026-12-13T00:09:48+00:00"
+ }
+}
