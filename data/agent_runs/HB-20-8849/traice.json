@@ -1,0 +1,140 @@
+{
+ "output": {
+  "target": "HB-20-8849",
+  "entity_proposed": "",
+  "proposal": "HB No. 8849 seeks to amend Section 108 (Fisherfolk Settlement Areas) of RA No. 8550, as amended by RA No. 10654, to require the Department of Agriculture, the Department of Human Settlements and Urban Development, the Department of Environment and Natural Resources and the coastal cities and municipalities to identify, establish and create settlement areas with adequate access to fishing grounds. It also seeks to give registered fisherfolk without real property preference in the award of settlement rights; it does not create a new body.",
+  "alignment": "As a measure on government mandates, the review should examine how the shared responsibility for fisherfolk settlement areas among the DA, DHSUD, DENR and LGUs fits with their existing mandates, including the human settlements functions of the DHSUD under RA No. 11201 and the devolved functions of LGUs under RA No. 7160, and whether assigning one task to several agencies avoids overlapping functions consistent with the Government Optimization Act (RA No. 12231). The measure aligns primarily with the Food security priority area of the FY 2027 Budget Priorities Framework, given its focus on the welfare of municipal fisherfolk, and secondarily with the Implementation of full devolution to LGUs priority area, given the role assigned to coastal LGUs. As an amendment to the Philippine Fisheries Code, it may be considered in relation to item 24 of the LEDAC Common Legislative Agenda (Amendments to the Fisheries Code), although whether that agenda item covers Section 108 should be confirmed.",
+  "legislative_history": [
+   "HB No. 8849 was filed on April 14, 2026 by Representative Javier Miguel L. Benitez; it is pending at the filing stage, and later stages are not reflected in the available records.",
+   "HB No. 7872 (20th Congress) carries a near-identical amendment of Section 108 of RA No. 8550, and HB No. 8721 (20th Congress) carries a closely similar amendment that does not name the DENR.",
+   "HB No. 652 and HB No. 1789 (20th Congress, both pending in the committee) bear the same title; their texts were not reviewed.",
+   "SB No. 1007 (20th Congress, filed August 6, 2025, pending in the committee) bears a matching title and appears to be the Senate counterpart; its text was not reviewed.",
+   "Measures with the same or similar titles were filed in earlier Congresses, including HB No. 6716 and SB No. 2705 (19th Congress) and HB No. 873, HB No. 6876, HB No. 3380 and SB No. 1702 (18th and 19th Congresses, with titles that do not name the DENR); their texts were not reviewed."
+  ],
+  "related": [
+   {
+    "id": "HB-20-7872",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Same chamber and Congress, with Section 1 amending Section 108 of RA No. 8550 in practically the same words.",
+    "section": "HB-20-7872:s1",
+    "quote": "FISHERFOLK SHALL BE GRANTED PREFERENCE IN THE AWARD OF SETTLEMENT RIGHTS THEREAT"
+   },
+   {
+    "id": "HB-20-8721",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Same chamber and Congress with a closely similar amendment of Section 108 of RA No. 8550, though its text does not name the DENR among the responsible agencies.",
+    "section": "HB-20-8721:s1",
+    "quote": "FISHERFOLK SHALL BE GRANTED PREFERENCE IN THE AWARD OF SETTLEMENT RIGHTS THEREAT"
+   },
+   {
+    "id": "SB-20-1007",
+    "relationship": "Counterpart in the other chamber",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-20-1007",
+    "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-8550",
+    "label": "Amends or repeals",
+    "overlap": "The bill replaces the text of Section 108 (Fisherfolk Settlement Areas) of RA No. 8550, which assigns the task to the Department in coordination with concerned agencies.",
+    "section": "RA-8550:s108",
+    "quote": "The Department shall establish and create fisherfolk settlement areas in coordination with concerned agencies of the government"
+   },
+   {
+    "law": "RA-10654",
+    "label": "Referenced in the bill",
+    "overlap": "Cited in Section 1 as the law that amended RA No. 8550; the bill does not amend its provisions.",
+    "section": "law:RA-10654",
+    "quote": "AN ACT TO PREVENT, DETER AND ELIMINATE ILLEGAL, UNREPORTED AND UNREGULATED FISHING"
+   },
+   {
+    "law": "RA-11201",
+    "label": "Overlapping functions",
+    "overlap": "Section 1 assigns the DHSUD, created under RA No. 11201, a role in establishing settlement areas, which should be read against its existing mandate.",
+    "section": "law:RA-11201",
+    "quote": "An Act Creating the Department of Human Settlements and Urban Development, Defining its Mandate, Powers and Functions"
+   },
+   {
+    "law": "RA-7160",
+    "label": "Overlapping functions",
+    "overlap": "Section 1 assigns coastal cities and municipalities a role in establishing settlement areas, which should be read against their powers under the Local Government Code.",
+    "section": "law:RA-7160",
+    "quote": "AN ACT PROVIDING FOR A LOCAL GOVERNMENT CODE OF 1991"
+   }
+  ],
+  "salient_features": "HB No. 8849 seeks to amend the provision of the Philippine Fisheries Code of 1998 on fisherfolk settlement areas by naming the agencies responsible for establishing them and setting preferences for their award. Its salient features are as follows:\na. Section 1 (Amendment of Section 108 of RA No. 8550) provides that Section 108 (Fisherfolk Settlement Areas) is amended so that the DA, DHSUD, DENR and the local governments of cities or municipalities with jurisdiction over coastal areas and municipal waters shall identify, establish and create settlement areas with adequate access to fishing grounds, in place of the current provision assigning this to the Department in coordination with concerned agencies.\nb. Section 1 (Amendment of Section 108 of RA No. 8550) further provides that fisherfolk shall be given preference in the award of settlement rights in previously identified or established settlement areas with adequate access to fishing grounds, and that settlement areas shall favor fisherfolk registered with their city or municipality who are without real property, with a further proviso whose text is not fully available.\nc. Section 2 (Separability Clause) provides that provisions not declared unconstitutional or invalid shall remain in force.\nd. Section 3 (Repealing Clause) provides that inconsistent laws, decrees, orders, issuances and rules are repealed, amended or modified accordingly.\ne. Section 4 (Effectivity) provides that the Act shall take effect fifteen (15) days after its publication in the Official Gazette or in a newspaper of general circulation.",
+  "related_measures_policy": "HB No. 8849 may be considered alongside HB No. 7872 and HB No. 8721, which propose substantially the same amendment of Section 108 (Fisherfolk Settlement Areas) of RA No. 8550, and SB No. 1007, which appears from its title to be the Senate counterpart, as well as HB No. 652 and HB No. 1789, which bear the same title. The measure aligns with the Food security priority of the FY 2027 Budget Priorities Framework and relates to item 24 of the LEDAC Common Legislative Agenda (Amendments to the Fisheries Code). The review should assess how the new shared responsibility among the DA, DHSUD, DENR and LGUs relates to Section 108 (Fisherfolk Settlement Areas) and Section 130 (Appropriation) of RA No. 8550, to the mandate of the DHSUD under RA No. 11201 and to LGU functions under RA No. 7160, including which agency would lead and fund land identification, site development and the award of settlement rights.",
+  "fiscal_requirements": [
+   {
+    "item": "Appropriations",
+    "detail": "The bill has no appropriations provision; costs of identifying, establishing and developing settlement areas are not estimated and would fall on the DA, DHSUD, DENR and coastal LGUs.",
+    "section": "Section 1 (Amendment of Section 108 of RA No. 8550)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Under Section 130 (Appropriation) of RA No. 8550, funding for the Code after its first year is provided in the annual GAA; the bill does not change this.",
+    "section": "Section 1 (Amendment of Section 108 of RA No. 8550)"
+   }
+  ],
+  "reviewer_checks": [
+   "Obtain the full text of Section 1, as the final proviso on the role of LGUs appears incomplete.",
+   "Confirm the heading of Section 1 and correct the typographical errors in its text (e.g., 'byRepublic Act' and 'OVERCOASTAL').",
+   "Clarify which agency leads in establishing settlement areas and how responsibilities and costs are shared among the DA, DHSUD, DENR and LGUs.",
+   "Confirm the status and text of SB No. 1007 and of HB No. 652, HB No. 1789, HB No. 7872 and HB No. 8721 with the House and Senate, as candidates for consolidation.",
+   "Note that HB No. 8721 does not name the DENR; reconcile the list of responsible agencies across the bills.",
+   "Confirm whether item 24 of the LEDAC Common Legislative Agenda covers amendments to Section 108 of RA No. 8550."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Same chamber and Congress, with Section 1 amending Section 108 of RA No. 8550 in practically the same words.",
+   "section": "HB-20-7872:s1",
+   "quote": "FISHERFOLK SHALL BE GRANTED PREFERENCE IN THE AWARD OF SETTLEMENT RIGHTS THEREAT",
+   "check": "verified"
+  },
+  {
+   "claim": "Same chamber and Congress with a closely similar amendment of Section 108 of RA No. 8550, though its text does not name the DENR among the responsible agencies.",
+   "section": "HB-20-8721:s1",
+   "quote": "FISHERFOLK SHALL BE GRANTED PREFERENCE IN THE AWARD OF SETTLEMENT RIGHTS THEREAT",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-20-1007",
+   "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE",
+   "check": "verified"
+  },
+  {
+   "claim": "The bill replaces the text of Section 108 (Fisherfolk Settlement Areas) of RA No. 8550, which assigns the task to the Department in coordination with concerned agencies.",
+   "section": "RA-8550:s108",
+   "quote": "The Department shall establish and create fisherfolk settlement areas in coordination with concerned agencies of the government",
+   "check": "verified"
+  },
+  {
+   "claim": "Cited in Section 1 as the law that amended RA No. 8550; the bill does not amend its provisions.",
+   "section": "law:RA-10654",
+   "quote": "AN ACT TO PREVENT, DETER AND ELIMINATE ILLEGAL, UNREPORTED AND UNREGULATED FISHING",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 1 assigns the DHSUD, created under RA No. 11201, a role in establishing settlement areas, which should be read against its existing mandate.",
+   "section": "law:RA-11201",
+   "quote": "An Act Creating the Department of Human Settlements and Urban Development, Defining its Mandate, Powers and Functions",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 1 assigns coastal cities and municipalities a role in establishing settlement areas, which should be read against their powers under the Local Government Code.",
+   "section": "law:RA-7160",
+   "quote": "AN ACT PROVIDING FOR A LOCAL GOVERNMENT CODE OF 1991",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-12-13T00:09:46+00:00"
+ }
+}
