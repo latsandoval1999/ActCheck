@@ -1,0 +1,57 @@
+{
+ "output": {
+  "target": "HB-20-8798",
+  "entity_proposed": "Bureau of Agriculture Cooperative (Bureau)",
+  "proposal": "HB No. 8798 seeks to create the Bureau of Agriculture Cooperative, attached to the Department of Agriculture (DA), as the primary agency for policies, plans and programs on the development and empowerment of agricultural cooperatives. It aims to provide dedicated technical, financial and institutional support to agricultural cooperatives to raise productivity and the income of farmers, fisherfolk and agricultural workers.",
+  "alignment": "As a government organization measure, the review should examine how the proposed Bureau's functions under Section 4 (Mandate and Functions) fit with those of existing bodies, notably the DA units that Section 6 (Transitory Provisions and Government Reorganization) would collapse into the Bureau and the Cooperative Development Authority (CDA), with which Section 4 (Mandate and Functions) requires coordination on registration and regulatory compliance; it should also assess whether creating a new bureau is consistent with the government's intent to streamline agencies and reduce overlapping functions under the Government Optimization Act (RA No. 12231). The measure aligns with the Food Security priority area of the FY 2027 Budget Priorities Framework, particularly its focus on climate-resilient and smart agriculture, targeted infrastructure and mechanization, and Farm and Fisheries Clustering and Consolidation (F2C2). It is not among the measures in the LEDAC Common Legislative Agenda.",
+  "legislative_history": [
+   "HB No. 8798 was filed on March 26, 2026 by Representative Salvador A. Pleyto, Sr.; its status is filed, and later stages are not reflected in the available records.",
+   "No earlier version, counterpart, substitute bill or committee report was identified."
+  ],
+  "related": [],
+  "existing_law_overlaps": [],
+  "salient_features": "HB No. 8798 seeks to create the Bureau of Agriculture Cooperative, attached to the Department of Agriculture, to support the development of agricultural cooperatives. Its salient features are as follows:\na. Section 2 (Declaration of Policy) provides that the State shall foster agricultural cooperatives and establish a dedicated, streamlined government structure to give them specialized technical, financial and institutional support.\nb. Section 3 (Creation of the Bureau of Agriculture Cooperative) provides for the creation of the Bureau and its attachment to the DA.\nc. Section 4 (Mandate and Functions) provides that the Bureau shall be the primary agency for policies, plans and programs on agricultural cooperatives, with functions covering policy recommendation to the DA Secretary, organization and promotion of cooperatives, capacity building, facilitation of credit, grants, farm machinery and post-harvest facilities, market linkages with institutional buyers, and coordination with the CDA, which retains registration and regulatory compliance.\nd. Section 5 (Organizational Structure) provides that the Bureau shall be headed by a Director assisted by an Assistant Director, both appointed by the President upon the recommendation of the Secretary of Agriculture, with no salary grades stated; the DA Secretary shall determine the organizational structure and staffing pattern, subject to DBM evaluation and approval and civil service rules.\ne. Section 6 (Transitory Provisions and Government Reorganization) provides that existing DA divisions, units and programs primarily dealing with agricultural cooperative development shall be collapsed and their functions, records, equipment and applicable unexpended appropriations transferred to the Bureau.\nf. Section 7 (Appropriations) provides that initial implementation shall be charged against the current appropriations of the DA, and that funding for continued operation shall be included in the annual General Appropriations Act.\ng. Section 8 (Implementing Rules and Regulations (IRR)) provides that the Secretary of Agriculture, in consultation with the CDA, DBM and relevant stakeholders, shall issue the IRR within ninety (90) days from effectivity.",
+  "related_measures_policy": "No related bill in the current or past Congresses and no existing law with overlapping provisions was identified for HB No. 8798, although its functions should be read alongside the mandate of the CDA referred to in Section 4 (Mandate and Functions) and Section 8 (Implementing Rules and Regulations (IRR)). The measure aligns with the Food Security priority of the FY 2027 Budget Priorities Framework. The review should assess whether a new bureau is warranted given the DA units to be collapsed under Section 6 (Transitory Provisions and Government Reorganization), the extent of possible overlap with the CDA's developmental functions, the staffing and cost implications of the structure to be set under Section 5 (Organizational Structure), and the consistency of the proposal with streamlining under the Government Optimization Act (RA No. 12231).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Amount necessary for initial implementation (no amount stated), charged against current appropriations of the DA",
+    "section": "Section 7 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Such sums as may be necessary for continued operation, included in the annual General Appropriations Act",
+    "section": "Section 7 (Appropriations)"
+   },
+   {
+    "item": "Position",
+    "detail": "One Director and one Assistant Director, presidential appointees; salary grades not stated",
+    "section": "Section 5 (Organizational Structure)"
+   },
+   {
+    "item": "Staffing",
+    "detail": "Organizational structure and staffing pattern to be determined by the DA Secretary, subject to DBM evaluation and approval",
+    "section": "Section 5 (Organizational Structure)"
+   },
+   {
+    "item": "Transfers",
+    "detail": "Functions, records, equipment and applicable unexpended appropriations of collapsed DA units transferred to the Bureau",
+    "section": "Section 6 (Transitory Provisions and Government Reorganization)"
+   }
+  ],
+  "reviewer_checks": [
+   "Reconcile the title, which places the Bureau under the DA, with Section 3, which provides that the Bureau is attached to the DA, and confirm the intended relationship.",
+   "Confirm the salary grades of the Director and Assistant Director, which are not stated in Section 5.",
+   "Identify the DA divisions, units and programs to be collapsed under Section 6 and the amount of unexpended appropriations involved.",
+   "Assess possible overlap between the Bureau's developmental functions and the existing mandate of the Cooperative Development Authority.",
+   "Confirm with the House of Representatives the current status of the bill and whether any counterpart measure has been filed in the Senate."
+  ]
+ },
+ "checks": [],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "C",
+  "time": "2026-12-13T00:09:09+00:00"
+ }
+}
