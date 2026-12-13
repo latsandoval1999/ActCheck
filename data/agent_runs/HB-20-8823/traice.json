@@ -1,0 +1,109 @@
+{
+ "output": {
+  "target": "HB-20-8823",
+  "entity_proposed": "Institute of Filipino Values and Ethicology (the Institute), within the National Commission for Culture and the Arts (NCCA)",
+  "proposal": "HB No. 8823, the proposed Filipino Values Act, seeks to create the Institute of Filipino Values and Ethicology within the NCCA as the lead national body for research, documentation, archiving and dissemination of Filipino values, and to mandate the integration of these values in education, media, tourism and government service.",
+  "alignment": "As a government organization measure, the review should examine whether the Institute's research, documentation and dissemination functions under Section 4 (The Institute of Filipino Values and Ethicology) duplicate existing mandates of the NCCA and its affiliated cultural agencies, and whether the new mandates assigned to DepEd, CHED, NCCT, PIA, TPB and CSC under Sections 5 to 8 can be absorbed within existing structures, consistent with the government's intent to streamline agencies and reduce overlapping functions under the Government Optimization Act (RA No. 12231). No priority area of the FY 2027 Budget Priorities Framework and no item in the LEDAC Common Legislative Agenda was identified for this measure.",
+  "legislative_history": [
+   "HB No. 8823 was filed in the 20th Congress on April 1, 2026 by Representatives Lani Mercado-Revilla and Bryan B. Revilla.",
+   "The measure is pending at the filing stage; later stages are not yet recorded.",
+   "No earlier version, counterpart measure in the Senate, substitute bill or committee report was identified."
+  ],
+  "related": [],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-11476",
+    "label": "Referenced in the bill",
+    "overlap": "Section 5 (Integration of Filipino Values in Education) requires DepEd to integrate Institute-endorsed Filipino values into the GMRC and Values Education curriculum consistent with RA No. 11476.",
+    "section": "HB-20-8823:s5",
+    "quote": "consistent with Republic Act No. 11476, otherwise known as the GMRC and Value Education Act."
+   },
+   {
+    "law": "RA-7356",
+    "label": "Overlapping functions",
+    "overlap": "Section 4 (The Institute of Filipino Values and Ethicology) places the Institute within the NCCA created under RA No. 7356, whose cultural mandate may overlap with the Institute's functions (law title only; text not reviewed).",
+    "section": "law:RA-7356",
+    "quote": "AN ACT CREATING THE NATIONAL COMMISSION FOR CULTURE AND THE ARTS"
+   },
+   {
+    "law": "RA-10066",
+    "label": "Overlapping functions",
+    "overlap": "Section 2 (Declaration of Policy) treats Filipino values as intangible cultural heritage, which may overlap with the heritage protection role of the NCCA and its affiliated agencies under RA No. 10066 (law title only; text not reviewed).",
+    "section": "law:RA-10066",
+    "quote": "PROTECTION AND CONSERVATION OF THE NATIONAL CULTURAL HERITAGE, STRENGTHENING THE NATIONAL COMMISSION FOR CULTURE AND THE ARTS (NCCA) AND ITS AFFILIATED CULTURAL AGENCIES"
+   }
+  ],
+  "salient_features": "HB No. 8823 seeks to institutionalize the Filipino Values Initiative by creating the Institute of Filipino Values and Ethicology within the NCCA and integrating Filipino values across sectors. Its salient features are as follows:\na. Section 2 (Declaration of Policy) provides that the State shall recognize, promote and preserve Filipino values as part of the nation's intangible cultural heritage and support their study, documentation and transmission.\nb. Section 3 (Definition of Terms) provides definitions of Filipino values, ethicology, the National Values Audit and the Digital Values Repository.\nc. Section 4 (The Institute of Filipino Values and Ethicology) provides that the Institute is created within the NCCA as the lead national body on Filipino values, with functions including a National Values Audit every five years, a Digital Values Repository, research, documentation, public engagement and technical support to agencies, and that it shall be headed by a Director and an Assistant Director appointed by the NCCA Chairperson, with stated academic qualifications; no salary grades are stated in the available text.\nd. Section 5 (Integration of Filipino Values in Education) provides that DepEd shall integrate Institute-endorsed values into the GMRC and Values Education curriculum and, with the Institute and CHED, develop mandatory teacher training and certification, and update learning resources.\ne. Section 6 (Integration of Filipino Values in Media and Public Communications) provides that the NCCT shall issue content guidelines and incentives for values-oriented programs, and that the PIA shall integrate Filipino values in its campaigns and disseminate Institute materials.\nf. Section 7 (Integration of Filipino Values in Tourism) provides that the TPB shall promote Filipino values in tourism programs, training and campaigns.\ng. Section 8 (Integration of Filipino Values in Government Service) provides that the CSC shall integrate Filipino values into examinations and competency frameworks, that agencies shall include them in performance management systems, and that all public service training shall include mandatory instruction on Filipino values.\nh. Section 9 (Whole of Government Approach) provides that a whole-of-government approach shall be adopted.\ni. Section 10 (Filipino Values Month) provides that November of every year is declared Filipino Values Month.\nj. Section 11 (Appropriations) provides that the Institute shall be funded from the NCCA's current-year appropriations and internally generated income, and thereafter through the annual General Appropriations Act, with the same mechanism applying to other concerned agencies.\nk. Section 12 (Implementing Rules and Regulations) provides that the NCCA, in coordination with the agencies concerned, shall issue the implementing rules within the stated period.",
+  "related_measures_policy": "HB No. 8823 may be considered alongside RA No. 11476, which it references in Section 5 (Integration of Filipino Values in Education), and alongside the laws on the NCCA and its affiliated cultural agencies, namely RA No. 7356 and RA No. 10066, within whose framework the Institute under Section 4 (The Institute of Filipino Values and Ethicology) would operate. No alignment with the FY 2027 Budget Priorities Framework or the LEDAC Common Legislative Agenda was identified. The review should assess whether the Institute's functions can be performed by existing NCCA units, the staffing and cost implications of the Institute and of the mandatory training and certification under Sections 5 and 8, and the effect on the NCCA budget of funding the Institute from current appropriations and internally generated income under Section 11 (Appropriations), in light of the streamlining objectives of RA No. 12231.",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Charged to the NCCA's current-year appropriations and internally generated income; no amount stated",
+    "section": "Section 11 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Included in the annual General Appropriations Act; same mechanism for other concerned agencies",
+    "section": "Section 11 (Appropriations)"
+   },
+   {
+    "item": "Positions",
+    "detail": "Director and Assistant Director appointed by the NCCA Chairperson; no salary grades stated in the available text",
+    "section": "Section 4 (The Institute of Filipino Values and Ethicology)"
+   },
+   {
+    "item": "Recurring programs",
+    "detail": "National Values Audit every five years and maintenance of a Digital Values Repository",
+    "section": "Section 4 (The Institute of Filipino Values and Ethicology)"
+   },
+   {
+    "item": "Training",
+    "detail": "Mandatory teacher training and certification and updated learning resources",
+    "section": "Section 5 (Integration of Filipino Values in Education)"
+   },
+   {
+    "item": "Training",
+    "detail": "Mandatory Filipino values instruction in all public service training programs",
+    "section": "Section 8 (Integration of Filipino Values in Government Service)"
+   },
+   {
+    "item": "Incentives",
+    "detail": "NCCT incentives for values-oriented programs and content; no amount stated",
+    "section": "Section 6 (Integration of Filipino Values in Media and Public Communications)"
+   }
+  ],
+  "reviewer_checks": [
+   "Section 12 (Implementing Rules and Regulations) states the period as sixty (90) days; the number in words and the figure differ and should be clarified.",
+   "Confirm the full text of Section 4 (The Institute of Filipino Values and Ethicology), including the officers' qualifications, salary grades and any staffing or organizational provisions.",
+   "The heading of Section 6 differs between the bill's section heading and its body (Media and Public versus Media and Public Communications).",
+   "Stray page numbers appear within Section 3 (Definition of Terms) and Section 8 (Integration of Filipino Values in Government Service) and should be removed.",
+   "Assess whether funding the Institute from the NCCA's current appropriations and internally generated income under Section 11 (Appropriations) is feasible, and how other mandated agencies will fund their new functions."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Section 5 (Integration of Filipino Values in Education) requires DepEd to integrate Institute-endorsed Filipino values into the GMRC and Values Education curriculum consistent with RA No. 11476.",
+   "section": "HB-20-8823:s5",
+   "quote": "consistent with Republic Act No. 11476, otherwise known as the GMRC and Value Education Act.",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 4 (The Institute of Filipino Values and Ethicology) places the Institute within the NCCA created under RA No. 7356, whose cultural mandate may overlap with the Institute's functions (law title only; text not reviewed).",
+   "section": "law:RA-7356",
+   "quote": "AN ACT CREATING THE NATIONAL COMMISSION FOR CULTURE AND THE ARTS",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 2 (Declaration of Policy) treats Filipino values as intangible cultural heritage, which may overlap with the heritage protection role of the NCCA and its affiliated agencies under RA No. 10066 (law title only; text not reviewed).",
+   "section": "law:RA-10066",
+   "quote": "PROTECTION AND CONSERVATION OF THE NATIONAL CULTURAL HERITAGE, STRENGTHENING THE NATIONAL COMMISSION FOR CULTURE AND THE ARTS (NCCA) AND ITS AFFILIATED CULTURAL AGENCIES",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-12-13T00:09:23+00:00"
+ }
+}
