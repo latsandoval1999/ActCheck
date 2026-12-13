@@ -1,0 +1,167 @@
+{
+ "output": {
+  "target": "HB-20-8808",
+  "entity_proposed": "Medical Reserve Corps (MRC)",
+  "proposal": "HB No. 8808 seeks to establish a Medical Reserve Corps (MRC) under the Department of Health (DOH), composed of medical and health professionals and volunteers who may be mobilized to meet surges in demand on the health system during disasters, epidemics and other public health emergencies.",
+  "alignment": "As a government organization measure, the review should examine how the MRC, placed under the control and supervision of the Health Emergency Management Bureau (HEMB) of the DOH under Section 4 (Organization), fits with existing DOH emergency response units and with the AFP Medical Corps it is meant to complement under Section 8 (Deployment Order), and whether its creation is consistent with the streamlining of the Executive branch and the reduction of overlapping functions under the Government Optimization Act (RA No. 12231). The measure aligns with the Human Capital Development priority area of the FY 2027 Budget Priorities Framework, particularly its focus on the Universal Health Care system. The measure is not among the priority measures of the LEDAC Common Legislative Agenda in the material reviewed.",
+  "legislative_history": [
+   "HB No. 8808 was filed on March 26, 2026 by Representative Eric G. Yap; it is pending at the filing stage, and later stages are not recorded.",
+   "In the Senate, SB No. 750 (20th Congress, filed July 29, 2025, pending in the committee) carries the title Medical Reserve Corps Act and may be its counterpart; title match only, text not reviewed.",
+   "In the House of the 20th Congress, HB No. 10988 also proposes to institute a Medical Reserve Corps, while HB No. 8784 and HB No. 11142 propose a Health Emergency Auxiliary Reinforcement Team (HEART) under the DOH; HB No. 2387 carries a title on creating a Medical Reserve Corps under the DOH (title only).",
+   "Bills with similar titles were filed in earlier Congresses, including HB No. 1548 and HB No. 919 (19th Congress) and SB No. 1120 (19th Congress); their texts were not reviewed, so whether they are earlier versions of this bill cannot be confirmed."
+  ],
+  "related": [
+   {
+    "id": "HB-20-10988",
+    "relationship": "Alternative proposal",
+    "basis": "Same Congress and chamber, also proposes a Medical Reserve Corps but funds it through a separate Medical Reserve Corps Fund under Section 17 (Appropriations).",
+    "section": "HB-20-10988:s1",
+    "quote": "This Act shall be known as the \"Medical Reserve Corps Act.\""
+   },
+   {
+    "id": "HB-20-8784",
+    "relationship": "Alternative proposal",
+    "basis": "Proposes a health emergency reserve under the DOH but governed by an inter-agency HEART Board with a HEART Unit, a materially different design.",
+    "section": "HB-20-8784:s7",
+    "quote": "A HEART Board, hereinafter referred to as the Board, is hereby created to ensure efficient and effective mobilization of the HEART."
+   },
+   {
+    "id": "HB-20-11142",
+    "relationship": "Alternative proposal",
+    "basis": "Proposes the same HEART design as HB No. 8784, with a Board and a DOH HEART Unit, as an alternative to the MRC.",
+    "section": "HB-20-11142:s8",
+    "quote": "A HEART Unit shall be created by the DOH which shall serve as the secretariat of the Board."
+   },
+   {
+    "id": "SB-20-750",
+    "relationship": "Counterpart in the other chamber",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-20-750",
+    "quote": "MEDICAL RESERVE CORPS ACT: AN ACT STRENGTHENING THE NATIONAL PREPAREDNESS AND RESPONSE TO PANDEMIC, EPIDEMIC, AND OTHER PUBLIC HEALTH EMERGENCIES, CREATING A MEDICAL RESERVE CORPS THEREFOR"
+   },
+   {
+    "id": "HB-20-2387",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-2387",
+    "quote": "AN ACT CREATING A MEDICAL RESERVE CORPS UNDER THE DEPARTMENT OF HEALTH AND APPROPRIATING FUNDS THEREFOR"
+   },
+   {
+    "id": "HB-19-1548",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-1548",
+    "quote": "AN ACT STRENGTHENING NATIONAL PREPAREDNESS AND RESPONSE TO PUBLIC HEALTH EMERGENCIES"
+   },
+   {
+    "id": "SB-19-1120",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-19-1120",
+    "quote": "MEDICAL RESERVE CORPS ACT: AN ACT STRENGTHENING THE NATIONAL PREPAREDNESS AND RESPONSE TO PANDEMIC, EPIDEMIC, AND OTHER PUBLIC HEALTH EMERGENCIES, CREATING A MEDICAL RESERVE CORPS THEREFOR"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-11332",
+    "label": "Referenced in the bill",
+    "overlap": "Section 3 (Definition of Terms) adopts the definitions of epidemic, public health emergency and public health threat from RA No. 11332.",
+    "section": "HB-20-8808:s3",
+    "quote": "As defined in Republic Act No. 11332, otherwise known as the “Mandatory Reporting of Notifiable Diseases and Health Events of Public Health Concern Act”, and as used in this Act"
+   }
+  ],
+  "salient_features": "HB No. 8808 seeks to establish the Medical Reserve Corps (MRC) under the DOH to strengthen and support the health system during public health emergencies and health threats. Its salient features are as follows:\na. Section 3 (Medical Reserve Corps Service) provides for the creation of the MRC under the DOH, composed of two sets of volunteers, beginning with front-line medical and health professionals, for deployment during outbreaks, disasters and other emergencies.\nb. Section 4 (Organization) places the MRC under the control and supervision of the HEMB of the DOH, which shall develop its organization and structure.\nc. Section 5 (Registration and Training) requires the DOH to issue guidelines on recruitment, compensation and incentives, and requires compulsory basic training, with compensation for attendance, and continuing training.\nd. Section 6 (Registry and Accounting of Members of the MRC) requires the DOH, with the PRC and CHED, to maintain a quarterly updated registry of members and to prepare a preparedness and response plan.\ne. Section 7 (Medical Reserve Corps Mobilization) and Section 8 (Deployment Order) provide for mobilization by the Secretary of Health and for nationwide mobilization by the President to complement the AFP Medical Corps.\nf. Section 9 (Mobilization Centers) and Section 10 (Mobilization Stock) provide for mobilization centers in each province and for the procurement, storage and maintenance of equipment and supplies.\ng. Section 11 (Enlistment of the AFP) allows the Secretary of Health to enlist the AFP for organization, training and logistics support.\nh. Section 12 (Protection to MRC Members), Section 13 (Compensation and Benefits) and Section 14 (Legal Liability and Malpractice Insurance) provide for labor protection, pay, allowances and benefits during mobilization while members continue to receive pay from their regular employment, and limited liability with malpractice insurance to be developed by the Insurance Commission.\ni. Section 15 (Termination of Deployment), Section 16 (Annual Reports) and Section 17 (Failure to Respond to Deployment) provide for discharge after deployment, an annual DOH report, and reimbursement of government expenses by members who fail to respond without justifiable reason.\nj. Section 18 (Appropriations) charges initial implementation to the current year's appropriations of the DOH and continued implementation to the annual General Appropriations Act.\nk. Section 19 (Implementing Rules and Regulations) requires the DOH, in coordination with the PRC and CHED, to issue guidelines within thirty (30) days from effectivity.",
+  "related_measures_policy": "HB No. 8808 may be considered alongside HB No. 10988, which likewise proposes a Medical Reserve Corps, and HB No. 8784 and HB No. 11142, which propose a Health Emergency Auxiliary Reinforcement Team under the DOH with an inter-agency Board; SB No. 750 in the Senate appears, by title, to be a counterpart measure. The measure aligns with the Human Capital Development priority under the FY 2027 Budget Priorities Framework, particularly the Universal Health Care system. The review should assess whether the MRC under Section 4 (Organization) duplicates existing DOH emergency response functions and the AFP Medical Corps, consistent with the Government Optimization Act (RA No. 12231); the cost of compensated training under Section 5 (Registration and Training), mobilization centers and stock under Section 9 (Mobilization Centers) and Section 10 (Mobilization Stock), and pay during mobilization on top of regular pay under Section 13 (Compensation and Benefits); and its consistency with the definitions adopted from RA No. 11332 under Section 3 (Definition of Terms).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Amount necessary for initial implementation, charged against the current year's appropriations of the DOH; no amount stated.",
+    "section": "Section 18 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Sums needed for continued implementation to be included in the annual General Appropriations Act.",
+    "section": "Section 18 (Appropriations)"
+   },
+   {
+    "item": "Members",
+    "detail": "Pay, allowances, medical care, hospitalization and other benefits during mobilization, in addition to pay from regular employment.",
+    "section": "Section 13 (Compensation and Benefits)"
+   },
+   {
+    "item": "Training",
+    "detail": "Compensation of recruits attending compulsory basic training, and continuing training programs.",
+    "section": "Section 5 (Registration and Training)"
+   },
+   {
+    "item": "Mobilization stock and centers",
+    "detail": "Procurement, storage and maintenance of equipment and supplies, and mobilization centers in each province.",
+    "section": "Section 10 (Mobilization Stock)"
+   }
+  ],
+  "reviewer_checks": [
+   "Two provisions are both numbered Section 3 (Definition of Terms and Medical Reserve Corps Service); the section numbering should be corrected.",
+   "The full text of the Medical Reserve Corps Service provision, including the second set of volunteers, should be verified against the official copy of the bill.",
+   "The bill reportedly refers to RA No. 2382 (Medical Act of 1959); the provision concerned should be located and its relevance confirmed.",
+   "Whether members would receive pay both from the MRC and from regular employment during mobilization under Section 13 (Compensation and Benefits) should be clarified.",
+   "The thirty (30)-day period for issuing implementing guidelines under Section 19 (Implementing Rules and Regulations) may be too short and should be assessed.",
+   "The status and texts of SB No. 750 and HB No. 2387, and of the similarly titled bills in earlier Congresses, should be confirmed with the Senate and the House."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Same Congress and chamber, also proposes a Medical Reserve Corps but funds it through a separate Medical Reserve Corps Fund under Section 17 (Appropriations).",
+   "section": "HB-20-10988:s1",
+   "quote": "This Act shall be known as the \"Medical Reserve Corps Act.\"",
+   "check": "verified"
+  },
+  {
+   "claim": "Proposes a health emergency reserve under the DOH but governed by an inter-agency HEART Board with a HEART Unit, a materially different design.",
+   "section": "HB-20-8784:s7",
+   "quote": "A HEART Board, hereinafter referred to as the Board, is hereby created to ensure efficient and effective mobilization of the HEART.",
+   "check": "verified"
+  },
+  {
+   "claim": "Proposes the same HEART design as HB No. 8784, with a Board and a DOH HEART Unit, as an alternative to the MRC.",
+   "section": "HB-20-11142:s8",
+   "quote": "A HEART Unit shall be created by the DOH which shall serve as the secretariat of the Board.",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-20-750",
+   "quote": "MEDICAL RESERVE CORPS ACT: AN ACT STRENGTHENING THE NATIONAL PREPAREDNESS AND RESPONSE TO PANDEMIC, EPIDEMIC, AND OTHER PUBLIC HEALTH EMERGENCIES, CREATING A MEDICAL RESERVE CORPS THEREFOR",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-2387",
+   "quote": "AN ACT CREATING A MEDICAL RESERVE CORPS UNDER THE DEPARTMENT OF HEALTH AND APPROPRIATING FUNDS THEREFOR",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-1548",
+   "quote": "AN ACT STRENGTHENING NATIONAL PREPAREDNESS AND RESPONSE TO PUBLIC HEALTH EMERGENCIES",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-19-1120",
+   "quote": "MEDICAL RESERVE CORPS ACT: AN ACT STRENGTHENING THE NATIONAL PREPAREDNESS AND RESPONSE TO PANDEMIC, EPIDEMIC, AND OTHER PUBLIC HEALTH EMERGENCIES, CREATING A MEDICAL RESERVE CORPS THEREFOR",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 3 (Definition of Terms) adopts the definitions of epidemic, public health emergency and public health threat from RA No. 11332.",
+   "section": "HB-20-8808:s3",
+   "quote": "As defined in Republic Act No. 11332, otherwise known as the “Mandatory Reporting of Notifiable Diseases and Health Events of Public Health Concern Act”, and as used in this Act",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-12-13T00:09:41+00:00"
+ }
+}
