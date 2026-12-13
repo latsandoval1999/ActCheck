@@ -1,0 +1,94 @@
+{
+ "output": {
+  "target": "HB-20-8856",
+  "entity_proposed": "Joint Congressional Commission on Justice System Reform (JCCJSR)",
+  "proposal": "HB No. 8856 seeks to create the Joint Congressional Commission on Justice System Reform (JCCJSR), a nine-member body of legislators and private-sector experts that will assess the justice system for three years and recommend legislative and executive reforms. It aims to restore public trust and improve the integrity, efficiency and accessibility of justice sector institutions.",
+  "alignment": "As a government organization measure, the review should examine whether a temporary joint congressional commission is needed alongside existing legislative mechanisms, such as the Senate Committee on Justice and Human Rights and the House Committee on Justice, whose chairpersons would co-chair the Commission under Section 4 (Composition). It should also examine how the research role assigned to the Philippine Institute for Development Studies (PIDS) under Section 8 (Philippine Institute for Development Studies (PIDS)) fits with that institute's existing work. Because the Commission is a legislative body, the Executive-branch streamlining under the Government Optimization Act (RA No. 12231) applies only indirectly, mainly to the executive agencies it would ask for assistance, such as the Department of Justice (DOJ) and the Philippine National Police (PNP). No match with the FY 2027 Budget Priorities Framework priority areas or the LEDAC Common Legislative Agenda was identified.",
+  "legislative_history": [
+   "HB No. 8856 was filed in the House of Representatives in the 20th Congress on April 14, 2026; its status is filed and pending, and later stages are not shown.",
+   "HB No. 7635, filed in the same chamber and Congress, carries an identical title and largely identical provisions on creation, composition, mandate and appropriations.",
+   "HB No. 7305, also filed in the 20th Congress, proposes a similarly named Joint Congressional Commission on Justice System Reform (JUSTCOM) with a partly different mandate.",
+   "No earlier-Congress version, Senate counterpart, substitute bill or committee report was identified."
+  ],
+  "related": [
+   {
+    "id": "HB-20-7635",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Same chamber and Congress with an identical title and near-identical Section 3 (Creation of the Congressional Commission), Section 4 (Composition) and Section 10 (Appropriations), though HB No. 7635 adds a retired-justice expert, gender representation and subpoena powers.",
+    "section": "HB-20-7635:s3",
+    "quote": "There is hereby created a body to be known as the Joint Congressional Commission on Justice System Reform (JCCJSR)"
+   },
+   {
+    "id": "HB-20-7305",
+    "relationship": "Alternative proposal",
+    "basis": "Creates a similarly named commission with the same nine-member composition, but its Section 5 (Mandate and Powers) adds a review of pre-trial detention, overcrowding and case backlogs, and its experts come from civil society.",
+    "section": "HB-20-7305:s5",
+    "quote": "Conduct a detailed assessment and evaluation of the systemic issues contributing to prolonged pre-trial detention, correctional facility overcrowding, and severe case backlogs"
+   }
+  ],
+  "existing_law_overlaps": [],
+  "salient_features": "HB No. 8856 seeks to create the Joint Congressional Commission on Justice System Reform (JCCJSR), a temporary nine-member joint commission of Congress. Its salient features are as follows:\na. Section 1 (Short Title) provides that the measure shall be known as the Comprehensive Justice System Reform Act.\nb. Section 2 (Declaration of Policy) provides that the State shall pursue comprehensive, structural reform of the justice sector to uphold the rule of law, ensure public accountability and guarantee timely and equal access to justice.\nc. Section 3 (Creation of the Congressional Commission) provides for the creation of the JCCJSR.\nd. Section 4 (Composition) provides that the Commission shall have nine members: three from the Senate, three from the House of Representatives, and three private-sector and academic experts appointed jointly by the Senate President and the Speaker; the chairpersons of the Senate Committee on Justice and Human Rights and the House Committee on Justice shall be Co-Chairpersons; the experts shall receive per diems and allowances, while legislator-members shall receive only travelling, communications and other allowable expenses.\ne. Section 5 (Mandate and Powers) provides that the Commission shall assess the justice system's structure, procedures and technology; identify bottlenecks in law enforcement; assess rules of procedure; study barriers to legal redress for marginalized sectors; hold nationwide consultations; request assistance and access to documents from agencies including the DOJ, the Office of the Ombudsman, the PNP and the Supreme Court; and recommend legislative and executive measures.\nf. Section 6 (Standing Committees) provides that the members shall form standing committees and may engage resource persons from the public and private sectors.\ng. Section 7 (Staffing and Administration) provides that the Commission shall organize its staff and may appoint an Executive Director and other personnel, with no salary grade specified.\nh. Section 8 (Philippine Institute for Development Studies (PIDS)) provides that PIDS shall serve as the Commission's research arm and produce data-based research to support its recommendations.\ni. Section 9 (Term) provides that the Commission shall exist for three years from the effectivity of the Act, unless extended by a Joint Resolution of Congress.\nj. Section 10 (Appropriations) provides that initial funding shall be charged against the available appropriations of the Senate and the House of Representatives, subject to the approval of their heads, and that continuing funding shall be included in the annual General Appropriations Act.",
+  "related_measures_policy": "HB No. 8856 may be considered alongside HB No. 7635, which carries the same title and largely the same provisions, and HB No. 7305, which proposes a similarly named commission with a broader mandate covering pre-trial detention and case backlogs; the three measures may be candidates for consolidation. No existing law was identified as amended or directly overlapped, and no FY 2027 Budget Priorities Framework or LEDAC priority applies. The review should assess the cost of funding the Commission from congressional appropriations and the General Appropriations Act under Section 10 (Appropriations), the staffing to be created under Section 7 (Staffing and Administration) without stated position levels, and whether the research role assigned to PIDS under Section 8 (Philippine Institute for Development Studies (PIDS)) requires additional resources for that institute.",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Amount necessary (no amount stated), charged against available appropriations of the Senate and the House of Representatives, subject to approval of their heads",
+    "section": "Section 10 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Amount necessary for continuous implementation to be included in the annual General Appropriations Act",
+    "section": "Section 10 (Appropriations)"
+   },
+   {
+    "item": "Members",
+    "detail": "Three private-sector and academic experts entitled to per diems and allowances; six legislator-members entitled only to travelling, communications and other allowable expenses",
+    "section": "Section 4 (Composition)"
+   },
+   {
+    "item": "Position",
+    "detail": "Executive Director and other personnel as necessary; no number of positions or salary grades stated",
+    "section": "Section 7 (Staffing and Administration)"
+   },
+   {
+    "item": "Support body",
+    "detail": "PIDS to serve as research arm; no separate funding stated",
+    "section": "Section 8 (Philippine Institute for Development Studies (PIDS))"
+   },
+   {
+    "item": "Duration",
+    "detail": "Three years from effectivity, extendable by Joint Resolution of Congress",
+    "section": "Section 9 (Term)"
+   }
+  ],
+  "reviewer_checks": [
+   "Obtain the complete text of Section 5 (Mandate and Powers), as the available copy appears to end mid-item.",
+   "Note that the short title in Section 1 (Short Title), \"Comprehensive Justice System Reform Act\", differs from the name of the body in Section 3 (Creation of the Congressional Commission).",
+   "Check typographical errors, such as \"rules of law\" in Section 2 (Declaration of Policy), \"a period of the three (3) years\" in Section 9 (Term), and the comma before \"Thereafter\" in Section 10 (Appropriations).",
+   "Note that, unlike HB No. 7635, the measure grants no subpoena powers; confirm whether requests for assistance alone are intended.",
+   "Clarify the salary grade of the Executive Director and the number of staff positions under Section 7 (Staffing and Administration).",
+   "Confirm whether PIDS would need additional funding for its research role under Section 8 (Philippine Institute for Development Studies (PIDS)).",
+   "Confirm with the House the status of HB No. 7635 and HB No. 7305 and any plan to consolidate them."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Same chamber and Congress with an identical title and near-identical Section 3 (Creation of the Congressional Commission), Section 4 (Composition) and Section 10 (Appropriations), though HB No. 7635 adds a retired-justice expert, gender representation and subpoena powers.",
+   "section": "HB-20-7635:s3",
+   "quote": "There is hereby created a body to be known as the Joint Congressional Commission on Justice System Reform (JCCJSR)",
+   "check": "verified"
+  },
+  {
+   "claim": "Creates a similarly named commission with the same nine-member composition, but its Section 5 (Mandate and Powers) adds a review of pre-trial detention, overcrowding and case backlogs, and its experts come from civil society.",
+   "section": "HB-20-7305:s5",
+   "quote": "Conduct a detailed assessment and evaluation of the systemic issues contributing to prolonged pre-trial detention, correctional facility overcrowding, and severe case backlogs",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-12-13T00:09:26+00:00"
+ }
+}
