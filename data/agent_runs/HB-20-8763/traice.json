@@ -1,0 +1,78 @@
+{
+ "output": {
+  "target": "HB-20-8763",
+  "entity_proposed": "Office of the Undersecretary for Agro-industrialization, Bio-economy and Innovation (OUABI), under the Department of Agriculture, with a supervised Bureau of Agro-industrialization and Bio-economy Development (BAIBD)",
+  "proposal": "HB No. 8763 seeks to strengthen the high-value crops development program under RA No. 7900 by institutionalizing agro-industrial clustering, agroforestry and marginal land development, and a bioeconomy and innovation program. It creates the Office of the Undersecretary for Agro-industrialization, Bio-economy and Innovation (OUABI) under the Department of Agriculture and raises the capitalization of the High-Value Crops Development Fund.",
+  "alignment": "As a government organization measure, the review should examine whether the proposed OUABI and its supervised Bureau of Agro-industrialization and Bio-economy Development (BAIBD) duplicate functions of existing offices and bureaus of the Department of Agriculture and of agencies named in the bill (DENR, DAR, DOST, CHED), and how the creation of a new undersecretary office and bureau relates to the streamlining and reduction of overlapping functions authorized under the Government Optimization Act (RA No. 12231). The measure aligns with the Food Security priority area of the FY 2027 Budget Priorities Framework, particularly its focus on climate-resilient and smart agriculture and clustering, and, through its agroforestry and degraded land rehabilitation provisions, with the Environment, Climate, and Disaster Resilience priority area. No LEDAC Common Legislative Agenda item is identified for this measure.",
+  "legislative_history": [
+   "HB No. 8763 was filed in the 20th Congress on March 24, 2026 by Representative Jose Manuel F. Alba.",
+   "Its status is Filed; later stages are not reflected in the available records.",
+   "No earlier version, counterpart, substitute bill or committee report was identified in the material reviewed."
+  ],
+  "related": [],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-7900",
+    "label": "Amends or repeals",
+    "overlap": "The bill amends Section 2 (declaration of policy), Section 4 (definition of terms) and Section 8 (High-Value Crops Development Fund) of RA No. 7900, the High-Value Crops Development Act.",
+    "section": "law:RA-7900",
+    "quote": "AN ACT TO PROMOTE THE PRODUCTION, PROCESSING, MARKETING, AND DISTRIBUTION OF HIGH-VALUE CROPS, PROVIDING FUNDS THEREFOR, AND FOR OTHER PURPOSES"
+   }
+  ],
+  "salient_features": "HB No. 8763 seeks to strengthen the high-value crops development program under RA No. 7900 and to create the Office of the Undersecretary for Agro-industrialization, Bio-economy and Innovation (OUABI) under the Department of Agriculture. Its salient features are as follows:\na. Section 2 (Declaration of Policy) provides that the policy declaration of RA No. 7900 is amended to cover agro-industrialization, climate-resilient high-value crop industries, agroforestry, use of marginal lands, a bioeconomy and innovation system, and inclusive participation of farmers and rural groups.\nb. Section 3 (Expanded Definition of Terms) provides that the definitions in RA No. 7900 are expanded to define agro-industrialization, agro-forestry, marginal lands, bio-economy and agricultural innovation system.\nc. Section 4 (Strategic Agro-Industrial Clustering) provides for National High-Value Agro-Industrial Clusters across Luzon, Visayas and Mindanao, cluster-based planning, priority commodities per ecological zone, and public-private partnerships for agro-processing.\nd. Section 5 (Sustainable Agroforestry and Marginal Land Development Program) provides that the DA, in coordination with DENR, DAR, DOST, SUCs and LGUs, shall map marginal lands, promote climate-smart crop systems, provide incentives for tree-based high-value crops, and integrate carbon sequestration and green financing.\ne. Section 6 (Establishment of the Philippine Bioeconomy and Innovation Program for High-Value Agriculture) provides for a national program supporting biotechnology and digital farming, linkages among DA, DOST, CHED, SUCs and private R&D institutions, Bio-economy Innovation Hubs in clusters, and commercialization of research.\nf. Section 7 (Creation of the Office of the Undersecretary for Agro-Industrialization, Bio-economy and Innovation) provides for the creation of the OUABI under the DA, headed by an Undersecretary who leads cluster development, oversees bioeconomy programs, mobilizes investments and reports annually to Congress; the OUABI supervises a new Bureau of Agro-industrialization and Bio-economy Development (BAIBD). No salary grades or plantilla positions are specified.\ng. Section 8 (Strengthening of the High-Value Crops Development Fund (HVCDF)) provides that the HVCDF capitalization is increased to PHP10 billion over five years, with minimum shares for infrastructure, R&D, agroforestry, credit and risk-sharing, digital agriculture, and capacity building, and allows blending with climate finance, green bonds, multilateral financing and PPP investments.\nh. Section 9 (Incentives for Sustainable High-Value Agriculture) provides for tax incentives for agro-processing investments in clusters, credit guarantees for bio-based enterprises, green incentives, and grants for farmer cooperatives.\ni. Section 10 (Monitoring, Evaluation and Impact Measurement) provides that the DA shall establish a results-based monitoring framework and submit an annual report to Congress.\nj. Section 11 (Appropriations) provides that initial implementation is charged against the current appropriations of the DA, with continuing funding included in the annual General Appropriations Act.\nk. Section 12 (Implementing Rules and Regulations) provides that the DA shall issue the implementing rules within 90 days after effectivity.",
+  "related_measures_policy": "HB No. 8763 may be considered alongside RA No. 7900, which it amends in Section 2 (Declaration of Policy), Section 4 (Definition of Terms) and Section 8 (High-Value Crops Development Fund). The measure aligns with the Food Security priority area of the FY 2027 Budget Priorities Framework and, in part, with the Environment, Climate, and Disaster Resilience priority area. The review should assess the need for a new undersecretary office and bureau within the DA in light of the Government Optimization Act (RA No. 12231), the fiscal impact of the proposed PHP10 billion HVCDF capitalization under Section 8 (Strengthening of the High-Value Crops Development Fund (HVCDF)), and the revenue implications of the tax incentives under Section 9 (Incentives for Sustainable High-Value Agriculture).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Charged against current DA appropriations; no amount stated",
+    "section": "Section 11 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Such sums as may be necessary, included in the annual General Appropriations Act",
+    "section": "Section 11 (Appropriations)"
+   },
+   {
+    "item": "Fund capitalization",
+    "detail": "HVCDF capitalization increased to PHP10,000,000,000 over five years",
+    "section": "Section 8 (Strengthening of the High-Value Crops Development Fund (HVCDF))"
+   },
+   {
+    "item": "Position",
+    "detail": "One Undersecretary heading the new OUABI; salary grade and staffing not specified",
+    "section": "Section 7 (Creation of the Office of the Undersecretary for Agro-Industrialization, Bio-economy and Innovation)"
+   },
+   {
+    "item": "Support body",
+    "detail": "New Bureau of Agro-industrialization and Bio-economy Development (BAIBD); organization and positions not specified",
+    "section": "Section 7 (Creation of the Office of the Undersecretary for Agro-Industrialization, Bio-economy and Innovation)"
+   },
+   {
+    "item": "Tax expenditure and grants",
+    "detail": "Tax incentives, credit guarantees, green incentives and grants to cooperatives; no amounts stated",
+    "section": "Section 9 (Incentives for Sustainable High-Value Agriculture)"
+   }
+  ],
+  "reviewer_checks": [
+   "Section numbering is inconsistent: the separability, repealing and effectivity clauses following Section 12 are numbered Sections 9, 10 and 11, duplicating earlier section numbers.",
+   "Section 4 inserts a new section into RA No. 7900 without specifying its section number or placement.",
+   "Section 7 creates an Undersecretary and a new bureau without specifying salary grades, plantilla positions or staffing; confirm the intended organizational structure and cost.",
+   "Confirm whether the PHP10 billion HVCDF capitalization in Section 8 is to be funded from the General Appropriations Act or other sources, as Section 11 states no amount.",
+   "Verify the current status of the bill with the House of Representatives."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "The bill amends Section 2 (declaration of policy), Section 4 (definition of terms) and Section 8 (High-Value Crops Development Fund) of RA No. 7900, the High-Value Crops Development Act.",
+   "section": "law:RA-7900",
+   "quote": "AN ACT TO PROMOTE THE PRODUCTION, PROCESSING, MARKETING, AND DISTRIBUTION OF HIGH-VALUE CROPS, PROVIDING FUNDS THEREFOR, AND FOR OTHER PURPOSES",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-12-20T00:08:30+00:00"
+ }
+}
