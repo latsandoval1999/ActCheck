@@ -1,0 +1,415 @@
+{
+ "output": {
+  "target": "HB-20-8784",
+  "entity_proposed": "Health Emergency Auxiliary Reinforcement Team (HEART)",
+  "proposal": "HB No. 8784 seeks to establish the Health Emergency Auxiliary Reinforcement Team (HEART) under the Department of Health (DOH), a volunteer reserve of licensed health professionals, eligible graduates and other health support workers that may be mobilized to augment the health workforce in times of disasters, public health emergencies and health threats. It also creates an inter-agency HEART Board and a HEART Unit within the DOH to manage registration, training, mobilization and demobilization of volunteers.",
+  "alignment": "As a government organization and mandates measure, the review should examine how the HEART Board under Section 7 (Creation of the HEART Board) and the HEART Unit under Section 9 (Creation of a HEART Unit) fit with existing DOH offices and disaster risk reduction and management structures, including the mechanisms referenced in Section 12 (Mobilization), and whether the new bodies and the additional regional and LGU-level units are consistent with the government's intent to streamline agencies and reduce overlapping functions under the Government Optimization Act (RA No. 12231). The measure is primarily aligned with the Human Capital Development priority area of the FY 2027 Budget Priorities Framework, particularly its focus on the Universal Health Care system, and may also relate to the Environment, Climate, and Disaster Resilience priority area given its disaster response purpose. No LEDAC Common Legislative Agenda item is identified for this measure.",
+  "legislative_history": [
+   "HB No. 8784 was filed in the 20th Congress on March 25, 2026; its status is Filed, with later stages not reflected in the available data.",
+   "HB No. 11142 of the 20th Congress carries the same title and near-identical provisions, including on the HEART Board, the HEART Unit and appropriations.",
+   "Several other 20th Congress House bills bearing the same or nearly the same title (HB Nos. 10, 1199, 1238, 1367, 1547, 1686, 1926, 2821, 2993, 3225, 3512, 4387, 4499 and 4506) are pending in committee; their texts were not reviewed.",
+   "In the 19th Congress, HB No. 6518 and SB No. 1915 bore the same title and were pending in committee, while HB No. 6209 and HB No. 6110 proposed to establish or institute the HEART; their texts were not reviewed.",
+   "HB No. 8808 of the 20th Congress proposes a Philippine Medical Reserve Corps under the DOH, which addresses the same concern through a different design."
+  ],
+  "related": [
+   {
+    "id": "HB-20-11142",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "HB No. 11142 has the same title and near-identical provisions on the HEART Board, the HEART Unit and appropriations.",
+    "section": "HB-20-11142:s8",
+    "quote": "A HEART Unit shall be created by the DOH which shall serve as the secretariat of the Board."
+   },
+   {
+    "id": "HB-20-8808",
+    "relationship": "Alternative proposal",
+    "basis": "HB No. 8808 addresses public health emergency preparedness through a Medical Reserve Corps under the DOH rather than a HEART volunteer team and board.",
+    "section": "HB-20-8808:s1",
+    "quote": "This Act shall be known as the"
+   },
+   {
+    "id": "HB-20-10",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-10",
+    "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "HB-20-1199",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-1199",
+    "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "HB-20-1238",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-1238",
+    "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "HB-20-1367",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-1367",
+    "quote": "CREATING HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "HB-20-1547",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-1547",
+    "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "HB-20-1686",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-1686",
+    "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "HB-20-1926",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-1926",
+    "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "HB-20-2821",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-2821",
+    "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "HB-20-2993",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-2993",
+    "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "HB-20-3225",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-3225",
+    "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "HB-20-3512",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-3512",
+    "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "HB-20-4387",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-4387",
+    "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "HB-20-4499",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-4499",
+    "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "HB-20-4506",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-4506",
+    "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "HB-19-6518",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-6518",
+    "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "SB-19-1915",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-19-1915",
+    "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "HB-19-6209",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-6209",
+    "quote": "ESTABLISHING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH"
+   },
+   {
+    "id": "HB-19-6110",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-6110",
+    "quote": "INSTITUTING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT (HEART) TEAM UNDER THE DEPARTMENT OF HEALTH"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-10121",
+    "label": "Overlapping functions",
+    "overlap": "Section 12 (Mobilization) requires the HEART mobilization mechanism to consider the accreditation and mobilization of disaster volunteers under RA No. 10121, and Section 9 (Creation of a HEART Unit) places LGU HEART Units under local disaster risk reduction and management offices.",
+    "section": "HB-20-8784:s12",
+    "quote": "Republic Act No. 10121, otherwise known as the Philippine Disaster Risk Reduction and Management Act of 2010"
+   },
+   {
+    "law": "RA-11223",
+    "label": "Referenced in the bill",
+    "overlap": "Section 11 (Registry and Accounting of Members) requires the HEART registry to be integrated or linked with the National Health Workforce Registry under the Universal Health Care Act.",
+    "section": "HB-20-8784:s11",
+    "quote": "integrated or linked to existing registries such as the National Health Workforce Registry pursuant to Republic Act No. 11223"
+   },
+   {
+    "law": "RA-10173",
+    "label": "Referenced in the bill",
+    "overlap": "Section 11 (Registry and Accounting of Members) requires the volunteer registry to be maintained in accordance with the Data Privacy Act.",
+    "section": "HB-20-8784:s11",
+    "quote": "maintained and regularly updated in accordance with Republic Act No. 10173, otherwise known as the Data Privacy Act"
+   },
+   {
+    "law": "RA-2382",
+    "label": "Referenced in the bill",
+    "overlap": "Section 5 (Health Emergency Auxiliary Reinforcement Team) allows unlicensed medical graduates to be issued a limited and special authorization to render services pursuant to the Medical Act of 1959.",
+    "section": "HB-20-8784:s5",
+    "quote": "pursuant to Republic Act No. 2382, otherwise known as the Medical Act of 1959"
+   },
+   {
+    "law": "RA-11332",
+    "label": "Overlapping functions",
+    "overlap": "RA No. 11332 governs the response to health events of public health concern, which overlaps with the HEART's purpose under Section 4 (Scope) and Section 12 (Mobilization).",
+    "section": "law:RA-11332",
+    "quote": "Surveillance and Response to Notifiable Diseases, Epidemics, and Health Events of Public Health Concern"
+   }
+  ],
+  "salient_features": "HB No. 8784 seeks to establish the Health Emergency Auxiliary Reinforcement Team (HEART) under the DOH as a volunteer reserve to augment the health workforce in times of disasters, public health emergencies and health threats. Its salient features are as follows:\na. Section 5 (Health Emergency Auxiliary Reinforcement Team) provides for the establishment of the HEART under the DOH, composed of voluntarily registered licensed health and allied health professionals (including retired and non-practicing ones), eligible medical and allied health graduates who may be given limited and special authorization to render services, and other health support workers such as barangay health workers.\nb. Section 6 (The Health Emergency Auxiliary Reinforcement Team Promotion Program) provides for a program to promote, recruit and select HEART volunteers, including volunteerism initiatives, a medical reserves pool and partnerships for sustainability.\nc. Section 7 (Creation of the HEART Board) provides for a HEART Board chaired by the DOH, with the DILG, DND, CHED, PRC, AFP, OCD and one national non-governmental health professional organization as members; agency representatives shall have a rank not lower than Assistant Secretary (Colonel for the AFP), and the non-governmental representative shall serve a two-year term.\nd. Section 8 (Powers and Functions of the Board) provides that the Board shall develop the organization, mobilization, demobilization and reporting policies for the HEART, oversee its functioning, coordinate with agencies and stakeholders, and meet at least quarterly.\ne. Section 9 (Creation of a HEART Unit) provides that the DOH shall create a HEART Unit to serve as the Board secretariat and maintain the HEART database, with its organizational structure and staffing pattern subject to DBM evaluation and approval; regional counterparts shall be allocated additional staff, and LGUs shall operationalize HEART Units under their local disaster risk reduction and management offices.\nf. Section 10 (Registration and Training) provides that the Board shall prescribe recruitment and selection guidelines and a training program, with completion of basic training as a requisite for admission.\ng. Section 11 (Registry and Accounting of Members) provides for individual registration numbers and a volunteer registry maintained in accordance with the Data Privacy Act and linked to the National Health Workforce Registry.\nh. Section 12 (Mobilization) and Section 13 (Deployment Order) provide that the Board shall approve mobilization upon request of local chief executives, and that the President, upon the Board's recommendation, may order nationwide mobilization during a declared state of public health emergency, state of calamity or other threats to public health.\ni. Section 14 (Mobilization Centers) and Section 15 (Essential Emergency Commodities) provide for mobilization centers in each province as needed and for the procurement, storage and management of essential commodities, equipment and supplies for deployment.\nj. Section 16 (Incentives), Section 17 (Legal Liability) and Section 18 (Public Health Emergency Insurance) provide that volunteers may receive an allowance determined by the DOH in coordination with the DBM, subject to availability of funds and without creating an employer-employee relationship; that volunteers are exempt from liability except for gross negligence, recklessness or willful misconduct; and that the DOH shall secure insurance for volunteers.\nk. Section 19 (Termination of Deployment or Demobilization) provides that deployed volunteers shall be discharged and reverted to inactive status upon declaration of the President, determination of the Board, or expiration of the deployment.\nl. Section 20 (Annual Report) provides that the HEART Unit shall submit an annual report to the Office of the President through the DOH Secretary.\nm. Section 21 (Appropriations) provides that initial funding shall be charged against the available funds of the implementing agencies comprising the HEART Board, and thereafter included in the DOH budget under the annual General Appropriations Act.\nn. Section 22 (Implementing Rules and Regulations) provides that the HEART Board shall promulgate the implementing guidelines within ninety (90) days from the effectivity of the Act.",
+  "related_measures_policy": "HB No. 8784 may be considered alongside HB No. 11142, which carries near-identical provisions, the other 20th Congress House bills bearing the same title, and HB No. 8808, which proposes a Philippine Medical Reserve Corps under the DOH as an alternative design. The measure aligns with the Human Capital Development priority under the FY 2027 Budget Priorities Framework, particularly the Universal Health Care system, and relates to disaster resilience. The review should assess whether the HEART Board and HEART Unit under Section 7 (Creation of the HEART Board) and Section 9 (Creation of a HEART Unit) duplicate existing DOH and disaster risk reduction and management structures, consistent with the Government Optimization Act (RA No. 12231); how volunteer mobilization under Section 12 (Mobilization) relates to the disaster volunteer framework under RA No. 10121; how the registry under Section 11 (Registry and Accounting of Members) links with the National Health Workforce Registry under RA No. 11223; and how the HEART's response role relates to RA No. 11332 on response to health events of public health concern.",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Charged against the available funds of the implementing agencies comprising the HEART Board; no amount stated",
+    "section": "Section 21 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Included in the DOH budget under the annual General Appropriations Act",
+    "section": "Section 21 (Appropriations)"
+   },
+   {
+    "item": "Support body",
+    "detail": "HEART Unit in the DOH as Board secretariat; structure and staffing pattern subject to DBM evaluation and approval; additional staff for regional counterparts",
+    "section": "Section 9 (Creation of a HEART Unit)"
+   },
+   {
+    "item": "Support body",
+    "detail": "HEART Units to be operationalized by LGUs under their local disaster risk reduction and management offices",
+    "section": "Section 9 (Creation of a HEART Unit)"
+   },
+   {
+    "item": "Members",
+    "detail": "Board representatives drawn from member agencies; no compensation or honoraria stated",
+    "section": "Section 7 (Creation of the HEART Board)"
+   },
+   {
+    "item": "Volunteer allowance",
+    "detail": "Allowance during actual mobilization as determined by the DOH in coordination with the DBM, subject to availability of funds",
+    "section": "Section 16 (Incentives)"
+   },
+   {
+    "item": "Insurance",
+    "detail": "DOH to secure insurance for HEART volunteers against injury, death, loss of property and legal liability",
+    "section": "Section 18 (Public Health Emergency Insurance)"
+   },
+   {
+    "item": "Commodities and equipment",
+    "detail": "Procurement, storage and management of essential emergency commodities, medical equipment and supplies",
+    "section": "Section 15 (Essential Emergency Commodities)"
+   },
+   {
+    "item": "Mobilization centers",
+    "detail": "Mobilization centers in each province as needed, using existing structures",
+    "section": "Section 14 (Mobilization Centers)"
+   },
+   {
+    "item": "Training and information system",
+    "detail": "Training program for volunteers and maintenance of the HEART registry or database",
+    "section": "Section 10 (Registration and Training); Section 11 (Registry and Accounting of Members)"
+   }
+  ],
+  "reviewer_checks": [
+   "Section 21 (Appropriations) charges initial funding to the implementing agencies comprising the HEART Board, which includes the AFP and a non-governmental organization; confirm which agencies would bear the initial cost.",
+   "Section 9 (Creation of a HEART Unit) designates LGU HEART Units as mobilization centers, while Section 14 (Mobilization Centers) provides for provincial mobilization centers located by the Board; check consistency.",
+   "Section 7 (Creation of the HEART Board) refers to the 'Professional Regulatory Commission'; verify the correct name of the agency.",
+   "Verify the reference in Section 12 (Mobilization) to Section 13 of RA No. 10121 and its title.",
+   "Section 5 (Health Emergency Auxiliary Reinforcement Team) provides for limited and special authorization for unlicensed graduates; confirm consistency with the Medical Act of 1959 and other professional regulation laws.",
+   "Confirm with the House the status of HB No. 11142 and the other same-titled 20th Congress bills, and whether a consolidation is being considered.",
+   "Several pages of the bill text contain stray page numbers; verify the full text of Section 3 (Definition of Terms) and Section 7 (Creation of the HEART Board) against the official copy."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "HB No. 11142 has the same title and near-identical provisions on the HEART Board, the HEART Unit and appropriations.",
+   "section": "HB-20-11142:s8",
+   "quote": "A HEART Unit shall be created by the DOH which shall serve as the secretariat of the Board.",
+   "check": "verified"
+  },
+  {
+   "claim": "HB No. 8808 addresses public health emergency preparedness through a Medical Reserve Corps under the DOH rather than a HEART volunteer team and board.",
+   "section": "HB-20-8808:s1",
+   "quote": "This Act shall be known as the",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-10",
+   "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-1199",
+   "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-1238",
+   "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-1367",
+   "quote": "CREATING HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-1547",
+   "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-1686",
+   "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-1926",
+   "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-2821",
+   "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-2993",
+   "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-3225",
+   "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-3512",
+   "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-4387",
+   "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-4499",
+   "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-4506",
+   "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-6518",
+   "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-19-1915",
+   "quote": "CREATING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-6209",
+   "quote": "ESTABLISHING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-6110",
+   "quote": "INSTITUTING THE HEALTH EMERGENCY AUXILIARY REINFORCEMENT (HEART) TEAM UNDER THE DEPARTMENT OF HEALTH",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 12 (Mobilization) requires the HEART mobilization mechanism to consider the accreditation and mobilization of disaster volunteers under RA No. 10121, and Section 9 (Creation of a HEART Unit) places LGU HEART Units under local disaster risk reduction and management offices.",
+   "section": "HB-20-8784:s12",
+   "quote": "Republic Act No. 10121, otherwise known as the Philippine Disaster Risk Reduction and Management Act of 2010",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 11 (Registry and Accounting of Members) requires the HEART registry to be integrated or linked with the National Health Workforce Registry under the Universal Health Care Act.",
+   "section": "HB-20-8784:s11",
+   "quote": "integrated or linked to existing registries such as the National Health Workforce Registry pursuant to Republic Act No. 11223",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 11 (Registry and Accounting of Members) requires the volunteer registry to be maintained in accordance with the Data Privacy Act.",
+   "section": "HB-20-8784:s11",
+   "quote": "maintained and regularly updated in accordance with Republic Act No. 10173, otherwise known as the Data Privacy Act",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 5 (Health Emergency Auxiliary Reinforcement Team) allows unlicensed medical graduates to be issued a limited and special authorization to render services pursuant to the Medical Act of 1959.",
+   "section": "HB-20-8784:s5",
+   "quote": "pursuant to Republic Act No. 2382, otherwise known as the Medical Act of 1959",
+   "check": "verified"
+  },
+  {
+   "claim": "RA No. 11332 governs the response to health events of public health concern, which overlaps with the HEART's purpose under Section 4 (Scope) and Section 12 (Mobilization).",
+   "section": "law:RA-11332",
+   "quote": "Surveillance and Response to Notifiable Diseases, Epidemics, and Health Events of Public Health Concern",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "C",
+  "time": "2026-12-20T00:09:17+00:00"
+ }
+}
