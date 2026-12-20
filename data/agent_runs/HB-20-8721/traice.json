@@ -1,0 +1,218 @@
+{
+ "output": {
+  "target": "HB-20-8721",
+  "entity_proposed": "",
+  "proposal": "HB No. 8721 seeks to amend Section 108 (Fisherfolk Settlement Areas) of RA No. 8550, the Philippine Fisheries Code of 1998, as amended by RA No. 10654, to require national agencies and coastal cities and municipalities to identify, establish and create settlement areas with adequate access to fishing grounds, with preference for registered fisherfolk who are without real property.",
+  "alignment": "The measure does not create a new office or body; it expands an existing mandate under RA No. 8550 by assigning the identification and establishment of fisherfolk settlement areas jointly to national agencies and local government units. The review should therefore examine the delineation of roles among the Department of Agriculture, the Department of Human Settlements and Urban Development, the Department of Environment and Natural Resources and the LGUs concerned, the risk of overlapping functions with existing housing and land-management mandates, and consistency with the intent of the Government Optimization Act (RA No. 12231) to reduce overlapping functions. The measure relates to the Food Security priority area of the FY 2027 Budget Priorities Framework, and, given the role of coastal LGUs, to the priority on the implementation of full devolution to LGUs. It also relates to item 24 of the LEDAC Common Legislative Agenda (Amendments to the Fisheries Code).",
+  "legislative_history": [
+   "HB No. 8721 was filed on March 24, 2026 by Representative Eric G. Yap; it is at the filing stage, and later stages are not reflected in the available records.",
+   "HB No. 7872 and HB No. 8849 of the 20th Congress carry near-identical text amending Section 108 of RA No. 8550.",
+   "HB No. 652 (filed June 30, 2025) and HB No. 1789 (filed July 10, 2025) of the 20th Congress carry the same title and are pending in the Committee; their texts were not reviewed.",
+   "SB No. 1007 (filed August 6, 2025), pending in the Committee, is the Senate measure with a matching title.",
+   "Measures with matching titles were filed in earlier Congresses: HB No. 873 and HB No. 6876 (18th Congress); HB No. 3380, HB No. 6716, SB No. 1702 and SB No. 2705 (19th Congress)."
+  ],
+  "related": [
+   {
+    "id": "HB-20-7872",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Near-identical amendment of Section 108 of RA No. 8550 in the same chamber and Congress.",
+    "section": "HB-20-7872:s1",
+    "quote": "SHALL IDENTIFY, ESTABLISH, AND CREATE SETTLEMENT AREAS WHICH HAVE ADEQUATE"
+   },
+   {
+    "id": "HB-20-8849",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Near-identical amendment of Section 108 of RA No. 8550 in the same chamber and Congress.",
+    "section": "HB-20-8849:s1",
+    "quote": "SHALL IDENTIFY, ESTABLISH, AND CREATE SETTLEMENT AREAS WHICH HAVE ADEQUATE ACCESS TO FISHING GROUNDS"
+   },
+   {
+    "id": "HB-20-652",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-652",
+    "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE"
+   },
+   {
+    "id": "HB-20-1789",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-1789",
+    "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE"
+   },
+   {
+    "id": "SB-20-1007",
+    "relationship": "Counterpart in the other chamber",
+    "basis": "Senate measure of the 20th Congress with a matching title amending Section 108 of RA No. 8550; text not reviewed.",
+    "section": "meta:SB-20-1007",
+    "quote": "AMENDING SEC. 108 OF R.A. NO. 8550 (PHILIPPINE FISHERIES CODE OF 1998)"
+   },
+   {
+    "id": "HB-19-6716",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-6716",
+    "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE"
+   },
+   {
+    "id": "SB-19-2705",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-19-2705",
+    "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE"
+   },
+   {
+    "id": "SB-19-1702",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-19-1702",
+    "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE"
+   },
+   {
+    "id": "HB-19-3380",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-3380",
+    "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE"
+   },
+   {
+    "id": "HB-18-6876",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-6876",
+    "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE"
+   },
+   {
+    "id": "HB-18-873",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-873",
+    "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-8550",
+    "label": "Amends or repeals",
+    "overlap": "The bill rewrites Section 108 (Fisherfolk Settlement Areas) of RA No. 8550, replacing the Department's general mandate with a joint mandate of national agencies and LGUs.",
+    "section": "RA-8550:s108",
+    "quote": "The Department shall establish and create fisherfolk settlement areas in coordination with concerned agencies of the government"
+   },
+   {
+    "law": "RA-10654",
+    "label": "Referenced in the bill",
+    "overlap": "Section 1 of the bill refers to RA No. 10654 as the law that amended RA No. 8550.",
+    "section": "HB-20-8721:s1",
+    "quote": "as amended by RA No. 10654, is hereby further amended to read as follows"
+   }
+  ],
+  "salient_features": "HB No. 8721 seeks to amend the provision of the Philippine Fisheries Code of 1998 on fisherfolk settlement areas. Its salient features are as follows:\na. Section 1 (Amendment of Section 108 of RA No. 8550) provides that the Department of Agriculture, the Department of Human Settlements and Urban Development and the LGUs of cities or municipalities with jurisdiction over coastal areas and municipal waters shall identify, establish and create settlement areas with adequate access to fishing grounds, replacing the existing mandate of the Department to reserve areas of the public domain near fishing grounds; fisherfolk are to be given preference in the award of settlement rights in previously established settlement areas, and settlement areas are to favor fisherfolk registered with their city or municipality who are without real property; a further proviso on LGUs with jurisdiction over coastal areas follows.\nb. Section 2 (Separability Clause) provides that the remaining provisions stay in force if any provision is held invalid.\nc. Section 3 (Repealing Clause) provides that inconsistent laws, decrees, orders, rules and regulations are repealed or amended accordingly.\nd. Section 4 (Effectivity) provides that the Act takes effect fifteen (15) days after publication in the Official Gazette or a newspaper of general circulation.",
+  "related_measures_policy": "HB No. 8721 may be considered alongside HB No. 7872 and HB No. 8849, which carry near-identical text, as well as HB No. 652, HB No. 1789 and SB No. 1007, which carry matching titles, all proposing to amend Section 108 (Fisherfolk Settlement Areas) of RA No. 8550. The measure relates to the Food Security priority of the FY 2027 Budget Priorities Framework and to item 24 of the LEDAC Common Legislative Agenda (Amendments to the Fisheries Code). The review should assess how the joint mandate of the Department of Agriculture, the Department of Human Settlements and Urban Development, the Department of Environment and Natural Resources and the coastal LGUs would be delineated against existing housing, land-management and fisheries functions, consistent with the Government Optimization Act (RA No. 12231), and how implementation would be funded given that the bill carries no appropriations provision while Section 130 (Appropriation) of RA No. 8550 sources fisheries-related costs from the budget of the DA/BFAR and other agencies.",
+  "fiscal_requirements": [
+   {
+    "item": "Implementation funding",
+    "detail": "No appropriations section; costs of identifying, establishing and creating settlement areas are not specified and the funding source is not stated.",
+    "section": "Section 1 (Amendment of Section 108 of RA No. 8550)"
+   },
+   {
+    "item": "Shared agency and LGU costs",
+    "detail": "Establishment of settlement areas is assigned jointly to national agencies and coastal city or municipal LGUs; cost-sharing is not defined.",
+    "section": "Section 1 (Amendment of Section 108 of RA No. 8550)"
+   }
+  ],
+  "reviewer_checks": [
+   "Confirm the full text of the amended Section 108 in Section 1, including the final proviso on LGUs exercising jurisdiction over coastal areas and municipal waters.",
+   "Verify whether the Department of Environment and Natural Resources and the full name of the Department of Human Settlements and Urban Development, both named in the title, appear in the operative text of Section 1.",
+   "Check the bracketed and capitalized text in Section 1 to confirm which portions of the existing Section 108 are deleted or retained.",
+   "Confirm with the House and Senate the status of HB No. 652, HB No. 1789, HB No. 7872, HB No. 8849 and SB No. 1007, and whether these may be consolidated.",
+   "Assess the fiscal impact and the agency responsible for funding settlement areas, since the bill has no appropriations provision.",
+   "Confirm whether broader pending amendments to RA No. 8550 also touch Section 108."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Near-identical amendment of Section 108 of RA No. 8550 in the same chamber and Congress.",
+   "section": "HB-20-7872:s1",
+   "quote": "SHALL IDENTIFY, ESTABLISH, AND CREATE SETTLEMENT AREAS WHICH HAVE ADEQUATE",
+   "check": "verified"
+  },
+  {
+   "claim": "Near-identical amendment of Section 108 of RA No. 8550 in the same chamber and Congress.",
+   "section": "HB-20-8849:s1",
+   "quote": "SHALL IDENTIFY, ESTABLISH, AND CREATE SETTLEMENT AREAS WHICH HAVE ADEQUATE ACCESS TO FISHING GROUNDS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-652",
+   "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-1789",
+   "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE",
+   "check": "verified"
+  },
+  {
+   "claim": "Senate measure of the 20th Congress with a matching title amending Section 108 of RA No. 8550; text not reviewed.",
+   "section": "meta:SB-20-1007",
+   "quote": "AMENDING SEC. 108 OF R.A. NO. 8550 (PHILIPPINE FISHERIES CODE OF 1998)",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-6716",
+   "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-19-2705",
+   "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-19-1702",
+   "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-3380",
+   "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-6876",
+   "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-873",
+   "quote": "AN ACT MANDATING THE ESTABLISHMENT OF FISHERFOLK RESETTLEMENT AREAS BY THE DEPARTMENT OF AGRICULTURE",
+   "check": "verified"
+  },
+  {
+   "claim": "The bill rewrites Section 108 (Fisherfolk Settlement Areas) of RA No. 8550, replacing the Department's general mandate with a joint mandate of national agencies and LGUs.",
+   "section": "RA-8550:s108",
+   "quote": "The Department shall establish and create fisherfolk settlement areas in coordination with concerned agencies of the government",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 1 of the bill refers to RA No. 10654 as the law that amended RA No. 8550.",
+   "section": "HB-20-8721:s1",
+   "quote": "as amended by RA No. 10654, is hereby further amended to read as follows",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "C",
+  "time": "2026-12-20T00:08:55+00:00"
+ }
+}
