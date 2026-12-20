@@ -1,0 +1,72 @@
+{
+ "output": {
+  "target": "HB-20-8795",
+  "entity_proposed": "Universal Financial Account Authority (UFAA)",
+  "proposal": "HB No. 8795 seeks to establish a Universal Financial Account System under which every Filipino is automatically provided, from birth, a zero-balance digital financial account linked to the PhilSys ID, and to create the Universal Financial Account Authority (UFAA) under the Department of Finance to oversee it. The measure aims to promote financial inclusion and to facilitate the delivery of social protection programs, healthcare services and government subsidies through interoperable digital accounts.",
+  "alignment": "As a government organization measure, the review should examine whether a new Universal Financial Account Authority under the Department of Finance is necessary, given that Section 5 (Universal Financial Account Authority (UFAA)) assigns it interoperability standard-setting, data privacy and cybersecurity, and coordination with the Bangko Sentral ng Pilipinas (BSP) and PhilSys, and whether these functions may overlap with those of existing bodies, consistent with the intent to streamline agencies and reduce overlapping mandates under the Government Optimization Act (RA No. 12231). The review should also assess the absence of provisions on the Authority's head, organizational structure and staffing. No FY 2027 Budget Priorities Framework priority area or LEDAC Common Legislative Agenda item has been identified for this measure.",
+  "legislative_history": [
+   "HB No. 8795 was filed in the 20th Congress on March 25, 2026; its status is filed (pending), and later stages are not reflected in the available records.",
+   "No earlier version, counterpart measure, substitute bill or committee report has been identified."
+  ],
+  "related": [],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-11055",
+    "label": "Referenced in the bill",
+    "overlap": "Section 3 (Definition of Terms) and Section 4 (Creation of Universal Financial Accounts) link every account to the PhilSys ID issued under RA No. 11055.",
+    "section": "HB-20-8795:s3",
+    "quote": "PhilSys ID - The official national identification number issued under Republic Act No. 11055"
+   }
+  ],
+  "salient_features": "HB No. 8795 seeks to establish a Universal Financial Account System for all Filipinos and to create the Universal Financial Account Authority (UFAA) under the Department of Finance. Its salient features are as follows:\na. Section 3 (Definition of Terms) defines the Universal Financial Account (UFA), the PhilSys ID, the UFAA, the Financial Inclusion Subsidy Fund (FISF) and interoperability.\nb. Section 4 (Creation of Universal Financial Accounts) provides that every Filipino shall be automatically provided at birth a zero-balance account linked to the PhilSys ID, interoperable across accredited banks and e-wallets, with offline transaction capability for unbanked or remote areas and an option to opt out under UFAA guidelines.\nc. Section 5 (Universal Financial Account Authority (UFAA)) provides for the creation of the UFAA under the Department of Finance to oversee the implementation, security and regulation of all accounts, set interoperability standards, ensure data privacy and cybersecurity, supervise the FISF, and coordinate with the BSP, PhilSys and other agencies; it does not specify the head, positions or salary grades.\nd. Section 6 (Financial Inclusion Subsidy Fund (FISF)) provides for a fund to subsidize banks and financial institutions maintaining zero-balance accounts, sourced from the General Appropriations Act, donor grants and other lawful sources.\ne. Section 7 (Phased Implementation) provides that the UFAA shall implement the system in phases over five to seven years, starting with newborns and prioritizing regions with the highest unbanked populations.\nf. Section 8 (Financial Literacy and Public Awareness) provides that the UFAA shall implement nationwide financial literacy programs on the use, benefits and security of the accounts.\ng. Section 9 (Appropriations) provides that the amount necessary, estimated at a range of ₱15 billion to ₱23 billion, shall be included in the annual General Appropriations Act for platform development, the FISF and literacy programs, and cites projected savings from reduced leakage and increased tax revenue.\nh. Section 10 (Monitoring and Evaluation) provides that the UFAA shall submit annual reports to Congress on the status, impact and security of the system.\ni. Section 11 (Implementing Rules and Regulations (IRR)) provides that the UFAA, in coordination with the BSP, SEC, CIC, PSA and NPC, shall issue the IRR within ninety days from effectivity.",
+  "related_measures_policy": "No related bill in the current or past Congresses has been identified for HB No. 8795. The measure may be considered alongside RA No. 11055, to which Section 3 (Definition of Terms) and Section 4 (Creation of Universal Financial Accounts) link every account through the PhilSys ID. No alignment with the FY 2027 Budget Priorities Framework or the LEDAC Common Legislative Agenda has been identified. The review should assess whether the functions under Section 5 (Universal Financial Account Authority (UFAA)) duplicate those of the BSP and other agencies named in Section 11 (Implementing Rules and Regulations (IRR)), whether a separate authority is warranted under the Government Optimization Act (RA No. 12231), and the basis for the cost estimate and projected savings under Section 9 (Appropriations).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Estimated at ₱15,000,000,000.00 to ₱23,000,000,000.00, to be included in the annual General Appropriations Act; no single amount or phasing is specified",
+    "section": "Section 9 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Included in the annual General Appropriations Act for platform development, the FISF and literacy programs",
+    "section": "Section 9 (Appropriations)"
+   },
+   {
+    "item": "Support body",
+    "detail": "New UFAA under the Department of Finance; head, organizational structure and staffing not specified",
+    "section": "Section 5 (Universal Financial Account Authority (UFAA))"
+   },
+   {
+    "item": "Subsidy fund",
+    "detail": "FISF subsidies to banks and financial institutions maintaining zero-balance accounts, sourced from the GAA, donor grants and other lawful sources",
+    "section": "Section 6 (Financial Inclusion Subsidy Fund (FISF))"
+   },
+   {
+    "item": "Programs",
+    "detail": "Nationwide financial literacy and public awareness programs",
+    "section": "Section 8 (Financial Literacy and Public Awareness)"
+   }
+  ],
+  "reviewer_checks": [
+   "Section 2 (Declaration of Policy) appears to omit a verb in its opening clause (\"policy of the State to financial inclusion\"); confirm the intended wording.",
+   "Section 5 (Universal Financial Account Authority (UFAA)) does not provide for the Authority's head, organizational structure, positions or salary grades; verify how it will be staffed and funded.",
+   "Section 9 (Appropriations) states a cost range rather than a fixed amount and does not specify annual phasing; confirm the basis of the estimate and of the projected savings and revenue gains.",
+   "Confirm whether the five-to-seven-year phasing in Section 7 (Phased Implementation), starting with newborns, is consistent with the automatic provision of accounts to every Filipino under Section 4 (Creation of Universal Financial Accounts).",
+   "Verify the extent of overlap between the UFAA's functions and the existing mandates of the BSP and the PhilSys implementing agency."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Section 3 (Definition of Terms) and Section 4 (Creation of Universal Financial Accounts) link every account to the PhilSys ID issued under RA No. 11055.",
+   "section": "HB-20-8795:s3",
+   "quote": "PhilSys ID - The official national identification number issued under Republic Act No. 11055",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-12-20T00:08:28+00:00"
+ }
+}
