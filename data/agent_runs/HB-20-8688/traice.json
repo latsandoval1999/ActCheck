@@ -1,0 +1,201 @@
+{
+ "output": {
+  "target": "HB-20-8688",
+  "entity_proposed": "Masterplan for Infrastructure and National Development Council (MIND Council)",
+  "proposal": "HB No. 8688 seeks to mandate the formulation of a 30-year Comprehensive Infrastructure Development Master Plan (CIDMP) and to establish the MIND Council to lead its preparation and revision, in order to institutionalize long-term infrastructure investment planning and ensure policy continuity.",
+  "alignment": "As a government organization measure, the review should examine how the functions of the proposed MIND Council under Section 10 (Powers and Functions of the MIND Council) relate to those of existing planning and coordinating bodies, notably the Economy and Development Council of the DEPDev, which Section 8 (Masterplan for Infrastructure and National Development (MIND) Council) tasks with mainstreaming the CIDMP into the Planning-Programming-Budgeting process, and the DEPDev as Secretariat under Section 11 (Secretariat to the MIND Council), and whether the arrangement is consistent with the intent to streamline the Executive branch and reduce overlapping functions under the Government Optimization Act (RA No. 12231). The measure aligns with the Infrastructure Development priority area of the FY 2027 Budget Priorities Framework, particularly its focus on timely completion of flagship and high-impact infrastructure, climate-resilient design and public-private partnerships. It corresponds to item 34 of the LEDAC Common Legislative Agenda (Masterplan for Infrastructure and National Development).",
+  "legislative_history": [
+   "HB No. 8688 was filed on March 18, 2026 by Representative Kenneth T. Gatchalian; its status is filed, and later stages are not reflected in the available records.",
+   "Bills with closely matching text were filed in the House in the 20th Congress: HB No. 7860, HB No. 8754, HB No. 9425 and HB No. 11371.",
+   "HB No. 3959 (filed August 26, 2025) and HB No. 4194 (filed September 1, 2025) in the 20th Congress bear the same or nearly the same title; their texts were not reviewed.",
+   "Counterpart measures with the same title are pending in the Senate committee: SB No. 2 (filed July 2, 2025) and SB No. 863 (filed August 4, 2025).",
+   "In the 19th Congress, SB No. 2605 (filed March 13, 2024), bearing the same title, reached the stage of Pending Second Reading, Special Order.",
+   "Earlier measures on a Comprehensive Infrastructure Development Master Plan without reference to the MIND Council in their titles include HB No. 693 and HB No. 1132 (20th Congress) and HB No. 6343, HB No. 8060, HB No. 8106, SB No. 158 and SB No. 1987 (19th Congress); SB No. 158 and SB No. 1987 were consolidated or substituted in a committee report."
+  ],
+  "related": [
+   {
+    "id": "HB-20-8754",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Section 9 (Composition of the MIND Council), Section 10 (Powers and Functions of the MIND Council) and Section 15 (Appropriations) are near-identical to those of HB No. 8688.",
+    "section": "HB-20-8754:s9",
+    "quote": "Five (5) Industry Stakeholders, as Members."
+   },
+   {
+    "id": "HB-20-11371",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "The council composition, powers and functions, and appropriations provisions are near-identical to those of HB No. 8688.",
+    "section": "HB-20-11371:s15",
+    "quote": "The amount needed for the initial implementation of this Act shall be charged against the current year's appropriations of the departments or agencies concerned."
+   },
+   {
+    "id": "HB-20-7860",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "The text is near-identical to HB No. 8688, except that Section 9 (Composition of the MIND Council) provides for four rather than five industry stakeholders.",
+    "section": "HB-20-7860:s9",
+    "quote": "Four (4) Industry Stakeholders, as Members."
+   },
+   {
+    "id": "HB-20-9425",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "The text is near-identical to HB No. 8688, except that Section 9 (Composition of the MIND Council) provides for four industry stakeholders and allows the DEPDev Secretary to preside.",
+    "section": "HB-20-9425:s9",
+    "quote": "Four (4) Industry Stakeholders, as Members."
+   },
+   {
+    "id": "HB-20-3959",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-3959",
+    "quote": "ESTABLISHING THE MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT (MIND) COUNCIL, AND APPROPRIATING FUNDS THEREFOR"
+   },
+   {
+    "id": "HB-20-4194",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-4194",
+    "quote": "ESTABLISHING THE MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT COUNCIL, AND APPROPRIATING FUNDS THEREFOR"
+   },
+   {
+    "id": "SB-20-2",
+    "relationship": "Counterpart in the other chamber",
+    "basis": "Senate bill in the 20th Congress bearing the same short title and long title; text not reviewed.",
+    "section": "meta:SB-20-2",
+    "quote": "MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT (MIND) ACT"
+   },
+   {
+    "id": "SB-20-863",
+    "relationship": "Counterpart in the other chamber",
+    "basis": "Senate bill in the 20th Congress bearing the same short title and long title; text not reviewed.",
+    "section": "meta:SB-20-863",
+    "quote": "MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT (MIND) ACT"
+   },
+   {
+    "id": "SB-19-2605",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-19-2605",
+    "quote": "MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT (MIND) ACT"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-11285",
+    "label": "Referenced in the bill",
+    "overlap": "The bill makes a single reference to RA No. 11285 on energy efficiency and conservation; the provision where it appears should be confirmed.",
+    "section": "law:RA-11285",
+    "quote": "An Act Institutionalizing Energy Efficiency and Conservation"
+   }
+  ],
+  "salient_features": "HB No. 8688 seeks to mandate the formulation of a 30-year Comprehensive Infrastructure Development Master Plan (CIDMP) and to establish the Masterplan for Infrastructure and National Development Council (MIND Council) to lead its preparation and revision. Its salient features are as follows:\na. Section 5 (Formulation of the Comprehensive Infrastructure Development Master Plan (CIDMP)) provides that a 30-year CIDMP shall set the long-term vision, goals and strategy for infrastructure, to be reviewed and updated every 10 years or earlier as needed, through a whole-of-government approach.\nb. Section 6 (Infrastructure Policies and Strategies) provides the policies the CIDMP shall pursue, including a whole-of-government coordination strategy led by the DEPDev, prioritization principles, and maximized private sector participation.\nc. Section 7 (Contents of the CIDMP) provides that the CIDMP shall contain a long-term vision, growth and demographic analysis, sub-sector strategies, and indicative projects with timelines, estimated funding requirements and financing modalities.\nd. Section 8 (Masterplan for Infrastructure and National Development (MIND) Council) establishes the MIND Council and tasks the DEPDev Economy and Development Council with mainstreaming the CIDMP into planning and budget documents, including the NEP, BESF and GAA.\ne. Section 9 (Composition of the MIND Council) provides that the Council shall be chaired by the President, with the DEPDev Secretary as Vice Chairperson, and include twelve other department secretaries (among them the DBM Secretary), the presidents of the LGU leagues and five industry stakeholders.\nf. Section 10 (Powers and Functions of the MIND Council) provides that the Council shall formulate the CIDMP, coordinate and monitor infrastructure investments, review and streamline existing policies, consult stakeholders, report and recommend legislation to Congress, and may form a consultative and advisory committee.\ng. Section 11 (Secretariat to the MIND Council) provides that the DEPDev shall serve as Secretariat and be responsible for the detailed CIDMP, its updating, and its monitoring and evaluation.\nh. Section 12 (Role of Implementing Agencies) provides that implementing agencies in the covered sub-sectors shall prioritize and fast-track projects in accordance with the CIDMP and carry out sector-specific responsibilities.\ni. Section 13 (Consideration of Approved National Infrastructure Projects) provides that projects approved by the DEPDev Economy and Development Council before the Act takes effect shall be given due consideration.\nj. Section 14 (Joint Congressional Oversight Committee (JCOC)) creates a twelve-member oversight committee composed of six members from each chamber.\nk. Section 15 (Appropriations) provides that initial implementation shall be charged against the current year's appropriations of the departments or agencies concerned, and continued implementation shall be included in the annual GAA.\nl. Section 16 (Implementing Rules and Regulations) provides that the MIND Council shall issue the implementing rules within ninety days from approval of the Act.",
+  "related_measures_policy": "HB No. 8688 may be considered alongside HB No. 7860, HB No. 8754, HB No. 9425 and HB No. 11371, which carry near-identical provisions, as well as HB No. 3959 and HB No. 4194 in the House and SB No. 2 and SB No. 863 in the Senate, which bear the same or similar titles. The measure aligns with the Infrastructure Development priority of the FY 2027 Budget Priorities Framework and corresponds to item 34 of the LEDAC Common Legislative Agenda. The review should assess whether the MIND Council under Section 8 (Masterplan for Infrastructure and National Development (MIND) Council) and Section 10 (Powers and Functions of the MIND Council) duplicates the planning and coordination role of the DEPDev Economy and Development Council and the DEPDev as Secretariat under Section 11 (Secretariat to the MIND Council), consistent with the streamlining intent of the Government Optimization Act (RA No. 12231), and how the CIDMP would be integrated into the budget process, including the DBM's role as a Council member under Section 9 (Composition of the MIND Council).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Charged against the current year's appropriations of the departments or agencies concerned; no amount stated",
+    "section": "Section 15 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Such sums as may be necessary, to be included in the annual General Appropriations Act",
+    "section": "Section 15 (Appropriations)"
+   },
+   {
+    "item": "Members",
+    "detail": "President as Chairperson, 13 department secretaries including the DEPDev Secretary as Vice Chairperson, presidents of the LGU leagues and five industry stakeholders; no compensation or allowances stated",
+    "section": "Section 9 (Composition of the MIND Council)"
+   },
+   {
+    "item": "Support body",
+    "detail": "DEPDev as Secretariat providing administrative, operational and technical support; no new positions stated",
+    "section": "Section 11 (Secretariat to the MIND Council)"
+   },
+   {
+    "item": "Advisory committee",
+    "detail": "Optional consultative and advisory committee of experts that the Council may form",
+    "section": "Section 10 (Powers and Functions of the MIND Council)"
+   },
+   {
+    "item": "Oversight",
+    "detail": "Joint Congressional Oversight Committee of six Senators and six Representatives",
+    "section": "Section 14 (Joint Congressional Oversight Committee (JCOC))"
+   }
+  ],
+  "reviewer_checks": [
+   "Section 13 (Consideration of Approved National Infrastructure Projects) refers to projects 'improved' by the ED Council, which appears to be a typographical error for 'approved'.",
+   "Section 9 (Composition of the MIND Council) uses the acronym 'DSHUD' for the Department of Human Settlements and Urban Development; confirm the correct acronym.",
+   "Section 5 contains apparent typographical errors (e.g., 'formulation and adopted', 'full and effect implementation').",
+   "Section 17 (Separability Clause) and Section 18 (Severability Clause) are duplicative; consider retaining only one.",
+   "Section 9 does not specify the number of LGU league presidents or provide for alternates or compensation of private sector members.",
+   "Confirm the provision referencing RA No. 11285 and its relevance to the CIDMP.",
+   "Confirm with the House and Senate the current status of the related House bills and of SB No. 2 and SB No. 863, including any consolidation."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Section 9 (Composition of the MIND Council), Section 10 (Powers and Functions of the MIND Council) and Section 15 (Appropriations) are near-identical to those of HB No. 8688.",
+   "section": "HB-20-8754:s9",
+   "quote": "Five (5) Industry Stakeholders, as Members.",
+   "check": "verified"
+  },
+  {
+   "claim": "The council composition, powers and functions, and appropriations provisions are near-identical to those of HB No. 8688.",
+   "section": "HB-20-11371:s15",
+   "quote": "The amount needed for the initial implementation of this Act shall be charged against the current year's appropriations of the departments or agencies concerned.",
+   "check": "verified"
+  },
+  {
+   "claim": "The text is near-identical to HB No. 8688, except that Section 9 (Composition of the MIND Council) provides for four rather than five industry stakeholders.",
+   "section": "HB-20-7860:s9",
+   "quote": "Four (4) Industry Stakeholders, as Members.",
+   "check": "verified"
+  },
+  {
+   "claim": "The text is near-identical to HB No. 8688, except that Section 9 (Composition of the MIND Council) provides for four industry stakeholders and allows the DEPDev Secretary to preside.",
+   "section": "HB-20-9425:s9",
+   "quote": "Four (4) Industry Stakeholders, as Members.",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-3959",
+   "quote": "ESTABLISHING THE MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT (MIND) COUNCIL, AND APPROPRIATING FUNDS THEREFOR",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-4194",
+   "quote": "ESTABLISHING THE MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT COUNCIL, AND APPROPRIATING FUNDS THEREFOR",
+   "check": "verified"
+  },
+  {
+   "claim": "Senate bill in the 20th Congress bearing the same short title and long title; text not reviewed.",
+   "section": "meta:SB-20-2",
+   "quote": "MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT (MIND) ACT",
+   "check": "verified"
+  },
+  {
+   "claim": "Senate bill in the 20th Congress bearing the same short title and long title; text not reviewed.",
+   "section": "meta:SB-20-863",
+   "quote": "MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT (MIND) ACT",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-19-2605",
+   "quote": "MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT (MIND) ACT",
+   "check": "verified"
+  },
+  {
+   "claim": "The bill makes a single reference to RA No. 11285 on energy efficiency and conservation; the provision where it appears should be confirmed.",
+   "section": "law:RA-11285",
+   "quote": "An Act Institutionalizing Energy Efficiency and Conservation",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-12-20T00:08:48+00:00"
+ }
+}
