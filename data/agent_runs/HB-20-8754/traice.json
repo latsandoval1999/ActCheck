@@ -1,0 +1,292 @@
+{
+ "output": {
+  "target": "HB-20-8754",
+  "entity_proposed": "Masterplan for Infrastructure and National Development Council (MIND Council)",
+  "proposal": "HB No. 8754 seeks to mandate the formulation of a 30-year Comprehensive Infrastructure Development Masterplan (CIDMP) and to establish the Masterplan for Infrastructure and National Development (MIND) Council to lead its preparation and revision. The measure aims to institutionalize long-term infrastructure planning to ensure policy continuity and to guide the location, magnitude and timing of public and private infrastructure investments.",
+  "alignment": "As a government organization measure, the review should examine how the MIND Council, chaired by the President with the DEPDev Secretary as Vice Chairperson and supported by the DEPDev as Secretariat, fits with existing planning and coordinating bodies, and whether its functions under Section 10 (Powers and Functions of the MIND Council) duplicate existing mandates, consistent with the streamlining and reduction of overlapping functions under the Government Optimization Act (RA No. 12231). The measure aligns with the Infrastructure Development priority area of the FY 2027 Budget Priorities Framework, particularly its focus on timely completion of flagship and high-impact infrastructure, climate-resilient design and public-private partnerships. It corresponds to item 34 of the LEDAC Common Legislative Agenda (Masterplan for Infrastructure and National Development).",
+  "legislative_history": [
+   "HB No. 8754 was filed on March 24, 2026 by Representative Eric L. Olivarez; it is recorded as filed, and later stages are not reflected in the available records.",
+   "HB Nos. 11371, 8688, 7860 and 9425, filed in the 20th Congress, carry substantially the same provisions; HB Nos. 7860 and 9425 provide for four rather than five industry stakeholders on the Council.",
+   "HB Nos. 3959 (filed August 26, 2025) and 4194 (filed September 1, 2025) bear the same or nearly the same title and are pending in the Committee; their texts were not reviewed.",
+   "SB Nos. 2 (filed July 2, 2025) and 863 (filed August 4, 2025), both pending in the Committee, bear the MIND Act title in the Senate.",
+   "In the 19th Congress, SB No. 2605 (filed March 13, 2024) bore the MIND Act title and was pending second reading as a special order; SB Nos. 158 and 1987 on the Comprehensive Infrastructure Development Master Plan were consolidated or substituted in a committee report.",
+   "Bills on the Comprehensive Infrastructure Development Master Plan without the MIND Council in their titles were also filed: HB Nos. 6343, 8060 and 8106 in the 19th Congress and HB Nos. 693 and 1132 in the 20th Congress."
+  ],
+  "related": [
+   {
+    "id": "HB-20-11371",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Text of the reviewed sections, including Council composition, powers and appropriations, is nearly identical.",
+    "section": "HB-20-11371:s9",
+    "quote": "Five (5) Industry Stakeholders, as Members"
+   },
+   {
+    "id": "HB-20-8688",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Text of the reviewed sections, including Council composition, powers and appropriations, is nearly identical.",
+    "section": "HB-20-8688:s9",
+    "quote": "Five (5) Industry Stakeholders, as Members"
+   },
+   {
+    "id": "HB-20-7860",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Reviewed sections are nearly identical, except that the Council includes four instead of five industry stakeholders.",
+    "section": "HB-20-7860:s9",
+    "quote": "Four (4) Industry Stakeholders, as Members"
+   },
+   {
+    "id": "HB-20-9425",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Reviewed sections are nearly identical, except that the Council includes four instead of five industry stakeholders.",
+    "section": "HB-20-9425:s9",
+    "quote": "Four (4) Industry Stakeholders, as Members"
+   },
+   {
+    "id": "HB-20-4194",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-4194",
+    "quote": "ESTABLISHING THE MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT COUNCIL"
+   },
+   {
+    "id": "HB-20-3959",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-3959",
+    "quote": "ESTABLISHING THE MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT (MIND) COUNCIL"
+   },
+   {
+    "id": "SB-20-2",
+    "relationship": "Counterpart in the other chamber",
+    "basis": "Senate bill of the same Congress bearing the MIND Act title; text not reviewed.",
+    "section": "meta:SB-20-2",
+    "quote": "MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT (MIND) ACT"
+   },
+   {
+    "id": "SB-20-863",
+    "relationship": "Counterpart in the other chamber",
+    "basis": "Senate bill of the same Congress bearing the MIND Act title; text not reviewed.",
+    "section": "meta:SB-20-863",
+    "quote": "MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT (MIND) ACT"
+   },
+   {
+    "id": "SB-19-2605",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-19-2605",
+    "quote": "MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT (MIND) ACT"
+   },
+   {
+    "id": "SB-19-158",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-19-158",
+    "quote": "AN ACT MANDATING THE FORMULATION AND INSTITUTIONALIZATION OF A COMPREHENSIVE INFRASTRUCTURE DEVELOPMENT MASTER PLAN"
+   },
+   {
+    "id": "SB-19-1987",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-19-1987",
+    "quote": "AN ACT PROVIDING FOR THE FORMULATION AND INSTITUTIONALIZATION OF A COMPREHENSIVE INFRASTRUCTURE DEVELOPMENT MASTER PLAN"
+   },
+   {
+    "id": "HB-19-8106",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-8106",
+    "quote": "AN ACT MANDATING THE FORMULATION AND INSTITUTIONALIZATION OF A COMPREHENSIVE INFRASTRUCTURE DEVELOPMENT MASTER PLAN"
+   },
+   {
+    "id": "HB-19-8060",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-8060",
+    "quote": "AN ACT MANDATING THE FORMULATION AND INSTITUTIONALIZATION OF A COMPREHENSIVE INFRASTRUCTURE DEVELOPMENT MASTER PLAN"
+   },
+   {
+    "id": "HB-19-6343",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-6343",
+    "quote": "AN ACT MANDATING THE FORMULATION AND INSTITUTIONALIZATION OF A COMPREHENSIVE INFRASTRUCTURE DEVELOPMENT MASTER PLAN"
+   },
+   {
+    "id": "HB-20-693",
+    "relationship": "Alternative proposal",
+    "basis": "Title covers the CIDMP but does not mention the MIND Council; text not reviewed.",
+    "section": "meta:HB-20-693",
+    "quote": "AN ACT MANDATING THE FORMULATION AND INSTITUTIONALIZATION OF A COMPREHENSIVE INFRASTRUCTURE DEVELOPMENT MASTER PLAN"
+   },
+   {
+    "id": "HB-20-1132",
+    "relationship": "Alternative proposal",
+    "basis": "Title covers the CIDMP but does not mention the MIND Council; text not reviewed.",
+    "section": "meta:HB-20-1132",
+    "quote": "AN ACT MANDATING THE FORMULATION AND INSTITUTIONALIZATION OF A COMPREHENSIVE INFRASTRUCTURE DEVELOPMENT MASTER PLAN"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-11285",
+    "label": "Referenced in the bill",
+    "overlap": "The bill refers once to RA No. 11285 on energy efficiency and conservation, presumably in relation to energy infrastructure; the referring provision should be confirmed.",
+    "section": "law:RA-11285",
+    "quote": "An Act Institutionalizing Energy Efficiency and Conservation"
+   }
+  ],
+  "salient_features": "HB No. 8754 seeks to mandate a 30-year Comprehensive Infrastructure Development Masterplan (CIDMP) and to establish the Masterplan for Infrastructure and National Development (MIND) Council to lead its preparation and revision. Its salient features are as follows:\na. Section 5 (Formulation of a Comprehensive Infrastructure Development Master Plan) provides for a 30-year CIDMP as the framework for infrastructure planning and prioritization, to be reviewed and updated every ten years or earlier, under a whole-of-government approach.\nb. Section 6 (Infrastructure Policies and Strategies) sets the policies the CIDMP shall pursue, with the DEPDev as lead coordinator, including prioritization principles, harmonization of national, regional and local goals, public consultation and private sector participation.\nc. Section 7 (Contents of the CIDMP) requires the CIDMP to contain a long-term vision, growth and demographic analysis, sub-sector strategies, and indicative projects with timelines, estimated funding requirements and financing modalities.\nd. Section 8 (Masterplan for Infrastructure and National Development (MIND) Council) establishes the MIND Council and directs the DEPDev to mainstream the CIDMP into the planning-programming-budgeting process, including the PDP, PIP, TRIP, NEP, BESF and GAA.\ne. Section 9 (Composition of the MIND Council) provides that the Council is chaired by the President, with the DEPDev Secretary as Vice Chairperson, twelve other department secretaries, the Presidents of the LGU Leagues and five industry stakeholders as members.\nf. Section 10 (Powers and Functions of the MIND Council) empowers the Council to formulate the CIDMP, coordinate infrastructure investments, monitor implementation, review and streamline existing policies, consult stakeholders, report and recommend legislation to Congress, and form a consultative and advisory committee.\ng. Section 11 (Secretariat to the MIND Council) designates the DEPDev as Secretariat, responsible for the detailed CIDMP, its updating, and monitoring and evaluation.\nh. Section 12 (Role of Implementing Agencies) requires implementing agencies to prioritize and fast-track projects in accordance with the CIDMP and sets sector-specific responsibilities.\ni. Section 13 (Consideration of Approved National Infrastructure Projects) provides that projects approved by the DEPDev before effectivity shall be given due consideration in the CIDMP.\nj. Section 14 (Joint Congressional Oversight Committee (JCOC)) creates a twelve-member oversight committee with six members from each chamber.\nk. Section 15 (Appropriations) charges initial implementation to the current year's appropriations of the departments and agencies concerned, and continuing implementation to the annual General Appropriations Act.\nl. Section 16 (Implementing Rules and Regulations) requires the Council to issue implementing rules within ninety days of approval.",
+  "related_measures_policy": "HB No. 8754 may be considered alongside HB Nos. 11371, 8688, 7860 and 9425, which carry substantially the same provisions, HB Nos. 3959 and 4194, which bear the same title, and SB Nos. 2 and 863 in the Senate, as well as SB No. 2605 of the 19th Congress. The measure aligns with the Infrastructure Development priority of the FY 2027 Budget Priorities Framework and corresponds to item 34 of the LEDAC Common Legislative Agenda. The review should assess whether the MIND Council under Section 8 (Masterplan for Infrastructure and National Development (MIND) Council) and Section 10 (Powers and Functions of the MIND Council) duplicates the planning and coordination functions of the DEPDev and other existing bodies, in light of the Government Optimization Act (RA No. 12231), and how mainstreaming the CIDMP into the NEP and GAA under Section 8 would affect the budget process.",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "No amount stated; charged against the current year's appropriations of the departments/agencies concerned",
+    "section": "Section 15 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Such sums as may be necessary, included in the annual General Appropriations Act",
+    "section": "Section 15 (Appropriations)"
+   },
+   {
+    "item": "Members",
+    "detail": "President, DEPDev Secretary, twelve other department secretaries, Presidents of the LGU Leagues and five industry stakeholders; no compensation provision in the text reviewed",
+    "section": "Section 9 (Composition of the MIND Council)"
+   },
+   {
+    "item": "Support body",
+    "detail": "DEPDev as Secretariat providing administrative, operational and technical support",
+    "section": "Section 11 (Secretariat to the MIND Council)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Optional consultative and advisory committee of experts",
+    "section": "Section 10 (Powers and Functions of the MIND Council)"
+   },
+   {
+    "item": "Oversight body",
+    "detail": "Joint Congressional Oversight Committee of twelve members",
+    "section": "Section 14 (Joint Congressional Oversight Committee (JCOC))"
+   }
+  ],
+  "reviewer_checks": [
+   "The title ends with a stray closing quotation mark.",
+   "The bill uses both 'Masterplan' and 'Master Plan' for the CIDMP; terminology should be made consistent.",
+   "Section 14 is titled Joint Congressional Oversight Committee but its text creates 'a Congressional Oversight Committee' and names four committee chairpersons as heads; the leadership arrangement should be clarified.",
+   "Section 9 does not state the number of LGU League Presidents or how industry stakeholders are compensated, if at all.",
+   "Section 13 refers to infrastructure projects 'approved by the DEPDev'; the approving authority should be confirmed.",
+   "Confirm the provision referring to RA No. 11285 and its relevance.",
+   "Confirm with the House the status of HB Nos. 3959, 4194, 7860, 8688, 9425 and 11371, and with the Senate the status of SB Nos. 2 and 863, including any consolidation."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Text of the reviewed sections, including Council composition, powers and appropriations, is nearly identical.",
+   "section": "HB-20-11371:s9",
+   "quote": "Five (5) Industry Stakeholders, as Members",
+   "check": "verified"
+  },
+  {
+   "claim": "Text of the reviewed sections, including Council composition, powers and appropriations, is nearly identical.",
+   "section": "HB-20-8688:s9",
+   "quote": "Five (5) Industry Stakeholders, as Members",
+   "check": "verified"
+  },
+  {
+   "claim": "Reviewed sections are nearly identical, except that the Council includes four instead of five industry stakeholders.",
+   "section": "HB-20-7860:s9",
+   "quote": "Four (4) Industry Stakeholders, as Members",
+   "check": "verified"
+  },
+  {
+   "claim": "Reviewed sections are nearly identical, except that the Council includes four instead of five industry stakeholders.",
+   "section": "HB-20-9425:s9",
+   "quote": "Four (4) Industry Stakeholders, as Members",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-4194",
+   "quote": "ESTABLISHING THE MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT COUNCIL",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-3959",
+   "quote": "ESTABLISHING THE MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT (MIND) COUNCIL",
+   "check": "verified"
+  },
+  {
+   "claim": "Senate bill of the same Congress bearing the MIND Act title; text not reviewed.",
+   "section": "meta:SB-20-2",
+   "quote": "MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT (MIND) ACT",
+   "check": "verified"
+  },
+  {
+   "claim": "Senate bill of the same Congress bearing the MIND Act title; text not reviewed.",
+   "section": "meta:SB-20-863",
+   "quote": "MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT (MIND) ACT",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-19-2605",
+   "quote": "MASTERPLAN FOR INFRASTRUCTURE AND NATIONAL DEVELOPMENT (MIND) ACT",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-19-158",
+   "quote": "AN ACT MANDATING THE FORMULATION AND INSTITUTIONALIZATION OF A COMPREHENSIVE INFRASTRUCTURE DEVELOPMENT MASTER PLAN",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-19-1987",
+   "quote": "AN ACT PROVIDING FOR THE FORMULATION AND INSTITUTIONALIZATION OF A COMPREHENSIVE INFRASTRUCTURE DEVELOPMENT MASTER PLAN",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-8106",
+   "quote": "AN ACT MANDATING THE FORMULATION AND INSTITUTIONALIZATION OF A COMPREHENSIVE INFRASTRUCTURE DEVELOPMENT MASTER PLAN",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-8060",
+   "quote": "AN ACT MANDATING THE FORMULATION AND INSTITUTIONALIZATION OF A COMPREHENSIVE INFRASTRUCTURE DEVELOPMENT MASTER PLAN",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-6343",
+   "quote": "AN ACT MANDATING THE FORMULATION AND INSTITUTIONALIZATION OF A COMPREHENSIVE INFRASTRUCTURE DEVELOPMENT MASTER PLAN",
+   "check": "verified"
+  },
+  {
+   "claim": "Title covers the CIDMP but does not mention the MIND Council; text not reviewed.",
+   "section": "meta:HB-20-693",
+   "quote": "AN ACT MANDATING THE FORMULATION AND INSTITUTIONALIZATION OF A COMPREHENSIVE INFRASTRUCTURE DEVELOPMENT MASTER PLAN",
+   "check": "verified"
+  },
+  {
+   "claim": "Title covers the CIDMP but does not mention the MIND Council; text not reviewed.",
+   "section": "meta:HB-20-1132",
+   "quote": "AN ACT MANDATING THE FORMULATION AND INSTITUTIONALIZATION OF A COMPREHENSIVE INFRASTRUCTURE DEVELOPMENT MASTER PLAN",
+   "check": "verified"
+  },
+  {
+   "claim": "The bill refers once to RA No. 11285 on energy efficiency and conservation, presumably in relation to energy infrastructure; the referring provision should be confirmed.",
+   "section": "law:RA-11285",
+   "quote": "An Act Institutionalizing Energy Efficiency and Conservation",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "C",
+  "time": "2026-12-20T00:09:10+00:00"
+ }
+}
