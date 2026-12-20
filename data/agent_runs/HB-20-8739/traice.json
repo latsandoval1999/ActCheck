@@ -1,0 +1,299 @@
+{
+ "output": {
+  "target": "HB-20-8739",
+  "entity_proposed": "",
+  "proposal": "HB No. 8739 seeks to strengthen the existing Philippine Crop Insurance Corporation (PCIC) through a Revised Charter that repeals Presidential Decree No. 1467, as amended, expands insurance coverage for farmers and fisherfolk, and provides for the PCIC's capitalization and the required government premium subsidy.",
+  "alignment": "As a measure on government organization and mandates that restates the charter of an existing government-owned corporation rather than creating a new body, the review should examine the fit of the PCIC's expanded purposes, powers and board structure with the mandates of the Department of Agriculture and other agencies involved in agricultural credit and insurance, and consistency with the intent to streamline the Executive branch and reduce overlapping functions under the Government Optimization Act (RA No. 12231). No matching priority area under the FY 2027 Budget Priorities Framework and no LEDAC Common Legislative Agenda item were identified for this measure.",
+  "legislative_history": [
+   "HB No. 8739 was filed on March 24, 2026 in the 20th Congress; its status is filed (pending).",
+   "HB No. 3537, filed on August 12, 2025 in the 20th Congress and pending in the committee, bears an identical title; its text was not reviewed.",
+   "SB No. 735, filed on July 21, 2025 and pending in the committee, carries the same short title, Revised Charter of the Philippine Crop Insurance Corporation, and appears to be the Senate counterpart.",
+   "Measures with identical or near-identical titles were filed in earlier Congresses: HB Nos. 7627 and 10276 and SB No. 1915 (18th Congress); HB Nos. 1880, 2230, 3615 and 7469 and SB Nos. 115 and 2742 (19th Congress).",
+   "HB Nos. 7720 and 7835 (20th Congress) instead amend Presidential Decree No. 1467, as amended, and grant the PCIC a perpetual corporate term."
+  ],
+  "related": [
+   {
+    "id": "HB-20-3537",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-20-3537",
+    "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED"
+   },
+   {
+    "id": "SB-20-735",
+    "relationship": "Counterpart in the other chamber",
+    "basis": "Senate measure of the same Congress with the same short title and long title; text not reviewed.",
+    "section": "meta:SB-20-735",
+    "quote": "REVISED CHARTER OF THE PHILIPPINE CROP INSURANCE CORPORATION"
+   },
+   {
+    "id": "HB-20-7720",
+    "relationship": "Alternative proposal",
+    "basis": "Amends rather than repeals Presidential Decree No. 1467 and grants the PCIC a perpetual term, whereas HB No. 8739 affirms the existing fifty-year term.",
+    "section": "HB-20-7720:s6",
+    "quote": "THE CORPORATION SHALL HAVE A PERPETUAL TERM OF EXISTENCE."
+   },
+   {
+    "id": "HB-20-7835",
+    "relationship": "Alternative proposal",
+    "basis": "Same text and title as HB No. 7720, amending Presidential Decree No. 1467 and granting a perpetual corporate term.",
+    "section": "HB-20-7835:s6",
+    "quote": "THE CORPORATION SHALL HAVE A PERPETUAL TERM OF EXISTENCE."
+   },
+   {
+    "id": "HB-20-1323",
+    "relationship": "Alternative proposal",
+    "basis": "Also seeks to strengthen the PCIC and repeal Presidential Decree No. 1467 in the same Congress; title match only; text not reviewed.",
+    "section": "meta:HB-20-1323",
+    "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION (PCIC), REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467"
+   },
+   {
+    "id": "HB-19-3615",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-3615",
+    "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED"
+   },
+   {
+    "id": "HB-19-7469",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-7469",
+    "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED"
+   },
+   {
+    "id": "HB-19-1880",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-1880",
+    "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED"
+   },
+   {
+    "id": "HB-19-2230",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-2230",
+    "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED"
+   },
+   {
+    "id": "SB-19-2742",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-19-2742",
+    "quote": "REVISED CHARTER OF THE PHILIPPINE CROP INSURANCE CORPORATION"
+   },
+   {
+    "id": "SB-19-115",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-19-115",
+    "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED"
+   },
+   {
+    "id": "HB-18-10276",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-10276",
+    "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED"
+   },
+   {
+    "id": "HB-18-7627",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-7627",
+    "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED"
+   },
+   {
+    "id": "SB-18-1915",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-18-1915",
+    "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "PD-1467",
+    "label": "Amends or repeals",
+    "overlap": "The bill repeals the PCIC charter while Section 3 (Expanded Purposes and Coverage of the PCIC) and Section 23 (Term of Existence and Periodic Review) continue the corporation and its term established under it.",
+    "section": "HB-20-8739:s3",
+    "quote": "a government-owned corporation established pursuant to Presidential Decree No. 1467"
+   },
+   {
+    "law": "RA-8175",
+    "label": "Amends or repeals",
+    "overlap": "RA No. 8175 amended Presidential Decree No. 1467, which the bill repeals as amended, so its amendments to the PCIC charter would be superseded.",
+    "section": "law:RA-8175",
+    "quote": "AN ACT FURTHER AMENDING PRESIDENTIAL DECREE NO. 1467, AS AMENDED, OTHERWISE KNOWN AS THE CHARTER OF THE PHILIPPINE CROP INSURANCE CORPORATION (PCIC)"
+   },
+   {
+    "law": "PD-612",
+    "label": "Referenced in the bill",
+    "overlap": "Section 22 (Applicability of Presidential Decree (PD) No. 612, as Amended) applies the Insurance Code to the PCIC where not inconsistent with the bill.",
+    "section": "HB-20-8739:s22",
+    "quote": "insofar as they are not in conflict or inconsistent with or repugnant to the provisions of this Act, shall apply to the PCIC"
+   },
+   {
+    "law": "PD-409",
+    "label": "Referenced in the bill",
+    "overlap": "Section 5 (Who shall be Insured) relies on the supervision of agricultural production technicians under Presidential Decree No. 409.",
+    "section": "HB-20-8739:s5",
+    "quote": "pursuant to Presidential Decree No. 409, dated March 11, 1974"
+   }
+  ],
+  "salient_features": "HB No. 8739 seeks to strengthen the Philippine Crop Insurance Corporation (PCIC), an existing government-owned corporation, by enacting its Revised Charter. Its salient features are as follows:\na. Section 1 (Short Title) provides that the measure shall be known as the Revised Charter of the Philippine Crop Insurance Corporation.\nb. Section 3 (Expanded Purposes and Coverage of the PCIC) provides that the PCIC shall insure qualified farmers and fisherfolk against losses from natural calamities, fortuitous events, diseases and pests, covering palay and corn, high-value commercial crops, livestock, aquaculture and fishery products, agroforestry crops and forest plantations, non-crop agricultural assets, and life and accident term insurance, while excluding losses from avoidable risks such as negligence or fraud.\nc. Section 4 (Powers) provides that the PCIC shall continue to exercise corporate powers, including issuing rules for the crop insurance scheme, insuring crops and fishery farms, reinsuring its risks, and acquiring businesses, stocks and bonds.\nd. Section 5 (Who shall be Insured) provides that insurance shall be compulsory for palay and other crops essential for food security as determined by the Department of Agriculture, and for other crops compulsory for farmers with production loans under the government's supervised credit program and optional for self-financed farmers under technician supervision.\ne. Section 12 (Powers and Functions of the Board of Directors) provides that the Board shall determine premium rates and their sharing, adopt policies and rules, expand coverage to other crops subject to approval of the President, borrow funds and issue bonds within a ceiling linked to the authorized capital stock, and approve the PCIC budget and personnel compensation.\nf. Section 20 (Tax Subsidy) provides that the PCIC may avail of the tax expenditure subsidy administered by the Fiscal Incentives Review Board, while persons transacting with the PCIC shall pay the applicable taxes.\ng. Section 22 (Applicability of Presidential Decree (PD) No. 612, as Amended) provides that the Insurance Code shall apply to the PCIC insofar as it is consistent with the measure.\nh. Section 23 (Term of Existence and Periodic Review) provides that the PCIC's fifty-year term counted from the approval of Presidential Decree No. 1467 is affirmed, and that the PCIC shall report to both Houses of Congress at least once a year with recommendations on its services and financial viability.\ni. The measure further provides for the rate of premium and indemnity, premium subsidy, capital stock, a reserve fund for catastrophic losses, reinsurance, the Board of Directors, management, settlement of claims, no claim benefits, audit, legal counsel, interagency linkages, utilization of profit, penal provisions, and transitory provisions under Sections 6 to 11, 13 to 19, 21 and 24.",
+  "related_measures_policy": "HB No. 8739 may be considered alongside HB No. 3537 and SB No. 735, which bear the same title and short title, and HB Nos. 7720 and 7835, which propose instead to amend Presidential Decree No. 1467 and grant the PCIC a perpetual term. The measure does not match a priority area of the FY 2027 Budget Priorities Framework or the LEDAC Common Legislative Agenda. The review should assess the fiscal implications of the expanded coverage under Section 3 (Expanded Purposes and Coverage of the PCIC) and compulsory insurance under Section 5 (Who shall be Insured), the premium subsidy and capitalization provisions under Section 7 (Premium Subsidy) and Section 8 (Capital Stock), the borrowing authority under Section 12 (Powers and Functions of the Board of Directors), and the tax subsidy under Section 20 (Tax Subsidy), as well as the effect of repealing Presidential Decree No. 1467 and its amendments, including RA No. 8175, and the consistency of the PCIC's mandate with streamlining under the Government Optimization Act (RA No. 12231).",
+  "fiscal_requirements": [
+   {
+    "item": "Premium subsidy",
+    "detail": "Required government premium subsidy; amount and coverage to be verified in the full text.",
+    "section": "Section 7 (Premium Subsidy)"
+   },
+   {
+    "item": "Capitalization",
+    "detail": "Authorized capital stock and subscription; amounts to be verified in the full text.",
+    "section": "Section 8 (Capital Stock)"
+   },
+   {
+    "item": "Reserve fund",
+    "detail": "Reserve fund for catastrophic losses; funding source to be verified.",
+    "section": "Section 9 (Reserve Fund for Catastrophic Losses)"
+   },
+   {
+    "item": "Borrowing authority",
+    "detail": "Board may borrow and issue bonds up to five (5) times the value of the authorized capital stock.",
+    "section": "Section 12 (Powers and Functions of the Board of Directors)"
+   },
+   {
+    "item": "Tax expenditure",
+    "detail": "PCIC may avail of the tax expenditure subsidy administered by the Fiscal Incentives Review Board, subject to the annual General Appropriations Act.",
+    "section": "Section 20 (Tax Subsidy)"
+   }
+  ],
+  "reviewer_checks": [
+   "Confirm the amounts of the authorized capital stock, premium subsidy and reserve fund under Sections 7 to 9.",
+   "Section 20 (Tax Subsidy) refers to the Fiscal Incentives Review Board as 'FIRS' and cites Executive Order No. 93 without its year; confirm the intended references.",
+   "Section 23 (Term of Existence and Periodic Review) repeats the reporting clause and refers to 'PCC' instead of PCIC; correct the typographical errors.",
+   "Section 12 (Powers and Functions of the Board of Directors) omits 'for' in 'crops essential food security'; correct the wording.",
+   "Section 5 (Who shall be Insured) runs the definitions of 'supervised credit program' and 'supervision of agricultural production technician' together; review the drafting.",
+   "Section 3 (Expanded Purposes and Coverage of the PCIC) describes the PCIC as established pursuant to Presidential Decree No. 1467, which the measure repeals; confirm the continuity of the corporation is expressly provided.",
+   "Confirm the status and text of HB No. 3537 and SB No. 735 with the House and Senate."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-20-3537",
+   "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED",
+   "check": "verified"
+  },
+  {
+   "claim": "Senate measure of the same Congress with the same short title and long title; text not reviewed.",
+   "section": "meta:SB-20-735",
+   "quote": "REVISED CHARTER OF THE PHILIPPINE CROP INSURANCE CORPORATION",
+   "check": "verified"
+  },
+  {
+   "claim": "Amends rather than repeals Presidential Decree No. 1467 and grants the PCIC a perpetual term, whereas HB No. 8739 affirms the existing fifty-year term.",
+   "section": "HB-20-7720:s6",
+   "quote": "THE CORPORATION SHALL HAVE A PERPETUAL TERM OF EXISTENCE.",
+   "check": "verified"
+  },
+  {
+   "claim": "Same text and title as HB No. 7720, amending Presidential Decree No. 1467 and granting a perpetual corporate term.",
+   "section": "HB-20-7835:s6",
+   "quote": "THE CORPORATION SHALL HAVE A PERPETUAL TERM OF EXISTENCE.",
+   "check": "verified"
+  },
+  {
+   "claim": "Also seeks to strengthen the PCIC and repeal Presidential Decree No. 1467 in the same Congress; title match only; text not reviewed.",
+   "section": "meta:HB-20-1323",
+   "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION (PCIC), REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-3615",
+   "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-7469",
+   "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-1880",
+   "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-2230",
+   "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-19-2742",
+   "quote": "REVISED CHARTER OF THE PHILIPPINE CROP INSURANCE CORPORATION",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-19-115",
+   "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-10276",
+   "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-7627",
+   "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-18-1915",
+   "quote": "AN ACT STRENGTHENING THE PHILIPPINE CROP INSURANCE CORPORATION, REPEALING FOR THE PURPOSE PRESIDENTIAL DECREE NO. 1467, AS AMENDED",
+   "check": "verified"
+  },
+  {
+   "claim": "The bill repeals the PCIC charter while Section 3 (Expanded Purposes and Coverage of the PCIC) and Section 23 (Term of Existence and Periodic Review) continue the corporation and its term established under it.",
+   "section": "HB-20-8739:s3",
+   "quote": "a government-owned corporation established pursuant to Presidential Decree No. 1467",
+   "check": "verified"
+  },
+  {
+   "claim": "RA No. 8175 amended Presidential Decree No. 1467, which the bill repeals as amended, so its amendments to the PCIC charter would be superseded.",
+   "section": "law:RA-8175",
+   "quote": "AN ACT FURTHER AMENDING PRESIDENTIAL DECREE NO. 1467, AS AMENDED, OTHERWISE KNOWN AS THE CHARTER OF THE PHILIPPINE CROP INSURANCE CORPORATION (PCIC)",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 22 (Applicability of Presidential Decree (PD) No. 612, as Amended) applies the Insurance Code to the PCIC where not inconsistent with the bill.",
+   "section": "HB-20-8739:s22",
+   "quote": "insofar as they are not in conflict or inconsistent with or repugnant to the provisions of this Act, shall apply to the PCIC",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 5 (Who shall be Insured) relies on the supervision of agricultural production technicians under Presidential Decree No. 409.",
+   "section": "HB-20-8739:s5",
+   "quote": "pursuant to Presidential Decree No. 409, dated March 11, 1974",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "C",
+  "time": "2026-12-20T00:08:49+00:00"
+ }
+}
