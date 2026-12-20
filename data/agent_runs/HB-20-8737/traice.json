@@ -1,0 +1,247 @@
+{
+ "output": {
+  "target": "HB-20-8737",
+  "entity_proposed": "Local People’s Council in every city and municipality, and a Provincial People’s Council in every province",
+  "proposal": "HB No. 8737, the proposed “People Empowerment Act,” seeks to institutionalize a partnership between local government units and civil society organizations (CSOs) by providing for the registration of CSOs with the Local Sanggunian and the creation of Local and Provincial People’s Councils that will be represented in LGU bodies and in the Sangguniang Panlalawigan. It aims to ensure citizen participation in all avenues of local governance.",
+  "alignment": "As a measure on government organization and mandates, the review should examine how the proposed People’s Councils and the Committee on Registration of CSOs in each Local Sanggunian relate to existing LGU special bodies and CSO accreditation arrangements, and whether Section 15 (Amendment of the Composition of LGUs) creates overlapping or duplicative representation, consistent with the intent to reduce overlapping functions under the Government Optimization Act (RA No. 12231), noting that the bodies proposed are at the local rather than the Executive level. The measure may be considered in relation to the Implementation of Full Devolution to LGUs priority area of the FY 2027 Budget Priorities Framework, particularly capacity building at the local level, given that Section 17 (Funding) charges CSO capacity building to the DILG budget and council operations to LGU budgets. The measure is not identified in the LEDAC Common Legislative Agenda.",
+  "legislative_history": [
+   "HB No. 8737 was filed in the House of Representatives on March 24, 2026 (20th Congress); it is pending, with later stages not reflected in the available data.",
+   "HB No. 11394 (20th Congress) carries the same title and near-identical provisions on the creation, powers and composition of the People’s Councils, under the short title “People’s Partnership in Governance Act.”",
+   "HB No. 11620 (20th Congress) carries the same short title, “People Empowerment Act,” and a similar council design, but provides for funding through the General Appropriations Act.",
+   "SB No. 726 (20th Congress), filed on July 21, 2025 and pending in the Committee, carries a closely matching title and may be the Senate counterpart; its text has not been reviewed.",
+   "Bills with matching titles were filed in earlier Congresses, including HB Nos. 832, 4244, 6151 and 7950 and SB Nos. 561 and 692 (18th Congress), and HB Nos. 385, 2727, 4141 and 11363 (19th Congress); their texts have not been reviewed."
+  ],
+  "related": [
+   {
+    "id": "HB-20-11394",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Same title and near-identical text in Section 8 (Creation of Local People’s Councils), Section 12 (Powers and Responsibilities) and Section 13 (Provincial People’s Council), though under a different short title.",
+    "section": "HB-20-11394:s8",
+    "quote": "A Local People’s Council, composed of accredited CSOs, shall be created."
+   },
+   {
+    "id": "HB-20-11620",
+    "relationship": "Alternative proposal",
+    "basis": "Same short title and similar council design, but it creates a People’s Council in each LGU through a Committee for the Accreditation of CSOs and funds implementation through the General Appropriations Act.",
+    "section": "HB-20-11620:s17",
+    "quote": "The amount necessary for the implementation of this Act shall be included in the annual General Appropriations Act."
+   },
+   {
+    "id": "SB-20-726",
+    "relationship": "Counterpart in the other chamber",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-20-726",
+    "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS"
+   },
+   {
+    "id": "HB-20-2707",
+    "relationship": "Alternative proposal",
+    "basis": "Title match only; text not reviewed; its title matches that of HB No. 11620.",
+    "section": "meta:HB-20-2707",
+    "quote": "PROVIDING FOR ITS PARTICIPATION IN THE LOCAL SANGGUNIAN AND LOCAL BOARDS"
+   },
+   {
+    "id": "HB-19-385",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-385",
+    "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS"
+   },
+   {
+    "id": "HB-18-832",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-832",
+    "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS"
+   },
+   {
+    "id": "HB-18-4244",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-4244",
+    "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS"
+   },
+   {
+    "id": "HB-18-6151",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-6151",
+    "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS"
+   },
+   {
+    "id": "SB-18-692",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-18-692",
+    "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS"
+   },
+   {
+    "id": "SB-18-561",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-18-561",
+    "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS"
+   },
+   {
+    "id": "HB-19-2727",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-2727",
+    "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS"
+   },
+   {
+    "id": "HB-18-7950",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-7950",
+    "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS"
+   },
+   {
+    "id": "HB-19-11363",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-11363",
+    "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS"
+   },
+   {
+    "id": "HB-19-4141",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-19-4141",
+    "quote": "LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS THROUGH THE ESTABLISHMENT"
+   }
+  ],
+  "existing_law_overlaps": [],
+  "salient_features": "HB No. 8737 seeks to establish a system of partnership between LGUs and CSOs through the registration of CSOs and the creation of a Local People’s Council in every city and municipality and a Provincial People’s Council in every province. Its salient features are as follows:\na. Section 4 (Registration of CSOs) provides that CSOs in active operation for at least one year may register with the city or municipality where they operate, subject to approval by the Local Sanggunian upon compliance with documentary requirements, while CSOs already accredited by the LGU need not register.\nb. Section 5 (Registration Deemed Inactive) provides that registered CSOs submit annual accomplishment reports and plans, failing which for two consecutive years their registration is deemed inactive until the lacking documents are submitted.\nc. Section 6 (Committee on Registration of CSOs) provides for a committee in each city and municipal Local Sanggunian to process registrations and monitor compliance, with two seats for the Local People’s Council.\nd. Section 7 (Rights and Privileges of Registered CSOs) provides that registered CSOs may enter into joint ventures with the Local Sanggunian, develop local enterprises, receive assistance for projects, and join the Local People’s Council.\ne. Section 8 (Creation of Local People’s Councils) provides that the Committee on Registration shall convene all accredited CSOs within ninety days of effectivity to organize the council, which is formally created upon approval of its petition for recognition by the Local Sanggunian.\nf. Sections 9 to 11 (Structure, Recognition and Withdrawal of Recognition) provide that each council sets its own structure and rules with consultation mechanisms, that only one council shall be recognized per Local Sanggunian within thirty days of petition, and that recognition may be withdrawn on grounds such as partisan political activity.\ng. Section 12 (Powers and Responsibilities of the Local People’s Council) provides that the council may elect or appoint representatives to LGU bodies, up to twenty-five percent of their membership, participate without compensation in LGU programs and deliberations, and receive office space, facilities and equipment from the LGU.\nh. Section 13 (Creation of a Provincial People’s Council) provides for a council composed of representatives of the Local People’s Councils, which shall elect a representative to sit in the Sangguniang Panlalawigan with the duties and powers of a Provincial Board member.\ni. Section 14 (Non-Partisan Nature) provides that the councils shall not engage in or be used for partisan politics.\nj. Section 15 (Amendment of the Composition of LGUs) provides that the composition of all LGU committees, boards, councils, task forces and special bodies is amended to accommodate council representatives.\nk. Section 16 (Right to Self-Organization) provides that the DILG and LGUs shall assist and support efforts of the people towards self-organization.\nl. Section 17 (Funding) provides that funds for CSO capacity building shall be included in the annual budget of the DILG and that the maintenance and operating expenses of the Local People’s Councils shall be included in the annual budgets of the respective LGUs.\nm. Section 18 (Information Boards and Suggestion Boxes) provides that LGUs shall provide and maintain information boards and suggestion boxes in public places and respond to suggestions within fifteen working days.\nn. Section 19 (Implementing Rules and Regulations) provides that the DILG and LGUs, in consultation with CSOs, shall issue the implementing rules within one hundred twenty days of effectivity.",
+  "related_measures_policy": "HB No. 8737 may be considered alongside HB No. 11394, which carries near-identical provisions, HB No. 11620, which proposes a similar People’s Council but funds implementation through the General Appropriations Act under Section 17 (Appropriations), and SB No. 726, the apparent Senate counterpart. The measure may be considered in relation to the Implementation of Full Devolution to LGUs priority of the FY 2027 Budget Priorities Framework. The review should assess the fiscal implications for the DILG and for LGUs under Section 17 (Funding), Section 12 (Powers and Responsibilities of the Local People’s Council) and Section 18 (Information Boards and Suggestion Boxes); whether the additional Sangguniang Panlalawigan seat under Section 13 (Creation of a Provincial People’s Council) carries compensation and related costs; and how the registration and council mechanisms relate to existing LGU accreditation of CSOs and local special bodies.",
+  "fiscal_requirements": [
+   {
+    "item": "Continuing funding (national)",
+    "detail": "Capacity building of CSOs to be included in the annual budget of the DILG; no amount stated.",
+    "section": "Section 17 (Funding)"
+   },
+   {
+    "item": "Continuing funding (local)",
+    "detail": "Maintenance and operating expenses of the Local People’s Councils to be included in the annual budgets of the respective LGUs; no amount stated.",
+    "section": "Section 17 (Funding)"
+   },
+   {
+    "item": "Support facilities",
+    "detail": "LGUs to provide office spaces, facilities and equipment for council participation; council participation itself is without compensation.",
+    "section": "Section 12 (Powers and Responsibilities of the Local People’s Council)"
+   },
+   {
+    "item": "Position",
+    "detail": "A Provincial People’s Council representative to sit in the Sangguniang Panlalawigan with the duties and powers of a Provincial Board member; compensation not specified.",
+    "section": "Section 13 (Creation of a Provincial People’s Council)"
+   },
+   {
+    "item": "Local operating costs",
+    "detail": "LGU-maintained information boards and suggestion boxes in barangays and public places.",
+    "section": "Section 18 (Information Boards and Suggestion Boxes)"
+   }
+  ],
+  "reviewer_checks": [
+   "Section 17 (Funding) repeats the sentence on DILG funding for CSO capacity building; confirm the intended text.",
+   "Section 16 (Right to Self-Organization) refers to the “Department of Local and Interior Governance”; confirm the correct name of the DILG.",
+   "The bill uses “registered” CSOs in Sections 4 to 7 and “accredited” CSOs in Sections 8, 9 and 12; confirm whether the terms are intended to be the same.",
+   "Section 3 (Definition of Terms) defines Local Sanggunian as city and municipal bodies only, while Section 13 involves the Sangguniang Panlalawigan; check consistency.",
+   "Confirm whether the Provincial People’s Council representative under Section 13 would receive the compensation of a Provincial Board member.",
+   "Section 12 appears incomplete in the available text; verify the full list of powers against the official copy.",
+   "Typographical errors to check: “political part” in Section 9, “diversity agriculture” in Section 7, and “filed by citizens filed by citizens” in Section 18.",
+   "Confirm the status of SB No. 726 and whether HB Nos. 8737, 11394 and 11620 have been referred to the same committee for consolidation."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Same title and near-identical text in Section 8 (Creation of Local People’s Councils), Section 12 (Powers and Responsibilities) and Section 13 (Provincial People’s Council), though under a different short title.",
+   "section": "HB-20-11394:s8",
+   "quote": "A Local People’s Council, composed of accredited CSOs, shall be created.",
+   "check": "verified"
+  },
+  {
+   "claim": "Same short title and similar council design, but it creates a People’s Council in each LGU through a Committee for the Accreditation of CSOs and funds implementation through the General Appropriations Act.",
+   "section": "HB-20-11620:s17",
+   "quote": "The amount necessary for the implementation of this Act shall be included in the annual General Appropriations Act.",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-20-726",
+   "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed; its title matches that of HB No. 11620.",
+   "section": "meta:HB-20-2707",
+   "quote": "PROVIDING FOR ITS PARTICIPATION IN THE LOCAL SANGGUNIAN AND LOCAL BOARDS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-385",
+   "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-832",
+   "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-4244",
+   "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-6151",
+   "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-18-692",
+   "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-18-561",
+   "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-2727",
+   "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-7950",
+   "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-11363",
+   "quote": "CREATING A SYSTEM OF PARTNERSHIP BETWEEN LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-19-4141",
+   "quote": "LOCAL GOVERNMENTS AND CIVIL SOCIETY ORGANIZATIONS THROUGH THE ESTABLISHMENT",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "C",
+  "time": "2026-12-20T00:08:59+00:00"
+ }
+}
