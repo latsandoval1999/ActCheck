@@ -1,0 +1,161 @@
+{
+ "output": {
+  "target": "HB-20-8797",
+  "entity_proposed": "",
+  "proposal": "HB No. 8797 seeks to abolish the Optical Media Board (OMB), repeal for the purpose RA No. 9239 (Optical Media Act of 2003), and transfer the OMB's powers, functions and assets to the Intellectual Property Office of the Philippines (IPOPHL), on the stated policy of eliminating redundant agencies and protecting intellectual property rights in a manner responsive to technological advancements.",
+  "alignment": "As a government organization measure that abolishes an existing body rather than creating one, the review should examine whether the transfer of the OMB's regulatory, licensing and enforcement functions to the IPOPHL avoids overlap with the IPOPHL's existing mandate, and how the measure relates to the streamlining and reorganization of the Executive branch under the Government Optimization Act (RA No. 12231). The review should also note that Section 9 (Repealing Clause) is a general repealing clause and does not itself expressly repeal RA No. 9239, although the title states that purpose. No direct match was found with the FY 2027 Budget Priorities Framework priority areas or the LEDAC Common Legislative Agenda.",
+  "legislative_history": [
+   "HB No. 8797 was filed on March 26, 2026 by Representative Salvador A. Pleyto, Sr.; its status is Filed, and later stages are not in the source data.",
+   "HB No. 8686, HB No. 9083 and HB No. 9455, all filed in the 20th Congress, likewise propose to abolish the OMB and transfer its powers and functions to the IPOPHL.",
+   "SB No. 991 (20th Congress, filed August 6, 2025, pending in the committee) proposes to abolish the OMB and is the apparent counterpart in the Senate; only its title was reviewed.",
+   "Measures with matching titles were filed in earlier Congresses: HB No. 6699 (18th Congress, filed May 7, 2020) and SB No. 1904 (19th Congress, filed February 21, 2023), both pending in the committee; only their titles were reviewed."
+  ],
+  "related": [
+   {
+    "id": "HB-20-8686",
+    "relationship": "Alternative proposal",
+    "basis": "Proposes the same abolition and transfer to the IPOPHL but specifies the transferred functions, allows a separate division under the Bureau of Copyright and Other Related Rights, and includes an appropriations provision.",
+    "section": "HB-20-8686:s2",
+    "quote": "A separate division may be created under the IPOPHL’s Bureau of Copyright and Other Related Rights"
+   },
+   {
+    "id": "HB-20-9083",
+    "relationship": "Alternative proposal",
+    "basis": "Proposes the same abolition and transfer but lists the specific powers transferred, transfers personnel outright, and sources funding from existing OMB appropriations.",
+    "section": "HB-20-9083:s4",
+    "quote": "Personnel affected by the abolition of the OMB are hereby transferred to the IPOPHL, subject to the civil service law or upon evaluation of skills and professional qualifications."
+   },
+   {
+    "id": "HB-20-9455",
+    "relationship": "Alternative proposal",
+    "basis": "Its reviewed sections are near-identical to HB No. 8686 and differ from the target bill in specifying transferred functions and an appropriations provision.",
+    "section": "HB-20-9455:s5",
+    "quote": "Funds necessary to implement this Act shall be sourced from current appropriations of the OMB. Thereafter, appropriations shall be included in IPOPHL’s annual budget."
+   },
+   {
+    "id": "SB-20-991",
+    "relationship": "Counterpart in the other chamber",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-20-991",
+    "quote": "AN ACT ABOLISHING THE OPTICAL MEDIA BOARD, CREATED BY VIRTUE OF REPUBLIC ACT NO. 9239, OTHERWISE KNOWN AS THE OPTICAL MEDIA ACT OF 2003"
+   },
+   {
+    "id": "SB-19-1904",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-19-1904",
+    "quote": "AN ACT ABOLISHING THE OPTICAL MEDIA BOARD, CREATED BY VIRTUE OF REPUBLIC ACT NO. 9239, OTHERWISE KNOWN AS THE OPTICAL MEDIA ACT OF 2003"
+   },
+   {
+    "id": "HB-18-6699",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-6699",
+    "quote": "AN ACT ABOLISHING THE OPTICAL MEDIA BOARD, CREATED BY VIRTUE OF REPUBLIC ACT NO. 9239, OTHERWISE KNOWN AS THE OPTICAL MEDIA ACT OF 2003"
+   }
+  ],
+  "existing_law_overlaps": [
+   {
+    "law": "RA-9239",
+    "label": "Amends or repeals",
+    "overlap": "Section 3 (Abolition of the Optical Media Board) and Section 4 (Transfer of Functions, Powers, and Assets) abolish the OMB created under RA No. 9239 and transfer its powers to the IPOPHL.",
+    "section": "HB-20-8797:s3",
+    "quote": "The Optical Media Board (OMB), created under Republic Act No. 9239, is hereby abolished."
+   },
+   {
+    "law": "RA-6656",
+    "label": "Referenced in the bill",
+    "overlap": "Section 5 (Absorption and Separation of Personnel) grants separation benefits to non-absorbed OMB employees under RA No. 6656.",
+    "section": "HB-20-8797:s5",
+    "quote": "shall be entitled to separation benefits and incentives under Republic Act No. 6656"
+   }
+  ],
+  "salient_features": "HB No. 8797 seeks to abolish the Optical Media Board (OMB) and transfer its powers, functions and assets to the Intellectual Property Office of the Philippines (IPOPHL). Its salient features are as follows:\na. Section 1 (Title) provides that the measure shall be known as the \"OMB Abolition and IP Enforcement Streamlining Act.\"\nb. Section 2 (Establishment) sets out the State policy of eliminating redundant agencies to improve service delivery and resource use, and of protecting intellectual property rights in a manner responsive to technological change.\nc. Section 3 (Abolition of the Optical Media Board) provides for the abolition of the OMB created under RA No. 9239.\nd. Section 4 (Transfer of Functions, Powers, and Assets) provides that the OMB's powers and functions, together with its applicable funds, records, equipment, property and other assets, are transferred to the IPOPHL.\ne. Section 5 (Absorption and Separation of Personnel) provides that affected permanent OMB employees may be absorbed by the IPOPHL or other agencies under the Department of Trade and Industry (DTI), subject to civil service laws, and that employees not absorbed or who opt to retire shall receive separation benefits under RA No. 6656 and other laws.\nf. Section 6 (Transition Period) provides for a transition of not more than six months, overseen by the Director General of the IPOPHL in coordination with the DBM.\ng. Section 7 (Implementing Rules and Regulations (IRR)) provides that the IPOPHL, the DTI and the DBM shall jointly issue the IRR within sixty days from effectivity.\nh. Section 9 (Repealing Clause) provides for the repeal or modification of inconsistent laws and issuances.\ni. Section 10 (Effectivity) provides that the Act shall take effect fifteen days after publication in the Official Gazette or in at least two newspapers of general circulation.",
+  "related_measures_policy": "HB No. 8797 may be considered alongside HB Nos. 8686, 9083 and 9455, which likewise propose to abolish the OMB and transfer its functions to the IPOPHL but differ in specifying the functions transferred, the treatment of personnel and the source of funding, and alongside SB No. 991, the apparent Senate counterpart. The measure does not match a FY 2027 Budget Priorities Framework priority area or the LEDAC Common Legislative Agenda, but relates to the streamlining objectives of the Government Optimization Act (RA No. 12231). The review should assess the effect of Section 3 (Abolition of the Optical Media Board) and Section 4 (Transfer of Functions, Powers, and Assets) on the functions of the OMB under RA No. 9239, the cost of separation benefits under Section 5 (Absorption and Separation of Personnel) in relation to RA No. 6656, and the absence of an appropriations provision for the IPOPHL's absorbed functions.",
+  "fiscal_requirements": [
+   {
+    "item": "Transfer of funds and assets",
+    "detail": "Applicable OMB funds, records, equipment, property and other assets are transferred to the IPOPHL.",
+    "section": "Section 4 (Transfer of Functions, Powers, and Assets)"
+   },
+   {
+    "item": "Personnel",
+    "detail": "Affected permanent OMB employees may be absorbed by the IPOPHL or other DTI agencies, subject to civil service laws.",
+    "section": "Section 5 (Absorption and Separation of Personnel)"
+   },
+   {
+    "item": "Separation benefits",
+    "detail": "Separation benefits and incentives under RA No. 6656 and other laws for employees not absorbed or who retire voluntarily.",
+    "section": "Section 5 (Absorption and Separation of Personnel)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "No appropriations provision; the source of funds for the IPOPHL's absorbed functions and for separation benefits is not stated.",
+    "section": "Section 4 (Transfer of Functions, Powers, and Assets)"
+   }
+  ],
+  "reviewer_checks": [
+   "Confirm whether RA No. 9239 is expressly repealed; the title states this purpose but Section 9 (Repealing Clause) is a general clause only.",
+   "Section 2 (Establishment) contains a declaration of policy rather than an establishment provision; check the section heading.",
+   "Check whether an appropriations section should be added to fund the absorbed functions and separation benefits.",
+   "Check the typographical error in Section 9 (Repealing Clause) and \"newspaper\" in Section 10 (Effectivity).",
+   "Confirm with the Senate the status and text of SB No. 991 as the counterpart measure."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Proposes the same abolition and transfer to the IPOPHL but specifies the transferred functions, allows a separate division under the Bureau of Copyright and Other Related Rights, and includes an appropriations provision.",
+   "section": "HB-20-8686:s2",
+   "quote": "A separate division may be created under the IPOPHL’s Bureau of Copyright and Other Related Rights",
+   "check": "verified"
+  },
+  {
+   "claim": "Proposes the same abolition and transfer but lists the specific powers transferred, transfers personnel outright, and sources funding from existing OMB appropriations.",
+   "section": "HB-20-9083:s4",
+   "quote": "Personnel affected by the abolition of the OMB are hereby transferred to the IPOPHL, subject to the civil service law or upon evaluation of skills and professional qualifications.",
+   "check": "verified"
+  },
+  {
+   "claim": "Its reviewed sections are near-identical to HB No. 8686 and differ from the target bill in specifying transferred functions and an appropriations provision.",
+   "section": "HB-20-9455:s5",
+   "quote": "Funds necessary to implement this Act shall be sourced from current appropriations of the OMB. Thereafter, appropriations shall be included in IPOPHL’s annual budget.",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-20-991",
+   "quote": "AN ACT ABOLISHING THE OPTICAL MEDIA BOARD, CREATED BY VIRTUE OF REPUBLIC ACT NO. 9239, OTHERWISE KNOWN AS THE OPTICAL MEDIA ACT OF 2003",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-19-1904",
+   "quote": "AN ACT ABOLISHING THE OPTICAL MEDIA BOARD, CREATED BY VIRTUE OF REPUBLIC ACT NO. 9239, OTHERWISE KNOWN AS THE OPTICAL MEDIA ACT OF 2003",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-6699",
+   "quote": "AN ACT ABOLISHING THE OPTICAL MEDIA BOARD, CREATED BY VIRTUE OF REPUBLIC ACT NO. 9239, OTHERWISE KNOWN AS THE OPTICAL MEDIA ACT OF 2003",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 3 (Abolition of the Optical Media Board) and Section 4 (Transfer of Functions, Powers, and Assets) abolish the OMB created under RA No. 9239 and transfer its powers to the IPOPHL.",
+   "section": "HB-20-8797:s3",
+   "quote": "The Optical Media Board (OMB), created under Republic Act No. 9239, is hereby abolished.",
+   "check": "verified"
+  },
+  {
+   "claim": "Section 5 (Absorption and Separation of Personnel) grants separation benefits to non-absorbed OMB employees under RA No. 6656.",
+   "section": "HB-20-8797:s5",
+   "quote": "shall be entitled to separation benefits and incentives under Republic Act No. 6656",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "B",
+  "time": "2026-12-20T00:04:04+00:00"
+ }
+}
