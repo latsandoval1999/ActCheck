@@ -1,0 +1,120 @@
+{
+ "output": {
+  "target": "HB-20-8742",
+  "entity_proposed": "National Dam Safety Authority (NDSA)",
+  "proposal": "HB No. 8742 seeks to institute a National Dam Safety Program and to create the National Dam Safety Authority (NDSA), with exclusive power to control, manage and operate all dams in the country, in order to reduce the risk of loss of lives and destruction of property from dam-related disasters. It also penalizes the Authority's failure to consult stakeholders and disclose relevant information to the public during emergencies.",
+  "alignment": "As a government organization measure, the review should examine how the NDSA's proposed exclusive power over all dams under Section 6 (Power and Functions of the NDSA) and the turnover of dam management under Section 13 (Transitory Provision) fit with the mandates of the agencies that presently manage and operate dams, several of which sit on its Board under Section 9 (Board of Directors), and whether creating a new authority is consistent with the government's intent to streamline the Executive branch and reduce overlapping functions under the Government Optimization Act (RA No. 12231). No matching FY 2027 Budget Priorities Framework priority area or LEDAC Common Legislative Agenda item was identified for this measure.",
+  "legislative_history": [
+   "HB No. 8742 was filed in the House of Representatives on March 24, 2026, in the 20th Congress; later stages are not shown in the available records.",
+   "HB No. 11115, filed in the same Congress, carries the same title and near-identical provisions, including an identical Section 15 (Appropriations).",
+   "SB No. 731 (20th Congress, filed July 21, 2025, pending in the committee) bears the same title as HB No. 8742 and appears to be its Senate counterpart; title match only, text not reviewed.",
+   "HB No. 1077 (filed July 2, 2019) and HB No. 6238 (filed February 10, 2020) in the 18th Congress bear the same title and were pending in the committee; title match only, text not reviewed."
+  ],
+  "related": [
+   {
+    "id": "HB-20-11115",
+    "relationship": "Same bill, filed again this Congress",
+    "basis": "Same title and short title, and an identical Section 15 (Appropriations) charging initial funding to the DPWH.",
+    "section": "HB-20-11115:s15",
+    "quote": "The amount necessary to finance the initial implementation of this Act shall be charged against the current year’s appropriations of the Department of Public Works and Highways."
+   },
+   {
+    "id": "SB-20-731",
+    "relationship": "Counterpart in the other chamber",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:SB-20-731",
+    "quote": "AN ACT INSTITUTING A NATIONAL DAM SAFETY PROGRAM, ESTABLISHING THE NATIONAL DAM SAFETY AUTHORITY"
+   },
+   {
+    "id": "HB-18-1077",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-1077",
+    "quote": "AN ACT INSTITUTING A NATIONAL DAM SAFETY PROGRAM, ESTABLISHING THE NATIONAL DAM SAFETY AUTHORITY"
+   },
+   {
+    "id": "HB-18-6238",
+    "relationship": "Filed in a past Congress",
+    "basis": "Title match only; text not reviewed.",
+    "section": "meta:HB-18-6238",
+    "quote": "AN ACT INSTITUTING A NATIONAL DAM SAFETY PROGRAM, ESTABLISHING THE NATIONAL DAM SAFETY AUTHORITY"
+   }
+  ],
+  "existing_law_overlaps": [],
+  "salient_features": "HB No. 8742 seeks to institute a National Dam Safety Program and establish the National Dam Safety Authority (NDSA). Its salient features are as follows:\na. Section 4 (The National Dam Safety Authority) provides for the creation of the NDSA, tasked to control, manage and coordinate the operations of all dams in the country.\nb. Section 5 (Principal Office and Term) provides that the Authority shall hold office in Metro Manila, may set up area offices, and shall have a term of twenty-five (25) years, renewable for the same period.\nc. Section 6 (Power and Functions of the NDSA) provides that the Authority shall have exclusive power to control, manage and operate all dams, which it may delegate to current managing agencies (subject to its direct control during emergencies), formulate a national dam safety plan, explore financing sources, and be responsible for the safe construction, maintenance and repair of dams, among others.\nd. Section 7 (Chairperson) provides that the Chairperson, with the rank of Undersecretary, shall be appointed by the President for a six (6)-year term, shall act as Head of Office, and must meet stated educational and experience qualifications; no salary grade is specified.\ne. Section 8 (Executive Director) provides that an Executive Director shall be appointed by the President upon the Chairperson's recommendation, assist the Chairperson, and serve as Board Secretary.\nf. Section 9 (Board of Directors) provides that a Board composed of department secretaries, legislators as ex officio members, local government representatives and heads or representatives of water-related agencies shall set the Authority's overall directions.\ng. Section 10 (Executive Committee) provides for an Executive Committee of the Chairperson, the Executive Director and the private sector representative to act for the Board on urgent matters.\nh. Section 11 (Organizational Structure) provides that the Chairperson, upon Board approval, shall determine the organizational structure, staffing pattern and pay scales, subject to civil service and compensation laws, and may reorganize the Authority.\ni. Section 12 (Merit System) provides that personnel shall be appointed on merit and fitness under a merit system established by the NDSA.\nj. Section 13 (Transitory Provision) provides that agencies currently managing dams shall turn over their management and operation to the Authority one year after effectivity, unless delegated back, and that the Authority shall submit the National Dam Safety Plan to the President and Congress within one (1) year.\nk. Section 14 (Penalties) provides for mandatory stakeholder consultation and public information during emergencies, and penalizes failure to consult or disclose with imprisonment and a fine of PHP 1 million to PHP 10 million.\nl. Section 15 (Appropriations) provides that initial funding shall be charged against the current year's appropriations of the DPWH and that funding thereafter shall be included in the annual GAA.",
+  "related_measures_policy": "HB No. 8742 may be considered alongside HB No. 11115, which appears to be a near-identical refiling in the same Congress, and SB No. 731, its apparent Senate counterpart, as well as HB Nos. 1077 and 6238 of the 18th Congress, which bear the same title. No matching FY 2027 Budget Priorities Framework priority area or LEDAC agenda item was identified. The review should assess whether the exclusive control over all dams under Section 6 (Power and Functions of the NDSA) and the turnover under Section 13 (Transitory Provision) would duplicate or displace the mandates of agencies currently operating dams, the size and cost of the Board under Section 9 (Board of Directors), and the consistency of the measure with streamlining under the Government Optimization Act (RA No. 12231).",
+  "fiscal_requirements": [
+   {
+    "item": "Initial funding",
+    "detail": "Amount necessary, no amount stated; charged against the current year's DPWH appropriations",
+    "section": "Section 15 (Appropriations)"
+   },
+   {
+    "item": "Continuing funding",
+    "detail": "Current budget to be increased by one hundred percent (100%) and included in the annual GAA; base amount not specified",
+    "section": "Section 15 (Appropriations)"
+   },
+   {
+    "item": "Position",
+    "detail": "Chairperson with the rank of Undersecretary, six (6)-year term; salary grade not stated",
+    "section": "Section 7 (Chairperson)"
+   },
+   {
+    "item": "Position",
+    "detail": "Executive Director appointed by the President; rank and salary grade not stated",
+    "section": "Section 8 (Executive Director)"
+   },
+   {
+    "item": "Members",
+    "detail": "Board of Directors of department secretaries, ex officio legislators, local government and agency representatives; no per diem or allowances stated",
+    "section": "Section 9 (Board of Directors)"
+   },
+   {
+    "item": "Support body",
+    "detail": "Organizational structure, staffing pattern and pay scales to be set by the Chairperson upon Board approval; main office in Metro Manila with possible area offices",
+    "section": "Section 11 (Organizational Structure)"
+   }
+  ],
+  "reviewer_checks": [
+   "Section 9 (Board of Directors) appears incomplete in the available text, and its list of members should be verified against the official copy; it also refers to the 'Department of Nation Defense'.",
+   "Section 6 (Power and Functions of the NDSA) and Section 7 (Chairperson) appear to end mid-sentence and should be checked for complete wording.",
+   "Section 15 (Appropriations) states that the current budget shall be increased by one hundred percent without specifying the base amount; the intended funding level should be clarified.",
+   "Section 14 (Penalties) combines operational duties with penal provisions and does not identify the persons liable; its wording and the range of imprisonment should be reviewed.",
+   "Section 13 (Transitory Provision) contains a typographical error ('affectivity'), and the one-year turnover period should be reconciled with the sixty-day period for rules in Section 16 (Implementing Rules and Regulations).",
+   "Section 10 (Executive Committee) refers to a private sector representative whose Board seat should be confirmed in Section 9 (Board of Directors).",
+   "The current status of HB No. 11115 and SB No. 731 should be confirmed with the House and Senate."
+  ]
+ },
+ "checks": [
+  {
+   "claim": "Same title and short title, and an identical Section 15 (Appropriations) charging initial funding to the DPWH.",
+   "section": "HB-20-11115:s15",
+   "quote": "The amount necessary to finance the initial implementation of this Act shall be charged against the current year’s appropriations of the Department of Public Works and Highways.",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:SB-20-731",
+   "quote": "AN ACT INSTITUTING A NATIONAL DAM SAFETY PROGRAM, ESTABLISHING THE NATIONAL DAM SAFETY AUTHORITY",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-1077",
+   "quote": "AN ACT INSTITUTING A NATIONAL DAM SAFETY PROGRAM, ESTABLISHING THE NATIONAL DAM SAFETY AUTHORITY",
+   "check": "verified"
+  },
+  {
+   "claim": "Title match only; text not reviewed.",
+   "section": "meta:HB-18-6238",
+   "quote": "AN ACT INSTITUTING A NATIONAL DAM SAFETY PROGRAM, ESTABLISHING THE NATIONAL DAM SAFETY AUTHORITY",
+   "check": "verified"
+  }
+ ],
+ "meta": {
+  "prepared_by": "Claude (scheduled TrAIce run under the owner's Claude subscription)",
+  "prompt_version": "v3",
+  "grade": "C",
+  "time": "2026-12-20T00:08:36+00:00"
+ }
+}
